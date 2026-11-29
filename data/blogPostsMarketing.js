@@ -11,8 +11,6 @@ export const marketingBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: true,
-    keywords:
-      'free video chat with girls, video chat with girls, chat with girls online, girls video chat free, random video chat girls 18+',
     content: `
       <h2>Introduction</h2>
       <p>Searches like “free video chat with girls”, “chat with girls online”, and “girls video chat” are huge. Most results either sell cam shows or overpromise. This guide explains how free random video chat actually works — and how to start without signup while staying respectful and safe.</p>
@@ -55,8 +53,6 @@ export const marketingBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords:
-      'talk to strangers online, how to talk to strangers, video chat with strangers, meet strangers online free, random video chat tips',
     content: `
       <h2>Introduction</h2>
       <p>Want to talk to strangers online without awkward dating-app small talk? Live video chat is still the fastest way: you match, you see each other, and you decide in seconds whether to stay or skip.</p>
@@ -97,8 +93,6 @@ export const marketingBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: true,
-    keywords:
-      'omegle alternative no signup, omegle alternative 2026, best omegle alternative, what is the new omegle, free random video chat',
     content: `
       <h2>Introduction</h2>
       <p>People still type “Omegle alternative 2026”, “best Omegle alternative”, and “what is the new Omegle”. Omegle is gone — the need for free random video chat with strangers is not.</p>
@@ -134,8 +128,6 @@ export const marketingBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '10 min read',
     featured: true,
-    keywords:
-      'random video chat with strangers, free random video chat, video chat with strangers, random webcam chat, 1 on 1 random video chat',
     content: `
       <h2>Introduction</h2>
       <p>“Random video chat with strangers” is the core search behind Omegle-era products. This guide covers how free 1-on-1 webcam matching works in 2026, what to expect, and how to stay safer.</p>
@@ -173,8 +165,6 @@ export const marketingBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords:
-      'flirty video chat, late night video chat, adult random video chat tips',
     content: `
       <h2>Introduction</h2>
       <p>Searches for hot video chat, flirty video chat, dirty talk video chat, and late night video chat all share one rule: chemistry only works when both adults consent.</p>

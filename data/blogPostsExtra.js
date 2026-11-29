@@ -11,8 +11,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: true,
-    keywords:
-      'best adult video chat sites 2026, free adult video chat, omegle alternative adult, flirty video chat, Parvah',
     content: `
       <h2>Introduction</h2>
       <p>People searching for the best adult video chat sites in 2026 usually want the same core experience: live 1-on-1 webcam matching, no endless signup forms, and room for flirty chemistry between consenting adults. After Omegle shut down, demand for adult random video chat never disappeared — it just moved to clearer, browser-first products.</p>
@@ -48,8 +46,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords:
-      'how to flirt on video chat, flirty video chat tips, hot chat strangers, meet people online, random video chat flirting, Parvah',
     content: `
       <h2>Introduction</h2>
       <p>Flirty video chat can be fun when both people are into it — and awkward when someone rushes intimacy. On Parvah, you meet adults through random matching, so the skill that matters most is reading the room quickly and respectfully.</p>
@@ -85,8 +81,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '7 min read',
     featured: false,
-    keywords:
-      'free webcam chat, adult video chat free, Parvah',
     content: `
       <h2>Introduction</h2>
       <p>Search demand for free hot video chat is huge — and full of misleading sites that promise guaranteed performers. Real free webcam chat is simpler: adults match randomly, talk live, and decide together how flirty the session gets.</p>
@@ -119,8 +113,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords:
-      'how to use Parvah, start random video chat, Parvah tutorial, no signup video chat, webcam chat guide',
     content: `
       <h2>Introduction</h2>
       <p>Parvah is free random video chat in your browser. You do not create an account, download an app, or enter an email. This guide walks through every step from opening the site to your first match, plus how to skip, report, and troubleshoot when something blocks you.</p>
@@ -176,8 +168,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords:
-      'is random video chat safe, video chat safety 2026, safe omegle alternative, stranger video chat risks, Parvah safety',
     content: `
       <h2>Introduction</h2>
       <p>People still ask whether random video chat is safe years after Omegle closed. The short answer: it can be reasonably safe for adults who use strong habits and platforms with modern controls — and risky for anyone who overshares, ignores red flags, or uses unmaintained apps.</p>
@@ -223,8 +213,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords:
-      'anonymous video chat, private video chat, anonymous vs private, WebRTC privacy, Parvah privacy',
     content: `
       <h2>Introduction</h2>
       <p>Marketing pages often blur “anonymous” and “private.” They sound similar, but they answer different questions. Anonymous asks whether people know who you are. Private asks who can see or store your media and metadata.</p>
@@ -271,8 +259,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords:
-      'Chatroulette vs Parvah, Chatroulette alternative, Parvah video chat, random video chat comparison 2026',
     content: `
       <h2>Introduction</h2>
       <p>Chatroulette popularized roulette-style webcam matching long before Omegle’s peak and shutdown. In 2026, adults still compare classic roulette UX with newer browser products. This guide contrasts Chatroulette-style expectations with Parvah so you can choose a Chatroulette alternative that matches your priorities.</p>
@@ -312,8 +298,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords:
-      'WebRTC STUN TURN, ICE candidates, peer to peer video explained, WebRTC connection, Parvah WebRTC',
     content: `
       <h2>Introduction</h2>
       <p>When Parvah says it uses WebRTC, it means your browser speaks a real-time media standard built for peer-to-peer audio and video. The confusing part for most people is the alphabet soup: STUN, TURN, and ICE. This guide explains them without assuming you are a network engineer.</p>
@@ -351,8 +335,6 @@ export const extraBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords:
-      'camera permission browser, allow webcam Chrome, Safari camera access, Parvah camera fix, WebRTC permissions',
     content: `
       <h2>Introduction</h2>
       <p>Most “camera broken” reports on random video chat are permission problems. Browsers block media until you explicitly allow it on HTTPS sites. This guide shows how to reset camera and microphone access for Parvah across major browsers.</p>

@@ -11,8 +11,6 @@ export const socialBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords:
-      'talk to strangers, talk to strangers online, video chat with strangers, talk to strangers no signup, free stranger video chat',
     content: `
       <h2>Introduction</h2>
       <p>Talk to strangers is still one of the most searched ways to kill a quiet evening or meet someone outside your usual circle. Text apps make that slow. A live video chat shows tone, pauses, and whether the other person actually wants to talk — in the first few seconds.</p>
@@ -67,8 +65,6 @@ export const socialBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords:
-      'language practice video chat, practice English on video chat, talk to native speakers free, language exchange video chat, random video chat language learning',
     content: `
       <h2>Introduction</h2>
       <p>Language practice video chat is for the part apps cannot fake: a real person who answers before you have time to translate in your head. Grammar drills build vocabulary. A live stranger builds the pause, the accent, and the recovery when you forget a word.</p>
@@ -129,8 +125,6 @@ export const socialBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords:
-      'meet new people online, meet new people video chat, make friends online video call, meet strangers online free, no signup video chat friends',
     content: `
       <h2>Introduction</h2>
       <p>Meet new people online usually means a profile, photos, and a week of messages before you hear a voice. Video skips that. You see someone, you talk, and you know in a minute whether there is anything to continue.</p>
@@ -181,8 +175,6 @@ export const socialBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: true,
-    keywords:
-      'Omegle alternative India, Omegle India, free video chat India, Omegle free video call, random video chat India no app',
     content: `
       <h2>Introduction</h2>
       <p>Omegle is gone, and in India the replacement people actually want is simple: a free video call with a stranger, on the phone, without another app. An Omegle alternative India search should land on a browser chat — not a Play Store download, not a login wall, and not a cam site pretending to be random.</p>

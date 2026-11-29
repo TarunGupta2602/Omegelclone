@@ -31,7 +31,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords: 'video chat safety, online safety tips, random video chat security, protect privacy online, Parvah safety, stranger safety',
     content: `
       <h2>Introduction</h2>
       <p>Random video chat opens a window to the world. In seconds you can talk with someone in Tokyo, São Paulo, or Berlin without leaving your room. That spontaneity is part of the appeal, but it also means you are sharing a live video feed with strangers. Staying safe is not about being paranoid; it is about making smart choices so you can enjoy platforms like Parvah with confidence.</p>
@@ -97,7 +96,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords: 'omegle alternatives, Parvah video chat, random video chat sites, omegle replacement, best omegle alternative 2026',
     content: `
       <h2>Introduction</h2>
       <p>When Omegle shut down, many people lost their go-to place for spontaneous conversations with strangers. Dozens of sites claim to fill the gap, but not all are equal. Some trade privacy for ad revenue, others skimp on moderation, and many require accounts that create permanent digital footprints.</p>
@@ -162,7 +160,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords: 'making friends online, video chat tips, meaningful conversations, online connections, Parvah, talk to strangers',
     content: `
       <h2>Introduction</h2>
       <p>Random video chat is often dismissed as shallow entertainment, but thousands of users on Parvah have found genuine friendships, language partners, and cultural exchanges that lasted far beyond a single call. The difference usually comes down to approach. With no registration required and instant WebRTC matching, Parvah makes it easy to jump in—but meaningful connection still takes intention.</p>
@@ -221,7 +218,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '10 min read',
     featured: false,
-    keywords: 'webrtc technology, peer to peer video, video chat privacy, webRTC security, P2P video calls, Parvah WebRTC',
     content: `
       <h2>Introduction</h2>
       <p>Every time you open Parvah and connect with a stranger, a sophisticated stack of web technology activates behind the scenes. The core of that stack is WebRTC—Web Real-Time Communication—a open standard that powers browser-based video chat without plugins, downloads, or native apps.</p>
@@ -277,7 +273,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords: 'video chat etiquette, online conversation tips, video call manners, polite video chat, Parvah etiquette, webcam etiquette',
     content: `
       <h2>Introduction</h2>
       <p>Random video chat on Parvah is only as pleasant as the people participating. Good etiquette is not about stiff formality—it is about small choices that make strangers feel respected and comfortable. When both sides follow basic courtesy, conversations flow naturally and the community stays welcoming.</p>
@@ -344,7 +339,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords: 'OmeTV vs Omegle, Parvah comparison, random video chat comparison, OmeTV alternative, best video chat 2026',
     content: `
       <h2>Introduction</h2>
       <p>Random video chat has three names most people know: Omegle, OmeTV, and a growing set of modern alternatives led by Parvah. Omegle is gone. OmeTV remains popular on mobile. Parvah represents a browser-first, privacy-focused approach built on WebRTC P2P technology.</p>
@@ -406,7 +400,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords: 'webcam not working, camera fix video chat, Parvah camera issues, browser camera permissions, video chat troubleshooting',
     content: `
       <h2>Introduction</h2>
       <p>You open Parvah, pass the age gate, click to start chatting, and nothing—black screen, permission error, or wrong camera selected. Camera failures are the most common technical blocker for random video chat. The good news: most issues resolve with systematic troubleshooting in minutes.</p>
@@ -482,7 +475,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: false,
-    keywords: 'report inappropriate users, Parvah report button, video chat harassment, online safety reporting, random chat moderation',
     content: `
       <h2>Introduction</h2>
       <p>Random video chat brings together strangers from around the world—and a small fraction may violate community standards. Parvah addresses this with clear rules, an 18+ age gate, and a report button that lets you flag bad behavior without leaving the platform or creating an account.</p>
@@ -551,7 +543,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords: 'language practice video chat, learn languages online, Parvah language exchange, talk to native speakers, random chat language learning',
     content: `
       <h2>Introduction</h2>
       <p>Language apps teach vocabulary and grammar, but real fluency requires spontaneous conversation with native speakers. Random video chat on Parvah connects you to people worldwide instantly—no registration, no scheduling, no subscription. With WebRTC delivering clear low-latency audio, Parvah becomes an informal language lab available 24 hours a day.</p>
@@ -618,7 +609,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '10 min read',
     featured: false,
-    keywords: 'WebRTC connection failed, Parvah connection error, NAT traversal, STUN ICE, video chat network troubleshooting',
     content: `
       <h2>Introduction</h2>
       <p>You matched with someone on Parvah, cameras enabled, then—connection failed, spinning loader, or one-way audio. WebRTC connections traverse home routers, corporate firewalls, and mobile carrier NAT. Failures are common but usually diagnosable.</p>
@@ -691,7 +681,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '9 min read',
     featured: false,
-    keywords: 'random video chat privacy, Parvah privacy, WebRTC privacy, no registration video chat, online anonymity guide',
     content: `
       <h2>Introduction</h2>
       <p>Privacy and random video chat seem contradictory at first—you broadcast your face to strangers while hoping data stays protected. Parvah resolves much of that tension through architecture: no registration, WebRTC peer-to-peer video, an age gate, and minimal retention policies designed for anonymous sessions.</p>
@@ -758,8 +747,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '11 min read',
     featured: true,
-    keywords:
-      'best omegle alternatives 2026, omegle alternative, free random video chat, omegle replacement, no signup video chat, video chat with strangers, adult omegle',
     content: `
 
       <h2>Introduction</h2>
@@ -887,7 +874,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '10 min read',
     featured: true,
-    keywords: 'AI video chat, random video chat AI, AI matching video chat, video chat trends 2026, AI moderation, smart video chat, Parvah AI features, artificial intelligence video chat',
     content: `
       <h2>Introduction</h2>
       <p>AI is everywhere in 2026 — and random video chat is no exception. From smart matching algorithms to real-time moderation, artificial intelligence promises to make stranger video connections faster, safer, and more relevant. But how much of this is marketing hype, and what actually improves your experience?</p>
@@ -964,7 +950,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Uhmegle alternative, Uhmegle clone, free random video chat, no signup video chat, Uhmegle replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Uhmegle appeared after Omegle shut down, promising the same random video chat experience. But like many Omegle clones, it comes with tradeoffs: app requirements, sign-up prompts, or privacy concerns. If you're looking for a true Uhmegle alternative that keeps it simple, Parvah is the answer.</p>
@@ -1050,7 +1035,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Omoggle alternative, Omoggle clone, free random video chat, no signup video chat, Omoggle replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Omoggle is another Omegle-style site that emerged after the original platform shut down. While it offers random video chat, users often look for alternatives that don't require signups or apps. Parvah fills that gap with a pure browser-based experience.</p>
@@ -1130,7 +1114,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Thundr alternative, Thundr clone, free random video chat, no signup video chat, Thundr replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Thundr is one of the many Omegle alternatives that appeared after the shutdown. While it offers random video chat, many users prefer platforms that don't require signups or apps. Parvah provides exactly that: instant browser-based matching with no friction.</p>
@@ -1197,7 +1180,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Komegle alternative, Komegle clone, free random video chat, no signup video chat, Komegle replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Komegle is another Omegle-style platform that emerged post-shutdown. While it offers random video chat, users often seek alternatives without signups or app requirements. Parvah delivers a cleaner, privacy-focused experience.</p>
@@ -1247,7 +1229,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Onegle alternative, Onegle clone, free random video chat, no signup video chat, Onegle replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Onegle is an Omegle-style site that appeared after the shutdown. While it offers random video chat, many users prefer platforms without signups or app requirements. Parvah provides instant browser-based matching.</p>
@@ -1297,7 +1278,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Camgo alternative, Camgo clone, free random video chat, no signup video chat, Camgo replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Camgo is a random video chat platform that emerged after Omegle shut down. While it offers video chat with strangers, users often look for alternatives without signups or app requirements. Parvah delivers a cleaner experience.</p>
@@ -1347,7 +1327,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Tumile alternative, Tumile clone, free random video chat, no signup video chat, Tumile replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Tumile is an Omegle-style platform that appeared after the shutdown. While it offers random video chat, many users prefer platforms without signups or app requirements. Parvah provides instant browser-based matching.</p>
@@ -1397,7 +1376,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Chatrandom alternative, Chatrandom clone, free random video chat, no signup video chat, Chatrandom replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Chatrandom is a well-known random video chat platform that predates Omegle's shutdown. While it has a large user base, it often requires signups and has privacy concerns. Parvah offers a cleaner, no-signup alternative.</p>
@@ -1452,7 +1430,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Chatspin alternative, Chatspin clone, free random video chat, no signup video chat, Chatspin replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Chatspin is a random video chat platform that offers various features like gender filters and location matching. However, these features often come with signups and privacy tradeoffs. Parvah offers a simpler, no-signup alternative.</p>
@@ -1507,7 +1484,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Camsurf alternative, Camsurf clone, free random video chat, no signup video chat, Camsurf replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Camsurf is a random video chat platform that emphasizes moderation and safety. While safety is important, Camsurf often requires signups and has app requirements. Parvah offers a no-signup alternative with strong safety tools.</p>
@@ -1562,7 +1538,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Monkey alternative, Monkey clone, free random video chat, no signup video chat, Monkey replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Monkey is a random video chat app that gained popularity on mobile. However, it's app-first and requires signups, which isn't ideal for users who want browser-based random chat. Parvah offers a no-signup, browser-only alternative.</p>
@@ -1617,7 +1592,6 @@ const coreBlogPostsMap = {
     author: 'Parvah Team',
     readTime: '8 min read',
     featured: true,
-    keywords: 'Tinychat alternative, Tinychat clone, free random video chat, no signup video chat, Tinychat replacement, random video chat sites',
     content: `
       <h2>Introduction</h2>
       <p>Tinychat is a group video chat platform that allows rooms and group conversations. While it has its use cases, users looking for 1-on-1 random video chat often find it complex. Parvah offers a simpler, no-signup alternative for random matching.</p>
