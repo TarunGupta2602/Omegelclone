@@ -1,8 +1,8 @@
-# Deploy Parvah on Oracle Cloud (Always Free)
+# Deploy Barfi on Oracle Cloud (Always Free)
 
-Parvah needs a long-running Node process (`server.js` + Socket.io). Oracle Cloud **Always Free** is the best free host that stays online 24/7 (unlike Render free sleep).
+Barfi needs a long-running Node process (`server.js` + Socket.io). Oracle Cloud **Always Free** is the best free host that stays online 24/7 (unlike Render free sleep).
 
-This guide keeps your domain on **Cloudflare** (`parvah.online`) and runs the app on an Oracle VM.
+This guide keeps your domain on **Cloudflare** (`barfi.online`) and runs the app on an Oracle VM.
 
 ---
 
@@ -21,7 +21,7 @@ You need:
 - Oracle Cloud account: https://www.oracle.com/cloud/free/
 - Credit/debit card for verification (Always Free resources stay $0 if you do not create paid shapes)
 - GitHub access to this repo
-- Cloudflare login for `parvah.online`
+- Cloudflare login for `barfi.online`
 
 **Important:** If ARM capacity is “out of capacity”, switch account to **Pay As You Go** (billing). Always Free shapes still stay free when you stay within limits — this unlocks inventory in many regions.
 
@@ -30,7 +30,7 @@ You need:
 ## 1) Create the Always Free VM
 
 1. Oracle Console → **Compute** → **Instances** → **Create instance**
-2. Name: `parvah`
+2. Name: `barfi`
 3. Image: **Ubuntu 22.04** (or 24.04)
 4. Shape: **VM.Standard.A1.Flex** (Ampere)
    - OCPUs: `2` (or `1` if capacity is tight)
@@ -95,14 +95,14 @@ sudo npm install -g pm2
 
 ---
 
-## 4) Clone and build Parvah
+## 4) Clone and build Barfi
 
 ```bash
 sudo mkdir -p /var/www
 sudo chown ubuntu:ubuntu /var/www
 cd /var/www
-git clone https://github.com/TarunGupta2602/OmeTvcClone.git parvah
-cd parvah
+git clone https://github.com/TarunGupta2602/OmeTvcClone.git barfi
+cd barfi
 npm install
 ```
 
@@ -112,7 +112,7 @@ Create production env file:
 cat > .env.production <<'EOF'
 NODE_ENV=production
 PORT=3000
-ALLOWED_ORIGINS=https://parvah.online
+ALLOWED_ORIGINS=https://barfi.online
 NEXT_PUBLIC_GTM_ID=GTM-MF9GKBNC
 EOF
 ```
@@ -130,8 +130,8 @@ npm run build
 ## 5) Run with PM2 (keeps process alive)
 
 ```bash
-cd /var/www/parvah
-pm2 start npm --name parvah -- start
+cd /var/www/barfi
+pm2 start npm --name barfi -- start
 pm2 save
 pm2 startup systemd -u ubuntu --hp /home/ubuntu
 # run the command PM2 prints
@@ -141,8 +141,8 @@ Useful commands:
 
 ```bash
 pm2 status
-pm2 logs parvah
-pm2 restart parvah
+pm2 logs barfi
+pm2 restart barfi
 ```
 
 Health check locally on the VM:
@@ -156,10 +156,10 @@ curl -I http://127.0.0.1:3000
 ## 6) Nginx reverse proxy
 
 ```bash
-sudo tee /etc/nginx/sites-available/parvah <<'EOF'
+sudo tee /etc/nginx/sites-available/barfi <<'EOF'
 server {
     listen 80;
-    server_name parvah.online www.parvah.online;
+    server_name barfi.online www.barfi.online;
 
     location / {
         proxy_pass http://127.0.0.1:3000;
@@ -175,7 +175,7 @@ server {
 }
 EOF
 
-sudo ln -sf /etc/nginx/sites-available/parvah /etc/nginx/sites-enabled/parvah
+sudo ln -sf /etc/nginx/sites-available/barfi /etc/nginx/sites-enabled/barfi
 sudo rm -f /etc/nginx/sites-enabled/default
 sudo nginx -t
 sudo systemctl reload nginx
@@ -187,7 +187,7 @@ Socket.io needs the `Upgrade` / `Connection` headers above — do not remove the
 
 ## 7) Point Cloudflare DNS to Oracle
 
-In Cloudflare → `parvah.online` → DNS:
+In Cloudflare → `barfi.online` → DNS:
 
 | Type | Name | Content | Proxy |
 |------|------|---------|-------|
@@ -211,27 +211,27 @@ Cloudflare → Network → ensure **WebSockets** is On (default on most plans).
 
 ## 8) Cut over from Render
 
-1. Confirm `https://parvah.online` loads from Oracle (check `curl -I https://parvah.online` and `pm2 logs`)
+1. Confirm `https://barfi.online` loads from Oracle (check `curl -I https://barfi.online` and `pm2 logs`)
 2. Test chat: two browsers → Start Match → video/text works
 3. Suspend / delete the Render web service so you are not double-hosting
-4. Keep GSC property as `https://parvah.online/` (no change needed if domain stayed the same)
+4. Keep GSC property as `https://barfi.online/` (no change needed if domain stayed the same)
 
 ---
 
 ## 9) Deploy updates later
 
 ```bash
-cd /var/www/parvah
+cd /var/www/barfi
 git pull origin main
 npm install
 npm run build
-pm2 restart parvah
+pm2 restart barfi
 ```
 
 Optional one-liner alias:
 
 ```bash
-echo 'alias parvah-deploy="cd /var/www/parvah && git pull origin main && npm install && npm run build && pm2 restart parvah"' >> ~/.bashrc
+echo 'alias parvah-deploy="cd /var/www/barfi && git pull origin main && npm install && npm run build && pm2 restart barfi"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -240,9 +240,9 @@ source ~/.bashrc
 ## 10) Verify SEO + uptime
 
 ```bash
-curl -I https://parvah.online/
-curl -sL https://parvah.online/robots.txt | tail -20
-curl -sL https://parvah.online/sitemap.xml | head -20
+curl -I https://barfi.online/
+curl -sL https://barfi.online/robots.txt | tail -20
+curl -sL https://barfi.online/sitemap.xml | head -20
 ```
 
 Cold-start check: hit the site twice a few minutes apart — both should be fast (no Render wake delay).
@@ -257,7 +257,7 @@ In GSC, after cutover, spot-check URL Inspection on `/` and a money page.
 |---------|-----|
 | Oracle “Out of capacity” for A1 | Try another region/AD, reduce OCPU/RAM, or enable Pay As You Go and retry Always Free shape |
 | Site 502 | `pm2 status`, `curl 127.0.0.1:3000`, check Nginx error log |
-| Chat connects then fails | Confirm Cloudflare WebSockets On; Nginx Upgrade headers present; `ALLOWED_ORIGINS=https://parvah.online` |
+| Chat connects then fails | Confirm Cloudflare WebSockets On; Nginx Upgrade headers present; `ALLOWED_ORIGINS=https://barfi.online` |
 | SSH locked out | Use Oracle Console → Cloud Shell / serial console; widen SSH source carefully |
 | Accidental bill | Delete any non–Always Free shapes/volumes; stick to A1 Flex within free limits |
 

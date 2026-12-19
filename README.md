@@ -1,4 +1,4 @@
-# Parvah
+# Barfi
 
 Free random video chat platform — an Omegle / OmeTV alternative built with Next.js, WebRTC, and Socket.io.
 
@@ -27,7 +27,7 @@ Open [http://localhost:3000](http://localhost:3000).
 Only needed for production Socket.io CORS:
 
 ```env
-ALLOWED_ORIGINS=https://parvah.online
+ALLOWED_ORIGINS=https://barfi.online
 PORT=3000
 ```
 

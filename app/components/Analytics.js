@@ -7,8 +7,8 @@ const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || '';
 
 function injectGtm(id) {
   if (!id || typeof window === 'undefined') return;
-  if (window.__parvahGtmLoaded) return;
-  window.__parvahGtmLoaded = true;
+  if (window.__barfiGtmLoaded) return;
+  window.__barfiGtmLoaded = true;
 
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
@@ -25,11 +25,11 @@ export default function Analytics() {
   useEffect(() => {
     const sync = () => setAllowed(hasAnalyticsConsent());
     sync();
-    window.addEventListener('parvah-consent-change', sync);
+    window.addEventListener('barfi-consent-change', sync);
     window.addEventListener('storage', (e) => {
       if (e.key === CONSENT_STORAGE_KEY) sync();
     });
-    return () => window.removeEventListener('parvah-consent-change', sync);
+    return () => window.removeEventListener('barfi-consent-change', sync);
   }, []);
 
   useEffect(() => {

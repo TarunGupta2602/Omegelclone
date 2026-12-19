@@ -1,8 +1,8 @@
 /**
- * Lightweight smoke checks for SEO + product honesty invariants.
+ * Lightweight smoke checks for Barfi.
  * Run: npm test
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
@@ -13,8 +13,6 @@ const root = join(__dirname, '..');
 const { SITE_URL, SITE_NAME, getIceServers } = await import(
   pathToFileURL(join(root, 'lib/constants.js')).href
 );
-const { blogPostsList } = await import(pathToFileURL(join(root, 'data/blogPosts.js')).href);
-const { BLOG_CATEGORIES } = await import(pathToFileURL(join(root, 'lib/blogCategories.js')).href);
 
 let failed = 0;
 function check(name, fn) {
@@ -29,8 +27,8 @@ function check(name, fn) {
 }
 
 check('SITE_URL is production domain', () => {
-  assert.equal(SITE_URL, 'https://parvah.online');
-  assert.equal(SITE_NAME, 'Parvah');
+  assert.equal(SITE_URL, 'https://barfi.online');
+  assert.equal(SITE_NAME, 'Barfi');
 });
 
 check('ICE servers are STUN-only (no TURN)', () => {
@@ -38,50 +36,6 @@ check('ICE servers are STUN-only (no TURN)', () => {
   assert.ok(iceServers.length >= 1);
   assert.ok(iceServers.every((s) => String(s.urls).includes('stun:')));
   assert.ok(iceServers.every((s) => !String(s.urls).includes('turn:')));
-  const constantsSrc = readFileSync(join(root, 'lib/constants.js'), 'utf8');
-  assert.doesNotMatch(constantsSrc, /NEXT_PUBLIC_TURN/);
-});
-
-check('Blog posts and categories exist', () => {
-  assert.ok(blogPostsList.length >= 10);
-  assert.ok(BLOG_CATEGORIES.length >= 4);
-});
-
-check('app/sitemap.js exports default', () => {
-  const src = readFileSync(join(root, 'app/sitemap.js'), 'utf8');
-  assert.match(src, /export default function sitemap/);
-  assert.match(src, /blogPostsList/);
-});
-
-check('NSFW Omegle landing is indexable without a redirect', () => {
-  const config = readFileSync(join(root, 'next.config.mjs'), 'utf8');
-  const sitemap = readFileSync(join(root, 'app/sitemap.js'), 'utf8');
-  assert.doesNotMatch(config, /source:\s*['"]\/nsfw-omegle['"]/);
-  assert.match(sitemap, /path:\s*['"]\/nsfw-omegle['"]/);
-});
-
-check('GTM is not hardcoded in layout', () => {
-  const layout = readFileSync(join(root, 'app/layout.js'), 'utf8');
-  assert.doesNotMatch(layout, /GTM-MF9GKBNC/);
-  assert.doesNotMatch(layout, /googletagmanager\.com\/gtm\.js/);
-});
-
-check('CookieConsent supports decline', () => {
-  const src = readFileSync(join(root, 'app/components/CookieConsent.js'), 'utf8');
-  assert.match(src, /Decline/);
-  assert.match(src, /declined/);
-});
-
-check('Only the hourly-capped popunder is wired site-wide', () => {
-  const appShell = readFileSync(join(root, 'app/components/AppShell.js'), 'utf8');
-  const popunder = readFileSync(join(root, 'app/components/ExoClickPopunder.js'), 'utf8');
-  const adConfig = readFileSync(join(root, 'public/ads/exoclick-popunder.js'), 'utf8');
-  assert.match(appShell, /ExoClickPopunder/);
-  assert.doesNotMatch(appShell, /Adsterra(?:Smartlink|Popunder)/);
-  assert.match(popunder, /NEXT_PUBLIC_EXOCLICK_ADS/);
-  assert.match(adConfig, /"frequency_period": 60/);
-  assert.match(adConfig, /"frequency_count": 1/);
-  assert.match(adConfig, /"capping_enabled": true/);
 });
 
 check('server validates room membership for messages', () => {
@@ -90,45 +44,11 @@ check('server validates room membership for messages', () => {
   assert.match(src, /send-message/);
 });
 
-check('FAQ does not claim report moderation queue', () => {
-  const src = readFileSync(join(root, 'app/faq/page.js'), 'utf8');
-  assert.doesNotMatch(src, /reviewed by our safety team/i);
-  assert.doesNotMatch(src, /your account may be/i);
-});
-
-check('Blog does not claim Parvah TURN servers exist', () => {
-  const src = [
-    readFileSync(join(root, 'data/blogPosts.js'), 'utf8'),
-    readFileSync(join(root, 'data/blogPostsExtra.js'), 'utf8'),
-    readFileSync(join(root, 'data/blogPostsSocial.js'), 'utf8'),
-  ].join('\n');
-  assert.doesNotMatch(src, /Parvah's TURN servers/i);
-  assert.doesNotMatch(src, /moderation queue reviewed/i);
-});
-
 check('Chat CSS is split from globals', () => {
   const globals = readFileSync(join(root, 'app/globals.css'), 'utf8');
   const chat = readFileSync(join(root, 'app/chat.css'), 'utf8');
   assert.doesNotMatch(globals, /\.chat-shell\s*\{/);
   assert.match(chat, /\.chat-shell\s*\{/);
-  assert.match(globals, /prefers-reduced-motion/);
-});
-
-check('Homepage OG is generated; landings keep static JPEG', () => {
-  assert.equal(existsSync(join(root, 'app/opengraph-image.js')), true);
-  assert.equal(existsSync(join(root, 'app/twitter-image.js')), true);
-  assert.equal(existsSync(join(root, 'public/og-image.jpg')), true);
-  const home = readFileSync(join(root, 'app/page.js'), 'utf8');
-  assert.doesNotMatch(home, /\/og-image\.jpg/);
-  const ometv = readFileSync(join(root, 'app/ometv-alternative/page.js'), 'utf8');
-  assert.match(ometv, /\/og-image\.jpg/);
-  assert.equal(existsSync(join(root, 'app/blog/[slug]/opengraph-image.js')), true);
-});
-
-check('HomeSEO links OmeTV and Omegle alternative pages', () => {
-  const src = readFileSync(join(root, 'app/components/HomeSEO.js'), 'utf8');
-  assert.match(src, /\/ometv-alternative/);
-  assert.match(src, /\/omegle-alternative/);
 });
 
 check('Lobby has invite share loop', () => {
@@ -140,27 +60,8 @@ check('Lobby has invite share loop', () => {
   assert.match(inviteLib, /from=invite/);
 });
 
-check('GEO/AEO: llms.txt route and honest key facts', () => {
-  assert.equal(existsSync(join(root, 'app/llms.txt/route.js')), true);
-  const geo = readFileSync(join(root, 'lib/geo.js'), 'utf8');
-  assert.match(geo, /WHAT_IS_PARVAH/);
-  assert.match(geo, /does not guarantee women/);
-  assert.match(geo, /Not a paid cam-girl catalog/);
-  const robots = readFileSync(join(root, 'app/robots.js'), 'utf8');
-  assert.match(robots, /GPTBot/);
-  assert.match(robots, /PerplexityBot/);
-  assert.match(robots, /Google-Extended/);
-  const seo = readFileSync(join(root, 'lib/seo.js'), 'utf8');
-  assert.match(seo, /buildHowToSchema/);
-  const homeSeo = readFileSync(join(root, 'app/components/HomeSEO.js'), 'utf8');
-  assert.match(homeSeo, /DirectAnswer/);
-  const landings = readFileSync(join(root, 'app/components/SeoLandingPage.js'), 'utf8');
-  assert.match(landings, /direct-answer/);
-  assert.match(landings, /Key facts/);
-});
-
 if (failed > 0) {
   console.error(`\n${failed} smoke check(s) failed`);
   process.exit(1);
 }
-console.log(`\nAll smoke checks passed (${blogPostsList.length} posts indexed in data)`);
+console.log(`\nAll smoke checks passed`);

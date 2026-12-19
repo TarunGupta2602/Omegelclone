@@ -1,11 +1,11 @@
 {
-  "name": "Parvah - Free Random Video Chat",
-  "short_name": "Parvah",
+  "name": "Barfi - Free Random Video Chat",
+  "short_name": "Barfi",
   "description": "Free random video chat platform to talk to strangers online. Instant 1-on-1 live webcam chat with no registration required.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f4f7f6",
-  "theme_color": "#0f766e",
+  "background_color": "#fdf2f8",
+  "theme_color": "#db2777",
   "orientation": "portrait-primary",
   "icons": [
     {

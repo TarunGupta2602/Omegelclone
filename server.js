@@ -10,7 +10,7 @@ const allowedOrigins = process.env.ALLOWED_ORIGINS
   ? process.env.ALLOWED_ORIGINS.split(',').map((o) => o.trim())
   : dev
     ? ['http://localhost:3000', 'http://127.0.0.1:3000']
-    : ['https://parvah.online'];
+    : ['https://barfi.online'];
 
 const app = next({ dev });
 const handle = app.getRequestHandler();
@@ -225,6 +225,6 @@ app.prepare().then(() => {
 
   server.listen(port, '0.0.0.0', (err) => {
     if (err) throw err;
-    console.log(`> Parvah server ready on http://0.0.0.0:${port}`);
+    console.log(`> Barfi server ready on http://0.0.0.0:${port}`);
   });
 });

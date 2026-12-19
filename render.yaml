@@ -1,9 +1,9 @@
-# Render Blueprint — Parvah (Next.js + custom Socket.io server)
+# Render Blueprint — Barfi (Next.js + custom Socket.io server)
 # Docs: https://render.com/docs/infrastructure-as-code
 
 services:
   - type: web
-    name: parvah
+    name: barfi
     runtime: node
     plan: starter # free tier spins down — bad for WebRTC + slow for Googlebot first crawl
     region: singapore # or closest to your users
@@ -14,7 +14,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: ALLOWED_ORIGINS
-        value: https://parvah.online
+        value: https://barfi.online
       - key: GOOGLE_SITE_VERIFICATION
         sync: false # paste code from Search Console → HTML tag method
       - key: NEXT_PUBLIC_GTM_ID

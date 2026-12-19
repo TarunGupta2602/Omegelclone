@@ -7,11 +7,6 @@ const nextConfig = {
         destination: '/safety',
         permanent: true,
       },
-      {
-        source: '/blog/omegle-alternatives-why-strangerlive-is-better',
-        destination: '/blog/omegle-alternatives-why-parvah-is-better',
-        permanent: true,
-      },
       // Girls pages -> /chat-with-girls
       {
         source: '/video-chat-with-girls',
