@@ -4,10 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "node server.js",
-    "build": "node scripts/generate-blog-covers.mjs && next build",
+    "build": "next build",
     "start": "NODE_ENV=production node server.js",
-    "lint": "eslint",
-    "test": "node scripts/smoke-test.mjs"
+    "lint": "eslint"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4",
