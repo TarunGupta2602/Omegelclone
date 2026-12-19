@@ -67,10 +67,10 @@ export default function ReportModal({ onClose, onReported }) {
           This user will be blocked and skipped. Nothing is stored on our servers. For serious
           violations, email{' '}
           <a
-            href="mailto:safety@parvah.online"
-            className="text-teal-700 font-semibold hover:underline"
+            href="mailto:safety@barfi.online"
+            className="text-pink-700 font-semibold hover:underline"
           >
-            safety@parvah.online
+            safety@barfi.online
           </a>
           .
         </p>
@@ -84,7 +84,7 @@ export default function ReportModal({ onClose, onReported }) {
               id="report-reason"
               value={reason}
               onChange={(e) => setReason(e.target.value)}
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20"
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-pink-600 focus:ring-2 focus:ring-pink-600/20"
             >
               {REASONS.map((r) => (
                 <option key={r} value={r}>
@@ -104,7 +104,7 @@ export default function ReportModal({ onClose, onReported }) {
               value={details}
               onChange={(e) => setDetails(e.target.value)}
               placeholder="Describe what happened..."
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs focus:outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 resize-none"
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs focus:outline-none focus:border-pink-600 focus:ring-2 focus:ring-pink-600/20 resize-none"
             />
           </div>
 

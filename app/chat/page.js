@@ -455,7 +455,7 @@ export default function ChatPage() {
         <header className="chat-desktop-status">
           <div className="chat-desktop-status-inner">
             <div className="flex items-center gap-3 min-w-0">
-              <span className="chat-desktop-status-brand">Parvah</span>
+              <span className="chat-desktop-status-brand">Barfi</span>
               <span className={`chat-desktop-status-dot ${inRoom ? 'chat-desktop-status-dot-live' : ''}`} />
               <span className="chat-desktop-status-text">{status}</span>
             </div>
@@ -470,7 +470,7 @@ export default function ChatPage() {
       {!isLobby && (
         <div className="chat-mobile-chrome">
           <div className="chat-mobile-chrome-row">
-            <span className="chat-topbar-brand">Parvah</span>
+            <span className="chat-topbar-brand">Barfi</span>
             <span className="chat-topbar-status-pill">
               <span className={`chat-live-dot ${inRoom ? 'chat-live-dot-you' : ''}`} />
               {inRoom ? 'Connected' : isSearching ? 'Matching…' : 'Ready'}

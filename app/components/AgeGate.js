@@ -3,11 +3,19 @@
 import Link from 'next/link';
 import { useDialogA11y } from '../hooks/useDialogA11y';
 
-const STORAGE_KEY = 'parvah_age_confirmed';
+const STORAGE_KEY = 'barfi_age_confirmed';
 
 export function hasAgeConfirmation() {
   if (typeof window === 'undefined') return false;
-  return localStorage.getItem(STORAGE_KEY) === 'true';
+  // Check new key first, then fall back to old key for migration
+  if (localStorage.getItem(STORAGE_KEY) === 'true') return true;
+  // Migrate from old key if exists
+  if (localStorage.getItem('parvah_age_confirmed') === 'true') {
+    localStorage.setItem(STORAGE_KEY, 'true');
+    localStorage.removeItem('parvah_age_confirmed');
+    return true;
+  }
+  return false;
 }
 
 export default function AgeGate({ onConfirm }) {
@@ -30,11 +38,11 @@ export default function AgeGate({ onConfirm }) {
         tabIndex={-1}
         className="max-w-md w-full p-6 sm:p-8 rounded-t-3xl sm:rounded-3xl bg-white space-y-6 text-center border border-slate-200/80 pb-[max(1.5rem,env(safe-area-inset-bottom))] outline-none"
       >
-        <div className="w-16 h-16 mx-auto rounded-2xl bg-teal-800 text-white font-black text-2xl flex items-center justify-center">
+        <div className="w-16 h-16 mx-auto rounded-2xl bg-pink-600 text-white font-black text-2xl flex items-center justify-center">
           18+
         </div>
         <div className="space-y-2">
-          <p className="text-[10px] font-bold uppercase tracking-widest text-teal-700">Parvah</p>
+          <p className="text-[10px] font-bold uppercase tracking-widest text-pink-700">Barfi</p>
           <h2 id="age-gate-title" className="text-xl font-black text-slate-900">
             Adults Only — 18+
           </h2>
@@ -42,11 +50,11 @@ export default function AgeGate({ onConfirm }) {
             This site is free random video chat for adults. Matches may include flirty or intimate
             conversation between consenting adults. By continuing, you confirm you are at least 18 and
             agree to our{' '}
-            <Link href="/terms" className="text-teal-700 font-semibold hover:underline">
+            <Link href="/terms" className="text-pink-700 font-semibold hover:underline">
               Terms of Service
             </Link>{' '}
             and{' '}
-            <Link href="/safety" className="text-teal-700 font-semibold hover:underline">
+            <Link href="/safety" className="text-pink-700 font-semibold hover:underline">
               Community Guidelines
             </Link>
             .

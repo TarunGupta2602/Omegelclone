@@ -8,11 +8,6 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: '/chat',
-        destination: '/',
-        permanent: true,
-      },
-      {
         source: '/blog/omegle-alternatives-why-strangerlive-is-better',
         destination: '/blog/omegle-alternatives-why-parvah-is-better',
         permanent: true,

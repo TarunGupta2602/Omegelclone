@@ -32,21 +32,16 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
         </div>
 
         <h1 className="chat-lobby-title">
-          Random video chat
-          <span className="chat-lobby-title-glow"> no signup.</span>
+          Barfi
+          <span className="chat-lobby-title-glow"> Random Video Chat</span>
         </h1>
 
-        <nav className="chat-lobby-query-links" aria-label="Related chats">
-          <Link href="/random-video-chat">Video chat with strangers</Link>
-          <Link href="/omegle-alternative">Omegle alternative</Link>
-        </nav>
-
         <p className="chat-lobby-sub chat-lobby-sub-desktop">
-          Free 1-on-1 webcam chat — no signup. Meet someone new in seconds for talk, flirt, or real
-          connection. Adults 18+ only.
+          Connect instantly with people worldwide. No account needed — just click and start chatting.
+          Private 1-on-1 video calls. Adults 18+ only.
         </p>
         <p className="chat-lobby-sub chat-lobby-sub-mobile">
-          Free random video chat. Tap start — no signup, 18+ only.
+          Instant video connections. No signup required. 18+ only.
         </p>
 
         {waitingCount > 0 && (

@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f4f7f6;
+  --background: #fdf2f8;
   --foreground: #0f172a;
-  --page-bg: #f4f7f6;
+  --page-bg: #fdf2f8;
 
-  /* Primary brand — teal / ink (not indigo-purple) */
-  --primary-50: #f0fdfa;
-  --primary-100: #ccfbf1;
-  --primary-200: #99f6e4;
-  --primary-300: #5eead4;
-  --primary-400: #2dd4bf;
-  --primary-500: #14b8a6;
-  --primary-600: #0d9488;
-  --primary-700: #0f766e;
-  --primary-800: #115e59;
-  --primary-900: #134e4a;
+  /* Primary brand — pink / rose */
+  --primary-50: #fdf2f8;
+  --primary-100: #fce7f3;
+  --primary-200: #fbcfe8;
+  --primary-300: #f9a8d4;
+  --primary-400: #f472b6;
+  --primary-500: #ec4899;
+  --primary-600: #db2777;
+  --primary-700: #be185d;
+  --primary-800: #9d174d;
+  --primary-900: #831843;
 
   --accent-amber: #b45309;
   --accent-rose: #e11d48;
-  --accent-teal: #0f766e;
-  --accent-ink: #042f2e;
+  --accent-pink: #db2777;
+  --accent-ink: #831843;
 
   --neutral-50: #fafafa;
   --neutral-100: #f4f4f5;
@@ -38,9 +38,9 @@
   --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
   --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
 
-  --gradient-primary: linear-gradient(135deg, #0f766e 0%, #115e59 55%, #042f2e 100%);
-  --gradient-secondary: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
-  --gradient-dark: linear-gradient(135deg, #042f2e 0%, #134e4a 100%);
+  --gradient-primary: linear-gradient(135deg, #db2777 0%, #be185d 55%, #831843 100%);
+  --gradient-secondary: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);
+  --gradient-dark: linear-gradient(135deg, #831843 0%, #9d174d 100%);
 }
 
 @theme inline {
@@ -111,7 +111,7 @@ a, button, input, select, textarea, summary {
   margin-top: 3rem;
   margin-bottom: 1rem;
   padding-left: 1rem;
-  border-left: 4px solid #0f766e;
+  border-left: 4px solid #db2777;
   scroll-margin-top: 5rem;
 }
 
@@ -121,7 +121,7 @@ a, button, input, select, textarea, summary {
 
 /* Conclusion heading */
 .blog-prose h2.blog-conclusion {
-  border-left-color: #10b981;
+  border-left-color: #ec4899;
   margin-top: 3.5rem;
   padding-top: 0.5rem;
 }
@@ -172,7 +172,7 @@ a, button, input, select, textarea, summary {
 }
 
 .blog-prose li::marker {
-  color: #0f766e;
+  color: #db2777;
 }
 
 .blog-prose li strong {
@@ -195,7 +195,7 @@ a, button, input, select, textarea, summary {
 }
 
 .blog-prose th {
-  background: #f0fdfa;
+  background: #fdf2f8;
   color: #111827;
   font-weight: 700;
 }
@@ -208,25 +208,25 @@ a, button, input, select, textarea, summary {
 
 /* Links */
 .blog-prose a {
-  color: #0f766e;
+  color: #db2777;
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: #99f6e4;
+  text-decoration-color: #fbcfe8;
   text-underline-offset: 3px;
   transition: color 0.15s, text-decoration-color 0.15s;
 }
 
 .blog-prose a:hover {
-  color: #115e59;
-  text-decoration-color: #2dd4bf;
+  color: #be185d;
+  text-decoration-color: #f9a8d4;
 }
 
 /* Blockquote */
 .blog-prose blockquote {
   margin: 1.5rem 0;
   padding: 1rem 1.25rem;
-  border-left: 3px solid #0f766e;
-  background: #f9fafb;
+  border-left: 3px solid #db2777;
+  background: #fdf2f8;
   border-radius: 0 0.5rem 0.5rem 0;
   color: #4b5563;
   font-style: normal;

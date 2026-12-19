@@ -1,15 +1,7 @@
 import { Outfit, Source_Serif_4 } from 'next/font/google';
 import './globals.css';
 import AppShell from './components/AppShell';
-import Analytics from './components/Analytics';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION } from '../lib/constants';
-import { BRAND_SLOGAN } from '../lib/geo';
-import {
-  buildJsonLdGraph,
-  buildOrganizationSchema,
-  buildWebApplicationExtras,
-  stringifyJsonLd,
-} from '../lib/seo';
 
 const outfit = Outfit({
   variable: '--font-outfit',
@@ -30,94 +22,22 @@ export const viewport = {
   initialScale: 1,
   viewportFit: 'cover',
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#0f766e' },
-    { media: '(prefers-color-scheme: dark)', color: '#042f2e' },
+    { media: '(prefers-color-scheme: light)', color: '#db2777' },
+    { media: '(prefers-color-scheme: dark)', color: '#831843' },
   ],
 };
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: 'Parvah — Free Random Video Chat, No Signup',
-    template: '%s | Parvah',
-  },
+  title: 'Barfi — Random Video Chat',
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  category: 'social',
-  authors: [{ name: 'Parvah Team' }],
-  creator: SITE_NAME,
-  publisher: SITE_NAME,
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
     apple: '/apple-touch-icon-180x180.png',
   },
-  openGraph: {
-    title: 'Parvah — Free Random Video Chat, No Signup',
-    description: SITE_DESCRIPTION,
-    url: SITE_URL,
-    siteName: SITE_NAME,
-    locale: 'en_US',
-    type: 'website',
-    category: 'social',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Parvah — Free Random Video Chat, No Signup',
-    description: SITE_DESCRIPTION,
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
-  },
-  ...(process.env.GOOGLE_SITE_VERIFICATION
-    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
-    : {}),
 };
-
-const jsonLd = buildJsonLdGraph([
-  {
-    '@type': 'WebSite',
-    '@id': `${SITE_URL}/#website`,
-    name: SITE_NAME,
-    alternateName: ['Parvah Video Chat', 'Parvah Random Video Chat'],
-    url: SITE_URL,
-    description: SITE_DESCRIPTION,
-    inLanguage: 'en',
-    publisher: { '@id': `${SITE_URL}/#organization` },
-  },
-  buildOrganizationSchema(),
-  {
-    '@type': 'WebApplication',
-    '@id': `${SITE_URL}/#app`,
-    name: SITE_NAME,
-    alternateName: [
-      'Random Video Chat with Strangers',
-      'Free Random Video Chat',
-      'Parvah',
-    ],
-    url: SITE_URL,
-    description: SITE_DESCRIPTION,
-    applicationCategory: 'SocialNetworkingApplication',
-    operatingSystem: 'Web Browser',
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-    },
-    publisher: { '@id': `${SITE_URL}/#organization` },
-    ...buildWebApplicationExtras(),
-    slogan: BRAND_SLOGAN,
-  },
-]);
 
 export default function RootLayout({ children }) {
   return (
@@ -127,14 +47,9 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
         <link rel="manifest" href="/site.webmanifest" />
-        <link rel="alternate" type="application/rss+xml" title="Parvah Blog RSS" href="/blog/rss.xml" />
-        <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
-        <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: stringifyJsonLd(jsonLd) }} />
       </head>
-      <body className="min-h-screen flex flex-col bg-[var(--page-bg)] text-slate-900 selection:bg-teal-700 selection:text-white">
+      <body className="min-h-screen flex flex-col bg-[var(--page-bg)] text-slate-900 selection:bg-pink-700 selection:text-white">
         <AppShell>{children}</AppShell>
-        <Analytics />
       </body>
     </html>
   );
