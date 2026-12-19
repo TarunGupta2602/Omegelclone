@@ -231,7 +231,7 @@ pm2 restart barfi
 Optional one-liner alias:
 
 ```bash
-echo 'alias parvah-deploy="cd /var/www/barfi && git pull origin main && npm install && npm run build && pm2 restart barfi"' >> ~/.bashrc
+echo 'alias barfi-deploy="cd /var/www/barfi && git pull origin main && npm install && npm run build && pm2 restart barfi"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
