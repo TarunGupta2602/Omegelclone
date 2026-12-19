@@ -1,0 +1,94 @@
+import { SITE_NAME, SITE_URL } from '../../../lib/constants';
+import { blogPosts } from '../../../data/blogPosts';
+
+export async function generateStaticParams() {
+  return blogPosts.map((post) => ({
+    slug: post.slug,
+  }));
+}
+
+export async function generateMetadata({ params }) {
+  const post = blogPosts.find((p) => p.slug === params.slug);
+  
+  if (!post) {
+    return {
+      title: 'Post Not Found',
+    };
+  }
+
+  return {
+    title: `${post.title} - ${SITE_NAME}`,
+    description: post.description,
+    openGraph: {
+      title: post.title,
+      description: post.description,
+      url: `${SITE_URL}/blog/${post.slug}`,
+      siteName: SITE_NAME,
+      type: 'article',
+      publishedTime: post.date,
+    },
+  };
+}
+
+export default function BlogPost({ params }) {
+  const post = blogPosts.find((p) => p.slug === params.slug);
+
+  if (!post) {
+    return (
+      <main className="flex-1 bg-white min-h-screen">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <h1 className="text-4xl font-bold text-slate-900 mb-8">Post Not Found</h1>
+          <p className="text-slate-700">The blog post you're looking for doesn't exist.</p>
+        </div>
+      </main>
+    );
+  }
+
+  return (
+    <main className="flex-1 bg-white min-h-screen">
+      <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div className="mb-8">
+          <span className="inline-block px-3 py-1 bg-pink-100 text-pink-700 text-sm font-medium rounded-full mb-4">
+            {post.category}
+          </span>
+          <h1 className="text-4xl font-bold text-slate-900 mb-4">{post.title}</h1>
+          <div className="flex items-center gap-4 text-sm text-slate-600">
+            <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+            <span>·</span>
+            <span>{post.readTime}</span>
+          </div>
+        </div>
+
+        <div className="prose prose-lg max-w-none prose-pink">
+          {post.content.split('\n').map((line, index) => {
+            if (line.startsWith('# ')) {
+              return <h2 key={index} className="text-2xl font-bold text-slate-900 mt-8 mb-4">{line.slice(2)}</h2>;
+            }
+            if (line.startsWith('## ')) {
+              return <h3 key={index} className="text-xl font-semibold text-slate-900 mt-6 mb-3">{line.slice(3)}</h3>;
+            }
+            if (line.startsWith('### ')) {
+              return <h4 key={index} className="text-lg font-semibold text-slate-900 mt-4 mb-2">{line.slice(4)}</h4>;
+            }
+            if (line.startsWith('- ')) {
+              return <li key={index} className="text-slate-700 ml-6">{line.slice(2)}</li>;
+            }
+            if (line.startsWith('**') && line.endsWith('**')) {
+              return <strong key={index} className="font-semibold text-slate-900">{line.slice(2, -2)}</strong>;
+            }
+            if (line.trim() === '') {
+              return <br key={index} />;
+            }
+            return <p key={index} className="text-slate-700 mb-4">{line}</p>;
+          })}
+        </div>
+
+        <div className="mt-12 pt-8 border-t border-slate-200">
+          <a href="/" className="inline-flex items-center text-pink-600 hover:text-pink-700 font-medium">
+            ← Back to Barfi
+          </a>
+        </div>
+      </article>
+    </main>
+  );
+}
