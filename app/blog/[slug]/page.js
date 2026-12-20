@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
   return {
     title: `${post.title} - ${SITE_NAME}`,
     description: post.description,
+    alternates: {
+      canonical: `${SITE_URL}/blog/${post.slug}`,
+    },
     openGraph: {
       title: post.title,
       description: post.description,
@@ -27,6 +30,20 @@ export async function generateMetadata({ params }) {
       siteName: SITE_NAME,
       type: 'article',
       publishedTime: post.date,
+      images: [
+        {
+          url: `${SITE_URL}/og-image.jpg`,
+          width: 1200,
+          height: 630,
+          alt: post.title,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description: post.description,
+      images: [`${SITE_URL}/og-image.jpg`],
     },
   };
 }

@@ -82,13 +82,7 @@ export default function RandomVideoChatIndiaPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy & Security</h2>
           <p className="text-slate-700 mb-6">
-            Your privacy is important. Barfi uses WebRTC peer-to-peer technology, which means your video and audio 
-            connect directly to other users when possible. We do not record or store video conversations on our 
-            servers. Your IP address is used only for connection routing and is never shared with other users.
-          </p>
-          <p className="text-slate-700 mb-6">
-            Since we don't require account creation, there's no profile data to protect. Just confirm your age and 
-            start chatting. For more details, read our <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link>.
+            A camera frame can reveal details that are especially identifying in a local setting: a building sign, vehicle plate, work badge, or familiar landmark. Decide whether to show your surroundings and whether to mention your city before a call begins. Barfi does not require a profile; for information about connection data and video handling, read our <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link>.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Tips for Indian Users</h2>

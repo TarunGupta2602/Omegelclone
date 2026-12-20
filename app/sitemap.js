@@ -1,4 +1,5 @@
 import { SITE_URL } from '../lib/constants';
+import { blogPosts as posts } from '../data/blogPosts';
 
 export default function sitemap() {
   const baseUrl = SITE_URL;
@@ -28,13 +29,12 @@ export default function sitemap() {
     { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.7 },
   ];
 
-  const blogPosts = [
-    { url: `${baseUrl}/blog/random-video-chat-guide`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/blog/18-plus-video-chat-tips`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/blog/video-call-safety-guide`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/blog/omegle-alternatives-2026`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/blog/free-video-chat-no-signup`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-  ];
+  const blogPosts = posts.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(post.date),
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  }));
 
   const hindiPages = [
     { url: `${baseUrl}/hi/random-video-chat`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.8 },

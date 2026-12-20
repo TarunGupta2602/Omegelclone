@@ -45,14 +45,9 @@ export default function VideoChatWithStrangersPage() {
           </ol>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety When Chatting with Strangers</h2>
-          <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Never share personal information (full name, address, phone number)</li>
-            <li>Don't share financial details or passwords</li>
-            <li>Use a neutral background to protect your location</li>
-            <li>Be cautious about sharing social media profiles</li>
-            <li>Trust your instincts - end conversations if uncomfortable</li>
-            <li>Report inappropriate behavior immediately</li>
-          </ul>
+          <p className="text-slate-700 mb-6">
+            A good first conversation does not need to become personal. Start with low-stakes topics, avoid exchanging contact details before you are comfortable, and do not follow links or download files sent by someone you just met. If the other person ignores a boundary, end the call; report serious or rule-breaking conduct through the in-chat controls.
+          </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Tips for Better Conversations</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">

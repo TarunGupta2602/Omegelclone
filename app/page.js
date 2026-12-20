@@ -9,6 +9,7 @@ export const metadata = {
     languages: {
       'en': `${SITE_URL}/`,
       'hi': `${SITE_URL}/hi/random-video-chat`,
+      'x-default': `${SITE_URL}/`,
     },
   },
   openGraph: {
@@ -74,66 +75,34 @@ const jsonLd = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'Is Barfi free to use?',
+          name: 'How do I get my first match?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes, Barfi is completely free. No signup, no subscription, no hidden fees.',
+            text: 'Confirm that you are 18 or older, allow camera and microphone access in your browser, then join the matching queue.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Do I need to create an account?',
+          name: 'Can I choose the region of my match?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No account required. Just confirm you are 18+, allow camera access, and start chatting.',
+            text: 'No. Matching is random and Barfi does not offer a location filter.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Is my video recorded or stored?',
+          name: 'What should I check if my camera does not start?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No. We use WebRTC peer-to-peer technology. Your video connects directly to other users and is never recorded or stored on our servers.',
+            text: 'Check that your browser has camera permission for Barfi and that another application is not using the camera.',
           },
         },
         {
           '@type': 'Question',
-          name: 'What are the age requirements?',
+          name: 'How can I leave a conversation?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Barfi is strictly for adults 18 years and older. You must confirm your age before using the platform.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I use Barfi on mobile?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, Barfi works on desktop and mobile browsers that support WebRTC, including Chrome, Firefox, Safari, and Edge.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How do I report inappropriate behavior?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Use the report button during a chat or email safety@barfi.online. We take reports seriously and take action against violators.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is my IP address visible to others?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No, your IP address is not shared with other users. We only use it for connection routing and do not expose it to peers.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I skip to the next person?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, you can skip to the next person at any time using the Next button. No explanation needed.',
+            text: 'Use the in-chat next or end control whenever you want to stop a conversation.',
           },
         },
       ],
@@ -220,17 +189,10 @@ export default function Home() {
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">Stay Safe While Chatting</h2>
             <div className="prose prose-lg max-w-none text-slate-700">
               <p className="mb-6">
-                Your safety matters. Here are some quick tips for a positive experience:
+                Before you connect, check what your camera can reveal beyond your face: names on mail, screens, badges, and recognizable views can identify you. Keep the first conversation low on personal detail, and leave whenever it stops feeling comfortable.
               </p>
-              <ul className="list-disc pl-6 space-y-2 mb-6">
-                <li>Never share personal information like your full name, address, or phone number</li>
-                <li>Use a neutral background to avoid revealing your location</li>
-                <li>End the conversation immediately if you feel uncomfortable</li>
-                <li>Report users who violate our safety guidelines</li>
-                <li>Remember that you can skip to the next person at any time</li>
-              </ul>
               <p>
-                For detailed safety information, visit our <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> page.
+                If a match ignores your boundaries, end the call; use the in-chat report control for behavior that breaks the rules. Our <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> explain how to respond.
               </p>
             </div>
           </div>
@@ -241,36 +203,20 @@ export default function Home() {
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">Frequently Asked Questions</h2>
             <div className="space-y-4">
               <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">Is Barfi free to use?</summary>
-                <p className="mt-2 text-slate-600">Yes, Barfi is completely free. No signup, no subscription, no hidden fees.</p>
+                <summary className="font-semibold text-slate-900 cursor-pointer">How do I get my first match?</summary>
+                <p className="mt-2 text-slate-600">Confirm that you are 18 or older, allow camera and microphone access in your browser, then join the matching queue.</p>
               </details>
               <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">Do I need to create an account?</summary>
-                <p className="mt-2 text-slate-600">No account required. Just confirm you are 18+, allow camera access, and start chatting.</p>
+                <summary className="font-semibold text-slate-900 cursor-pointer">Can I choose the region of my match?</summary>
+                <p className="mt-2 text-slate-600">No. Matching is random and Barfi does not offer a location filter.</p>
               </details>
               <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">Is my video recorded or stored?</summary>
-                <p className="mt-2 text-slate-600">No. We use WebRTC peer-to-peer technology. Your video connects directly to other users and is never recorded or stored on our servers.</p>
+                <summary className="font-semibold text-slate-900 cursor-pointer">What should I check if my camera does not start?</summary>
+                <p className="mt-2 text-slate-600">Check that your browser has camera permission for Barfi and that another application is not using the camera.</p>
               </details>
               <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">What are the age requirements?</summary>
-                <p className="mt-2 text-slate-600">Barfi is strictly for adults 18 years and older. You must confirm your age before using the platform.</p>
-              </details>
-              <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">Can I use Barfi on mobile?</summary>
-                <p className="mt-2 text-slate-600">Yes, Barfi works on desktop and mobile browsers that support WebRTC, including Chrome, Firefox, Safari, and Edge.</p>
-              </details>
-              <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">How do I report inappropriate behavior?</summary>
-                <p className="mt-2 text-slate-600">Use the report button during a chat or email safety@barfi.online. We take reports seriously and take action against violators.</p>
-              </details>
-              <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">Is my IP address visible to others?</summary>
-                <p className="mt-2 text-slate-600">No, your IP address is not shared with other users. We only use it for connection routing and do not expose it to peers.</p>
-              </details>
-              <details className="bg-white p-4 rounded-lg shadow-sm">
-                <summary className="font-semibold text-slate-900 cursor-pointer">Can I skip to the next person?</summary>
-                <p className="mt-2 text-slate-600">Yes, you can skip to the next person at any time using the Next button. No explanation needed.</p>
+                <summary className="font-semibold text-slate-900 cursor-pointer">How can I leave a conversation?</summary>
+                <p className="mt-2 text-slate-600">Use the in-chat next or end control whenever you want to stop a conversation.</p>
               </details>
             </div>
           </div>

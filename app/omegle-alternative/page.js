@@ -70,28 +70,12 @@ export default function OmegleAlternativePage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy First</h2>
           <p className="text-slate-700 mb-6">
-            We take your privacy seriously. Unlike some platforms that log conversations or require personal data, 
-            Barfi uses WebRTC peer-to-peer technology. This means your video and audio streams connect directly 
-            to other users when possible. We do not record or store video conversations on our servers.
-          </p>
-          <p className="text-slate-700 mb-6">
-            Your IP address is used only for connection routing and is never shared with other users. We don't 
-            require you to create an account, so there's no profile data to protect. Just confirm your age and start chatting.
+            Barfi does not require an account or profile, so you can begin without submitting a registration form. Browser permissions are still required for video chat, and connection details may be processed to establish a call. Compare those requirements with the privacy policy of any alternative you consider; see the <Link href="/privacy" className="text-pink-600 hover:underline">Barfi Privacy Policy</Link> for its data practices.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Guidelines</h2>
           <p className="text-slate-700 mb-6">
-            While random video chat can be fun, it's important to stay safe. Here are some tips:
-          </p>
-          <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Never share personal information like your full name, address, or phone number</li>
-            <li>Use a neutral background to avoid revealing your location</li>
-            <li>End the conversation immediately if you feel uncomfortable</li>
-            <li>Report users who violate our guidelines using the report button</li>
-            <li>Remember that you can skip to the next person at any time</li>
-          </ul>
-          <p className="text-slate-700 mb-6">
-            For detailed safety information, visit our <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> page.
+            When switching from an older chat service, check the replacement's rules and available controls before starting a conversation. On Barfi, the age gate, report control, and option to leave a match are available as part of the chat experience. Review the current <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> before joining so you know how to respond if a conversation crosses a boundary.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">What Makes a Good Omegle Alternative</h2>
@@ -109,16 +93,16 @@ export default function OmegleAlternativePage() {
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Frequently Asked Questions</h2>
           
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
-            <summary className="font-semibold text-slate-900 cursor-pointer">Is Barfi really free?</summary>
+            <summary className="font-semibold text-slate-900 cursor-pointer">What should I compare when choosing an alternative?</summary>
             <p className="mt-2 text-slate-600">
-              Yes, Barfi is completely free. There are no subscription fees, no premium tiers, and no hidden charges.
+              Compare the current age rules, moderation and report tools, required permissions, privacy policy, and whether the service works in your browser. Features and policies can change, so check each platform directly rather than relying on an old comparison.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
-            <summary className="font-semibold text-slate-900 cursor-pointer">Do I need to download anything?</summary>
+            <summary className="font-semibold text-slate-900 cursor-pointer">Does Barfi reproduce Omegle's exact features?</summary>
             <p className="mt-2 text-slate-600">
-              No downloads required. Barfi runs entirely in your web browser. Just visit the site and start chatting.
+              No. Barfi offers browser-based random video matching, but it is a separate service with its own interface, rules, and feature set.
             </p>
           </details>
 

@@ -84,34 +84,16 @@ export default function FreeVideoChatWithStrangersPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy & No-Signup Approach</h2>
           <p className="text-slate-700 mb-6">
-            Many video chat platforms require you to create an account, provide personal information, or link social 
-            media profiles. Barfi takes a different approach. We don't require signup because:
+            Skipping registration means you do not create a Barfi profile, but it does not make a live video call anonymous: your face, voice, surroundings, and anything you choose to say are visible to the person you meet. Keep the camera frame intentional and decide what you want to share before joining.
           </p>
-          <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Your privacy matters — no profile data to protect or potentially leak</li>
-            <li>It's faster — jump straight into chatting without forms or verification steps</li>
-            <li>It's anonymous — you control what you share in each conversation</li>
-            <li>It's accessible — no email or phone number needed to get started</li>
-          </ul>
           <p className="text-slate-700 mb-6">
-            We use WebRTC peer-to-peer technology, which means your video and audio connect directly to other users 
-            when possible. We do not record or store video conversations on our servers. For more details, read our 
-            <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link>.
+            Video and audio use WebRTC and connect directly when possible; Barfi does not record or store video conversations on its servers. Read the <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link> for details about connection data and browser permissions.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Staying Safe While Video Chatting</h2>
           <p className="text-slate-700 mb-6">
-            Your safety is important. Here are essential tips for video chatting with strangers:
+            No-signup access gets you to a match quickly, so decide your boundaries before the call begins. Avoid moving to external links or sharing a phone number just because a stranger asks. Leave a call that feels wrong, and use the report control for behavior that breaks the rules.
           </p>
-          <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Never share personal information like your full name, address, or phone number</li>
-            <li>Don't share financial details, passwords, or sensitive information</li>
-            <li>Be cautious about sharing social media profiles or external links</li>
-            <li>Use a neutral background to avoid revealing your location</li>
-            <li>End the conversation immediately if you feel uncomfortable</li>
-            <li>Report users who violate our safety guidelines</li>
-            <li>Remember you can skip to the next person at any time</li>
-          </ul>
           <p className="text-slate-700 mb-6">
             For complete safety guidelines, visit our <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> page.
           </p>

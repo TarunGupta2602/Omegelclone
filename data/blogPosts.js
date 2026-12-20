@@ -469,89 +469,49 @@ Adult video chat can be a fun way to meet new people when used responsibly. By f
     content: `
 # Video Call Safety Guide: Protect Yourself While Chatting Online
 
-Video calls have become a common way to communicate, but it's important to understand how to protect yourself while chatting online. This guide covers essential safety practices for video calls.
+Video calls happen in many places: work meetings, support sessions, classes, and social apps. Each has different controls, so use this practical setup checklist to limit accidental exposure before, during, and after a call.
 
-## Why Video Call Safety Matters
+## Check the Invitation Before Joining
 
-Video calls reveal more than just your face - they can expose your location, personal belongings, and other sensitive information. Understanding these risks helps you stay safe.
+- Confirm the meeting was expected and the invitation came from the person or organization you intended.
+- Read the website address before signing in; do not enter a password on an unfamiliar page opened from a chat message.
+- If a call asks you to install an extension or download a file, verify that request through a separate trusted channel.
+- Join from the service's official app or website rather than an unexpected shortened link.
 
-## Before the Call
+## Set Up Your Device
 
-### Check Your Background
-- Remove personal items like family photos, diplomas, or mail
-- Use a neutral background or virtual background
-- Ensure no sensitive documents are visible
-- Close windows or curtains to hide your location
+### Review Camera and Microphone Access
+- Close apps that do not need camera or microphone access.
+- Check the browser or operating-system permission indicator before joining.
+- Mute your microphone while you are not speaking in larger calls.
+- Revoke site permissions later if you no longer use that service.
 
-### Test Your Equipment
-- Check your camera and microphone before starting
-- Ensure good lighting without revealing too much
-- Test your internet connection
-- Close unnecessary applications
+### Prepare What the Camera Can See
+- Frame the camera so unrelated people, documents, and screens stay out of view.
+- Turn off desktop notifications if a screen share or recording is planned.
+- Check the screen-sharing picker carefully; share one window instead of the entire desktop when possible.
+- Avoid leaving private tabs or messages visible behind the meeting.
 
-## During the Call
+## Use the Meeting Controls
 
-### What Not to Share
-- Your full name or address
-- Financial information or account numbers
-- Passwords or security answers
-- Your workplace or school
-- Family members' information
+Before discussing sensitive information, check who is in the call and whether the app indicates recording or transcription. Ask the host what is being captured if that is unclear. In a group meeting, use the participant list and host controls to understand who can join; do not assume a meeting link is private just because it was sent directly to you.
 
-### Privacy Settings
-- Use platform privacy features when available
-- Be aware of recording capabilities
-- Check who else might be on the call
-- Use end-to-end encrypted platforms when possible
-
-## Handling Uncomfortable Situations
-
-### If Someone Makes You Uncomfortable
-- End the call immediately
-- Don't feel obligated to explain why
-- Block the user if possible
-- Report the behavior to platform moderators
-
-### If You Suspect Recording
-- Ask directly if you're being recorded
-- End the call if you're not comfortable
-- Report the user to the platform
-- Be aware of local recording laws
-
-## Barfi Safety Features
-
-Barfi includes several safety features for video calls:
-
-- **No recording** - platform doesn't record conversations
-- **Peer-to-peer** - direct connection when possible
-- **Report system** - easily report issues
-- **Block feature** - block problematic users
-- **Skip anytime** - leave conversations freely
-
-## Best Practices
-
-### General Safety
-- Trust your instincts
-- Don't share more than necessary
-- Keep conversations appropriate
-- Take breaks if needed
-
-### Technical Safety
-- Use strong, unique passwords
-- Enable two-factor authentication
-- Keep software updated
-- Use secure networks
+If you need to show a document, share only the relevant window and stop sharing as soon as you finish. A screen share can expose notifications, account names, browser tabs, or files outside the document you meant to present.
 
 ## After the Call
 
-- Clear your browser history if needed
-- Remove any temporary files
-- Review your privacy settings
-- Report any issues to support
+- Stop screen sharing and leave the meeting when finished.
+- Close any files opened for the call and review temporary downloads before keeping them.
+- Sign out on shared devices and remove permissions you no longer need.
+- If a call included unexpected recording, impersonation, or suspicious links, report it to the service and your organization when relevant.
+
+## A Note About Barfi
+
+Barfi is a browser-based random video chat service rather than a scheduled meeting room. Its in-chat report and leave controls are designed for one-to-one matches. For service-specific data handling, review the Barfi Privacy Policy before using the chat.
 
 ## Conclusion
 
-Video call safety is about being aware and prepared. By following these guidelines and using platforms with good security features like Barfi, you can enjoy video conversations while protecting your privacy.
+Good video-call security is mostly preparation: verify the invitation, limit permissions, control what is shared, and check the meeting's participant and recording controls. These steps apply across workplace and personal video tools, even though each service labels its settings differently.
     `
   },
   {

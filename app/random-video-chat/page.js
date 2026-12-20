@@ -52,13 +52,9 @@ export default function RandomVideoChatPage() {
           </ol>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Tips for Random Video Chat</h2>
-          <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Never share personal information (name, address, phone)</li>
-            <li>Use a neutral background to protect your privacy</li>
-            <li>Trust your instincts - end conversations if uncomfortable</li>
-            <li>Use the report feature for inappropriate behavior</li>
-            <li>Don't feel obligated to continue any conversation</li>
-          </ul>
+          <p className="text-slate-700 mb-6">
+            Random matching means you cannot know who will appear next. Keep anything identifying out of the camera frame, and treat requests to move to another site or share contact details as a reason to pause. You can leave a match without explaining; use the report control when conduct violates the platform rules.
+          </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Features</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
@@ -85,27 +81,19 @@ export default function RandomVideoChatPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Frequently Asked Questions</h2>
           
-          <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Is random video chat safe?</h3>
+          <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">How does random matching work?</h3>
           <p className="text-slate-700 mb-4">
-            When used responsibly and following safety guidelines, random video chat can be safe. 
-            Barfi includes age verification, report features, and moderation to help protect users.
+            When you join the queue, Barfi pairs you with an available participant. Matches are random; you cannot select a specific person or guarantee where they are from.
           </p>
 
-          <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Do I need to create an account?</h3>
+          <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Can I end a match whenever I want?</h3>
           <p className="text-slate-700 mb-4">
-            No! Barfi requires no signup or registration. Just visit the site, confirm your age, 
-            and start chatting immediately.
+            Yes. Use the next or end control to leave a conversation at any point. You do not need to negotiate or give a reason to end a call.
           </p>
 
-          <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Can I use random video chat on my phone?</h3>
+          <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Why might a match take longer?</h3>
           <p className="text-slate-700 mb-4">
-            Yes, Barfi works on both desktop and mobile browsers, so you can random video chat 
-            from anywhere with an internet connection.
-          </p>
-
-          <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Is it really free?</h3>
-          <p className="text-slate-700 mb-4">
-            Yes, Barfi is completely free with no hidden costs, premium features, or subscriptions.
+            Matching depends on other people being online and available. If the queue is quiet, wait a little and check that your connection is stable before trying again.
           </p>
         </div>
       </div>

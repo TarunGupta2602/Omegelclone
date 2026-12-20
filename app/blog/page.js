@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
+import { blogPosts } from '../../data/blogPosts';
 
 export const metadata = {
   title: 'Blog - Barfi Random Video Chat',
@@ -30,51 +31,6 @@ export const metadata = {
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
-
-const blogPosts = [
-  {
-    slug: 'video-chat-safety-tips',
-    title: 'Video Chat Safety Tips: How to Stay Safe Online',
-    description: 'Essential safety tips for video chatting with strangers. Learn how to protect your privacy and stay safe while meeting new people online.',
-    date: '2024-01-15',
-  },
-  {
-    slug: 'webrtc-privacy-explained',
-    title: 'WebRTC Privacy Explained: How Your Video Stays Private',
-    description: 'Understand how WebRTC peer-to-peer technology works and why it keeps your video conversations private and secure.',
-    date: '2024-01-10',
-  },
-  {
-    slug: 'video-chat-etiquette',
-    title: 'Video Chat Etiquette: Being a Good Online Conversationalist',
-    description: 'Learn the dos and don\'ts of video chatting etiquette. How to be respectful, engaging, and considerate during random video calls.',
-    date: '2024-01-05',
-  },
-  {
-    slug: '18-plus-video-chat-tips',
-    title: '18+ Video Chat Tips: Stay Safe While Meeting Adults Online',
-    description: 'Essential tips for safe adult video chatting. Learn how to protect yourself, verify age, and have appropriate conversations on 18+ video chat platforms.',
-    date: '2026-01-14',
-  },
-  {
-    slug: 'video-call-safety-guide',
-    title: 'Video Call Safety Guide: Protect Yourself While Chatting Online',
-    description: 'Complete guide to staying safe on video calls. Learn about privacy settings, what to share, and how to handle uncomfortable situations during video chats.',
-    date: '2026-01-13',
-  },
-  {
-    slug: 'omegle-alternatives-2026',
-    title: 'Best Omegle Alternatives 2026: Top Random Video Chat Sites',
-    description: 'Discover the best Omegle alternatives in 2026. Compare features, safety, and user experience of top random video chat platforms including Barfi.',
-    date: '2026-01-12',
-  },
-  {
-    slug: 'free-video-chat-no-signup',
-    title: 'Free Video Chat No Signup: Best Platforms for Instant Connections',
-    description: 'Looking for free video chat without signup? Discover the best platforms that let you start chatting instantly without creating an account, including Barfi.',
-    date: '2026-01-11',
-  },
-];
 
 export default function BlogPage() {
   return (
