@@ -41,9 +41,11 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'WebApplication',
+      '@id': `${SITE_URL}/#app`,
       name: SITE_NAME,
       url: SITE_URL,
       description: 'Barfi is a free random video chat platform. Connect with strangers instantly through 1-on-1 webcam calls. No signup required. Adults 18+ only.',
+      provider: { '@id': `${SITE_URL}/#organization` },
       applicationCategory: 'SocialNetworkingApplication',
       operatingSystem: 'Web Browser',
       browserRequirements: 'Requires JavaScript and WebRTC support',
@@ -57,56 +59,6 @@ const jsonLd = {
         requiredMinAge: 18,
       },
     },
-    {
-      '@type': 'Organization',
-      name: SITE_NAME,
-      url: SITE_URL,
-      logo: `${SITE_URL}/og-image.jpg`,
-      description: 'Free random video chat platform for adults 18+',
-      contactPoint: {
-        '@type': 'ContactPoint',
-        email: 'support@barfi.online',
-        contactType: 'customer service',
-        availableLanguage: 'English',
-      },
-    },
-    {
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'How do I get my first match?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Confirm that you are 18 or older, allow camera and microphone access in your browser, then join the matching queue.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can I choose the region of my match?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Matching is random and Barfi does not offer a location filter.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What should I check if my camera does not start?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Check that your browser has camera permission for Barfi and that another application is not using the camera.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How can I leave a conversation?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Use the in-chat next or end control whenever you want to stop a conversation.',
-          },
-        },
-      ],
-    },
   ],
 };
 
@@ -115,7 +67,7 @@ export default function Home() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
       <ChatPage />
     </>

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../../lib/constants';
 import { blogPosts } from '../../../data/blogPosts';
 
@@ -57,15 +58,36 @@ export default async function BlogPost({ params }) {
       <main className="flex-1 bg-white min-h-screen">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <h1 className="text-4xl font-bold text-slate-900 mb-8">Post Not Found</h1>
-          <p className="text-slate-700">The blog post you're looking for doesn't exist.</p>
+          <p className="text-slate-700">The blog post you&apos;re looking for doesn&apos;t exist.</p>
         </div>
       </main>
     );
   }
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: post.title,
+    description: post.description,
+    image: `${SITE_URL}/og-image.jpg`,
+    datePublished: post.date,
+    author: {
+      '@type': 'Organization',
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
+  };
+
   return (
-    <main className="flex-1 bg-white min-h-screen">
-      <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
+      <main className="flex-1 bg-white min-h-screen">
+        <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="mb-8">
           <span className="inline-block px-3 py-1 bg-pink-100 text-pink-700 text-sm font-medium rounded-full mb-4">
             {post.category}
@@ -103,11 +125,12 @@ export default async function BlogPost({ params }) {
         </div>
 
         <div className="mt-12 pt-8 border-t border-slate-200">
-          <a href="/" className="inline-flex items-center text-pink-600 hover:text-pink-700 font-medium">
+          <Link href="/" className="inline-flex items-center text-pink-600 hover:text-pink-700 font-medium">
             ← Back to Barfi
-          </a>
+          </Link>
         </div>
-      </article>
-    </main>
+        </article>
+      </main>
+    </>
   );
 }

@@ -31,15 +31,59 @@ export const metadata = {
   },
 };
 
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Is Barfi free to use?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes, Barfi is completely free. There are no subscription fees, no hidden charges, and no premium tiers. You can use all features without paying anything.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do I need to create an account?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'No account is required. Confirm you are 18 or older, allow camera and microphone access in your browser, and start chatting. No registration is needed.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Is my video recorded or stored?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Barfi does not record, store, or archive video conversations on its servers. Video and audio connect directly to other users when possible using WebRTC peer-to-peer technology.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What are the age requirements?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Barfi is strictly for adults 18 years and older. You must confirm your age before using the platform. Minors are prohibited.',
+      },
+    },
+  ],
+};
+
 export default function FAQPage() {
   return (
-    <main className="flex-1 bg-white min-h-screen">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h1 className="text-4xl font-bold text-pink-600 mb-8">Frequently Asked Questions</h1>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
+      />
+      <main className="flex-1 bg-white min-h-screen">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <h1 className="text-4xl font-bold text-pink-600 mb-8">Frequently Asked Questions</h1>
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Find answers to common questions about Barfi random video chat. Can't find what you're looking for? 
+            Find answers to common questions about Barfi random video chat. Can&apos;t find what you&apos;re looking for?
             Visit our <Link href="/contact" className="text-pink-600 hover:underline">Contact page</Link> to reach us.
           </p>
 
@@ -99,7 +143,7 @@ export default function FAQPage() {
             <summary className="font-semibold text-slate-900 cursor-pointer">Can others record me?</summary>
             <p className="mt-2 text-slate-600">
               While we cannot control what other users do on their devices, recording others without consent is against 
-              our terms of service. If you suspect you're being recorded without consent, report the user immediately.
+              our terms of service. If you suspect you&apos;re being recorded without consent, report the user immediately.
             </p>
           </details>
 
@@ -142,7 +186,7 @@ export default function FAQPage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Why is my video not working?</summary>
             <p className="mt-2 text-slate-600">
-              Make sure you've granted camera and microphone permissions in your browser. Check that no other application 
+              Make sure you&apos;ve granted camera and microphone permissions in your browser. Check that no other application
               is using your camera. Try refreshing the page or switching to a different browser.
             </p>
           </details>
@@ -151,21 +195,21 @@ export default function FAQPage() {
             <summary className="font-semibold text-slate-900 cursor-pointer">Why is the connection poor?</summary>
             <p className="mt-2 text-slate-600">
               Video quality depends on your internet connection. Close other applications that use bandwidth, move closer 
-              to your Wi-Fi router, or try a wired connection if possible. Both users' connections affect the call quality.
+              to your Wi-Fi router, or try a wired connection if possible. Both users&apos; connections affect the call quality.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
-            <summary className="font-semibold text-slate-900 cursor-pointer">Why can't I find a match?</summary>
+            <summary className="font-semibold text-slate-900 cursor-pointer">Why can&apos;t I find a match?</summary>
             <p className="mt-2 text-slate-600">
-              If you're waiting longer than usual, it may be due to low user activity in your region or time of day. 
+              If you&apos;re waiting longer than usual, it may be due to low user activity in your region or time of day.
               Try again later. The matching system pairs users randomly, so wait times can vary.
             </p>
           </details>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Still Have Questions?</h2>
           <p className="text-slate-700 mb-4">
-            If you couldn't find the answer you're looking for, please reach out to us:
+            If you couldn&apos;t find the answer you&apos;re looking for, please reach out to us:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700">
             <li>General questions: <a href="mailto:support@barfi.online" className="text-pink-600 hover:underline">support@barfi.online</a></li>
@@ -173,7 +217,8 @@ export default function FAQPage() {
             <li>Privacy inquiries: <a href="mailto:privacy@barfi.online" className="text-pink-600 hover:underline">privacy@barfi.online</a></li>
           </ul>
         </div>
-      </div>
-    </main>
+        </div>
+      </main>
+    </>
   );
 }
