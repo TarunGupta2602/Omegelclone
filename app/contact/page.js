@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { SITE_NAME, SITE_URL, SUPPORT_EMAIL } from '../../lib/constants';
 
 export const metadata = {
