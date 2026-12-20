@@ -16,6 +16,9 @@ export default function Footer() {
             <Link href="/safety" className="hover:text-pink-600 transition-colors">
               Safety
             </Link>
+            <Link href="/faq" className="hover:text-pink-600 transition-colors">
+              FAQ
+            </Link>
           </div>
           <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-rose-700">
             <span className="w-1.5 h-1.5 rounded-full bg-rose-500" aria-hidden="true" />

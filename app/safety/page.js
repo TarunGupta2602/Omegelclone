@@ -1,8 +1,33 @@
-import { SITE_NAME } from '../../lib/constants';
+import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
-  title: `Safety Guidelines - ${SITE_NAME}`,
-  description: `Safety guidelines for ${SITE_NAME}. Stay safe while video chatting with strangers.`,
+  title: 'Safety Guidelines - Barfi Random Video Chat',
+  description: 'Safety guidelines for using Barfi random video chat. Learn how to stay safe while video chatting with strangers online.',
+  alternates: {
+    canonical: `${SITE_URL}/safety`,
+  },
+  openGraph: {
+    title: 'Safety Guidelines - Barfi Random Video Chat',
+    description: 'Safety guidelines for using Barfi random video chat. Learn how to stay safe while video chatting with strangers online.',
+    url: `${SITE_URL}/safety`,
+    siteName: SITE_NAME,
+    locale: 'en_US',
+    type: 'website',
+    images: [
+      {
+        url: `${SITE_URL}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: 'Barfi - Safety Guidelines',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Safety Guidelines - Barfi Random Video Chat',
+    description: 'Safety guidelines for using Barfi random video chat. Learn how to stay safe while video chatting with strangers online.',
+    images: [`${SITE_URL}/og-image.jpg`],
+  },
 };
 
 export default function SafetyPage() {
@@ -27,7 +52,7 @@ export default function SafetyPage() {
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Be Respectful</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
             <li>Treat others with respect and kindness</li>
-            <li>Ask for consent before sharing explicit content</li>
+            <li>Nudity and sexual content are strictly prohibited</li>
             <li>Respect boundaries - if someone says no, respect it</li>
             <li>Avoid harassment, hate speech, or offensive language</li>
           </ul>

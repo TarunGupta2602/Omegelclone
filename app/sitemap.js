@@ -2,7 +2,7 @@ import { SITE_URL } from '../lib/constants';
 
 export default function sitemap() {
   const baseUrl = SITE_URL;
-  
+
   const staticPages = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: 'daily', priority: 1.0 },
     { url: `${baseUrl}/chat`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
@@ -11,6 +11,21 @@ export default function sitemap() {
     { url: `${baseUrl}/terms`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.3 },
     { url: `${baseUrl}/safety`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/contact`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.3 },
+    { url: `${baseUrl}/faq`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
+  ];
+
+  const landingPages = [
+    { url: `${baseUrl}/random-video-chat`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+    { url: `${baseUrl}/video-chat-with-strangers`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+    { url: `${baseUrl}/adult-video-chat`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+    { url: `${baseUrl}/free-video-call`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+    { url: `${baseUrl}/omegle-alternative`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+    { url: `${baseUrl}/random-video-chat-india`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+    { url: `${baseUrl}/free-video-chat-with-strangers`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+  ];
+
+  const blogIndex = [
+    { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.7 },
   ];
 
   const blogPosts = [
@@ -21,12 +36,9 @@ export default function sitemap() {
     { url: `${baseUrl}/blog/free-video-chat-no-signup`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
   ];
 
-  const landingPages = [
-    { url: `${baseUrl}/random-video-chat`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/video-chat-with-strangers`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/adult-video-chat`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/free-video-call`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
+  const hindiPages = [
+    { url: `${baseUrl}/hi/random-video-chat`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.8 },
   ];
 
-  return [...staticPages, ...blogPosts, ...landingPages];
+  return [...staticPages, ...landingPages, ...blogIndex, ...blogPosts, ...hindiPages];
 }

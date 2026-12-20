@@ -1,8 +1,33 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
-  title: `About ${SITE_NAME}`,
-  description: `Learn about ${SITE_NAME} - a free random video chat platform for adults 18+. No signup required.`,
+  title: 'About Barfi - Free Random Video Chat Platform',
+  description: 'Learn about Barfi, a free random video chat platform for adults 18+. Connect with strangers instantly through 1-on-1 webcam calls with no signup required.',
+  alternates: {
+    canonical: `${SITE_URL}/about`,
+  },
+  openGraph: {
+    title: 'About Barfi - Free Random Video Chat Platform',
+    description: 'Learn about Barfi, a free random video chat platform for adults 18+. Connect with strangers instantly through 1-on-1 webcam calls with no signup required.',
+    url: `${SITE_URL}/about`,
+    siteName: SITE_NAME,
+    locale: 'en_US',
+    type: 'website',
+    images: [
+      {
+        url: `${SITE_URL}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: 'Barfi - About Us',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'About Barfi - Free Random Video Chat Platform',
+    description: 'Learn about Barfi, a free random video chat platform for adults 18+. Connect with strangers instantly through 1-on-1 webcam calls with no signup required.',
+    images: [`${SITE_URL}/og-image.jpg`],
+  },
 };
 
 export default function AboutPage() {
@@ -44,8 +69,8 @@ export default function AboutPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Age Requirement</h2>
           <p className="text-slate-700 mb-6">
-            Barfi is strictly for adults 18 years and older. We enforce age verification to ensure 
-            a safe environment for all users. Minors are strictly prohibited from using this platform.
+            Barfi is strictly for adults 18 years and older. Users must confirm they are 18+ before using Barfi.
+            Minors are strictly prohibited from using this platform.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy & Security</h2>

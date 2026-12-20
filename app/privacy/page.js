@@ -1,8 +1,33 @@
-import { SITE_NAME } from '../../lib/constants';
+import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
-  title: `Privacy Policy - ${SITE_NAME}`,
-  description: `Privacy policy for ${SITE_NAME}. Learn how we protect your data and privacy.`,
+  title: 'Privacy Policy - Barfi Random Video Chat',
+  description: 'Privacy policy for Barfi random video chat. Learn how we protect your data and privacy with WebRTC peer-to-peer technology.',
+  alternates: {
+    canonical: `${SITE_URL}/privacy`,
+  },
+  openGraph: {
+    title: 'Privacy Policy - Barfi Random Video Chat',
+    description: 'Privacy policy for Barfi random video chat. Learn how we protect your data and privacy with WebRTC peer-to-peer technology.',
+    url: `${SITE_URL}/privacy`,
+    siteName: SITE_NAME,
+    locale: 'en_US',
+    type: 'website',
+    images: [
+      {
+        url: `${SITE_URL}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: 'Barfi - Privacy Policy',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Privacy Policy - Barfi Random Video Chat',
+    description: 'Privacy policy for Barfi random video chat. Learn how we protect your data and privacy with WebRTC peer-to-peer technology.',
+    images: [`${SITE_URL}/og-image.jpg`],
+  },
 };
 
 export default function PrivacyPage() {

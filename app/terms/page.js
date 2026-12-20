@@ -1,8 +1,33 @@
-import { SITE_NAME } from '../../lib/constants';
+import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
-  title: `Terms of Service - ${SITE_NAME}`,
-  description: `Terms of service for ${SITE_NAME}. Rules and guidelines for using our platform.`,
+  title: 'Terms of Service - Barfi Random Video Chat',
+  description: 'Terms of service for Barfi random video chat. Rules and guidelines for using our platform safely and responsibly.',
+  alternates: {
+    canonical: `${SITE_URL}/terms`,
+  },
+  openGraph: {
+    title: 'Terms of Service - Barfi Random Video Chat',
+    description: 'Terms of service for Barfi random video chat. Rules and guidelines for using our platform safely and responsibly.',
+    url: `${SITE_URL}/terms`,
+    siteName: SITE_NAME,
+    locale: 'en_US',
+    type: 'website',
+    images: [
+      {
+        url: `${SITE_URL}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: 'Barfi - Terms of Service',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Terms of Service - Barfi Random Video Chat',
+    description: 'Terms of service for Barfi random video chat. Rules and guidelines for using our platform safely and responsibly.',
+    images: [`${SITE_URL}/og-image.jpg`],
+  },
 };
 
 export default function TermsPage() {

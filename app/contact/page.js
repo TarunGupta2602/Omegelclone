@@ -1,8 +1,33 @@
-import { SITE_NAME, SUPPORT_EMAIL } from '../../lib/constants';
+import { SITE_NAME, SITE_URL, SUPPORT_EMAIL } from '../../lib/constants';
 
 export const metadata = {
-  title: `Contact - ${SITE_NAME}`,
-  description: `Contact ${SITE_NAME} for support, questions, or feedback.`,
+  title: 'Contact Us - Barfi Random Video Chat Support',
+  description: 'Contact Barfi for support, safety reports, or privacy inquiries. Get help with your random video chat experience.',
+  alternates: {
+    canonical: `${SITE_URL}/contact`,
+  },
+  openGraph: {
+    title: 'Contact Us - Barfi Random Video Chat Support',
+    description: 'Contact Barfi for support, safety reports, or privacy inquiries. Get help with your random video chat experience.',
+    url: `${SITE_URL}/contact`,
+    siteName: SITE_NAME,
+    locale: 'en_US',
+    type: 'website',
+    images: [
+      {
+        url: `${SITE_URL}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: 'Barfi - Contact Us',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Contact Us - Barfi Random Video Chat Support',
+    description: 'Contact Barfi for support, safety reports, or privacy inquiries. Get help with your random video chat experience.',
+    images: [`${SITE_URL}/og-image.jpg`],
+  },
 };
 
 export default function ContactPage() {
@@ -18,7 +43,7 @@ export default function ContactPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">General Support</h2>
           <p className="text-slate-700 mb-4">
-            For general questions, technical issues, or account-related inquiries:
+            For general questions or technical issues:
           </p>
           <a 
             href={`mailto:${SUPPORT_EMAIL}`}
@@ -66,7 +91,7 @@ export default function ContactPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">FAQ</h2>
           <p className="text-slate-700 mb-4">
-            Before contacting us, check our FAQ section for quick answers to common questions.
+            Before contacting us, check our <Link href="/faq" className="text-pink-600 hover:underline">FAQ section</Link> for quick answers to common questions.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Business Inquiries</h2>
