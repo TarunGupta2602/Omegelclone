@@ -63,8 +63,9 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">3. Cookies</h2>
           <p className="text-slate-700 mb-6">
-            We use minimal cookies for essential functionality only, such as remembering your age 
-            confirmation preference. We do not use tracking cookies for advertising purposes.
+            We use browser storage to remember your age confirmation and limit the frequency of
+            advertising scripts. The popunder frequency limit is stored locally in your browser and
+            allows at most one script load per 60 minutes.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">4. Data Retention</h2>
@@ -77,6 +78,13 @@ export default function PrivacyPage() {
           <p className="text-slate-700 mb-6">
             We use third-party STUN servers (Google, Cloudflare) to facilitate WebRTC connections. 
             These services do not store your video or audio data.
+          </p>
+          <p className="text-slate-700 mb-6">
+            We also display an Adsterra-sponsored link and popunder advertisement. The popunder
+            script loads only after age confirmation and is limited to one load per 60 minutes per
+            browser. Adsterra and the destination of the sponsored link may collect technical
+            information, such as your IP address and browser details, and may use cookies or similar
+            technologies under their own privacy policies.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">6. Your Rights</h2>

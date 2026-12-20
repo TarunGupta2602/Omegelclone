@@ -65,6 +65,7 @@ export default function AgeGate({ onConfirm }) {
             type="button"
             onClick={() => {
               localStorage.setItem(STORAGE_KEY, 'true');
+              window.dispatchEvent(new Event('barfi-age-confirmed'));
               onConfirm();
             }}
             className="chat-cta-primary w-full py-3.5 rounded-xl font-black text-sm text-white"

@@ -1,6 +1,7 @@
 import { Outfit, Source_Serif_4 } from 'next/font/google';
 import './globals.css';
 import AppShell from './components/AppShell';
+import AdsterraPopunder from './components/AdsterraPopunder';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION } from '../lib/constants';
 
 const outfit = Outfit({
@@ -49,6 +50,7 @@ export default function RootLayout({ children }) {
         <link rel="manifest" href="/site.webmanifest" />
       </head>
       <body className="min-h-screen flex flex-col bg-[var(--page-bg)] text-slate-900 selection:bg-pink-700 selection:text-white">
+        <AdsterraPopunder />
         <AppShell>{children}</AppShell>
       </body>
     </html>

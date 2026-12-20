@@ -23,6 +23,14 @@ export default function Footer() {
             <Link href="/blog" className="hover:text-pink-600 transition-colors">
               Blog
             </Link>
+            <a
+              href="https://asiaso.org/4/fc76015708740747d3e36e858e6d4075"
+              target="_blank"
+              rel="sponsored nofollow noopener noreferrer"
+              className="hover:text-pink-600 transition-colors"
+            >
+              Sponsored
+            </a>
           </div>
           <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-rose-700">
             <span className="w-1.5 h-1.5 rounded-full bg-rose-500" aria-hidden="true" />
