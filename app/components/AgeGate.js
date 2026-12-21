@@ -47,8 +47,8 @@ export default function AgeGate({ onConfirm }) {
             Adults Only — 18+
           </h2>
           <p id="age-gate-desc" className="text-sm text-slate-600 leading-relaxed">
-            This site is free random video chat for adults. Matches may include flirty or intimate
-            conversation between consenting adults. By continuing, you confirm you are at least 18 and
+            Chat is intended for adults 18 and older. Continuing is a self-declaration; it is not an
+            independent age-verification check. By continuing, you confirm you are at least 18 and
             agree to our{' '}
             <Link href="/terms" className="text-pink-700 font-semibold hover:underline">
               Terms of Service

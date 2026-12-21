@@ -26,7 +26,6 @@ export default function ChatControlBar({
   onStart,
   onSkip,
   onStop,
-  onReport,
   onBlock,
   onToggleAudio,
   onToggleVideo,
@@ -73,12 +72,18 @@ export default function ChatControlBar({
       <div className="chat-control-secondary">
         {inRoom && peerId && (
           <>
-            <ControlIconButton onClick={onReport} label="Report user" danger>
-              <IconFlag className="w-[18px] h-[18px]" />
-            </ControlIconButton>
             <ControlIconButton onClick={onBlock} label="Block and skip">
               <IconBlock className="w-[18px] h-[18px]" />
             </ControlIconButton>
+            <a
+              href="mailto:safety@barfi.online?subject=Barfi%20safety%20concern"
+              aria-label="Email the safety team"
+              title="Email the safety team"
+              className="chat-icon-btn chat-icon-btn-danger"
+            >
+              <span className="sr-only">Email safety@barfi.online</span>
+              <IconFlag className="w-[18px] h-[18px]" />
+            </a>
           </>
         )}
         <ControlIconButton onClick={onToggleAudio} label={isAudioMuted ? 'Unmute' : 'Mute'} active={isAudioMuted}>
