@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { SITE_NAME, SITE_URL } from '../../../lib/constants';
 import { blogPosts } from '../../../data/blogPosts';
 
@@ -30,7 +31,6 @@ export async function generateMetadata({ params }) {
       url: `${SITE_URL}/blog/${post.slug}`,
       siteName: SITE_NAME,
       type: 'article',
-      publishedTime: post.date,
       images: [
         {
           url: `${SITE_URL}/og-image.jpg`,
@@ -54,14 +54,7 @@ export default async function BlogPost({ params }) {
   const post = blogPosts.find((p) => p.slug === slug);
 
   if (!post) {
-    return (
-      <main className="flex-1 bg-white min-h-screen">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <h1 className="text-4xl font-bold text-slate-900 mb-8">Post Not Found</h1>
-          <p className="text-slate-700">The blog post you&apos;re looking for doesn&apos;t exist.</p>
-        </div>
-      </main>
-    );
+    notFound();
   }
 
   const jsonLd = {
@@ -70,7 +63,7 @@ export default async function BlogPost({ params }) {
     headline: post.title,
     description: post.description,
     image: `${SITE_URL}/og-image.jpg`,
-    datePublished: post.date,
+    inLanguage: 'en',
     author: {
       '@type': 'Organization',
       name: SITE_NAME,
@@ -94,8 +87,6 @@ export default async function BlogPost({ params }) {
           </span>
           <h1 className="text-4xl font-bold text-slate-900 mb-4">{post.title}</h1>
           <div className="flex items-center gap-4 text-sm text-slate-600">
-            <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
-            <span>·</span>
             <span>{post.readTime}</span>
           </div>
         </div>

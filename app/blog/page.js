@@ -50,7 +50,7 @@ export default function BlogPage() {
                   {post.title}
                 </h2>
                 <p className="text-slate-600 mb-3">{post.description}</p>
-                <time className="text-sm text-slate-500">{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+                <span className="text-sm text-slate-500">{post.readTime}</span>
               </Link>
             </article>
           ))}

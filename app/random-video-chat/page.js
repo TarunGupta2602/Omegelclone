@@ -9,7 +9,7 @@ export const metadata = {
     languages: {
       en: `${SITE_URL}/random-video-chat`,
       hi: `${SITE_URL}/hi/random-video-chat`,
-      de: `${SITE_URL}/de/random-video-chat`,
+      de: `${SITE_URL}/de`,
       'x-default': `${SITE_URL}/random-video-chat`,
     },
   },

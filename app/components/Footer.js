@@ -14,7 +14,7 @@ export default function Footer() {
               <li><Link href="/random-video-chat" className="hover:text-pink-600 transition-colors">Random Video Chat</Link></li>
               <li><Link href="/omegle-alternative" className="hover:text-pink-600 transition-colors">Omegle Alternative</Link></li>
               <li><Link href="/hi/random-video-chat" className="hover:text-pink-600 transition-colors">रैंडम वीडियो चैट (हिंदी)</Link></li>
-              <li><Link href="/de/random-video-chat" lang="de" className="hover:text-pink-600 transition-colors">Zufälliger Videochat (Deutsch)</Link></li>
+              <li><Link href="/de" lang="de" className="hover:text-pink-600 transition-colors">Zufälliger Videochat (Deutsch)</Link></li>
             </ul>
           </div>
           <div>

@@ -37,16 +37,16 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
         </h1>
 
         <p className="chat-lobby-sub chat-lobby-sub-desktop">
-          Connect instantly with people worldwide. No account needed — just click and start chatting.
-          Private 1-on-1 video calls. Adults 18+ only.
+          Start a random one-to-one video call when another participant is available. No account is
+          required. Chat is intended for adults 18 and older.
         </p>
         <p className="chat-lobby-sub chat-lobby-sub-mobile">
-          Instant video connections. No signup required. 18+ only.
+          Random video chat intended for adults 18+. No account required.
         </p>
 
         {waitingCount > 0 && (
           <p className="chat-lobby-queue">
-            {waitingCount === 1 ? '1 person is waiting' : `${waitingCount} people are waiting`} — start now and you match instantly.
+            {waitingCount === 1 ? '1 person is waiting' : `${waitingCount} people are waiting`} — availability can change before you are matched.
           </p>
         )}
 
@@ -60,13 +60,13 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
 
         <InviteShare />
 
-        <p className="chat-lobby-fine">18+ only · No signup · Skip anytime</p>
+        <p className="chat-lobby-fine">18+ self-confirmation · No signup · Skip anytime</p>
 
         <div className="chat-lobby-pills">
           <span>100% Free</span>
           <span>No Signup</span>
           <span>1-on-1 Video</span>
-          <span>Worldwide</span>
+          <span>Browser chat</span>
         </div>
       </div>
     </section>

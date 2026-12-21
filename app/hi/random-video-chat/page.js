@@ -1,21 +1,25 @@
 import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../../lib/constants';
 
+const pageTitle = 'रैंडम वीडियो चैट, बिना साइनअप (18+) | Barfi';
+const pageDescription =
+  'Barfi पर 18+ वयस्कों के लिए मुफ़्त रैंडम 1-ऑन-1 वीडियो चैट। साइनअप की ज़रूरत नहीं; मिलान तभी होगा जब कोई अन्य प्रतिभागी उपलब्ध हो।';
+
 export const metadata = {
-  title: 'रैंडम वीडियो चैट - मुफ्त वीडियो चैट स्ट्रेंजर्स के साथ | Barfi',
-  description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। उपलब्ध प्रतिभागी से 1-on-1 वीडियो कॉल की कोशिश करें। अकाउंट की ज़रूरत नहीं। यह सेवा 18+ के लिए है; उम्र की पुष्टि स्वयं करनी होती है।',
+  title: pageTitle,
+  description: pageDescription,
   alternates: {
     canonical: `${SITE_URL}/hi/random-video-chat`,
     languages: {
       en: `${SITE_URL}/random-video-chat`,
       'hi': `${SITE_URL}/hi/random-video-chat`,
-      de: `${SITE_URL}/de/random-video-chat`,
+      de: `${SITE_URL}/de`,
       'x-default': `${SITE_URL}/random-video-chat`,
     },
   },
   openGraph: {
-    title: 'रैंडम वीडियो चैट - मुफ्त वीडियो चैट स्ट्रेंजर्स के साथ | Barfi',
-    description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। उपलब्ध प्रतिभागी से 1-on-1 वीडियो कॉल की कोशिश करें। अकाउंट की ज़रूरत नहीं। यह सेवा 18+ के लिए है; उम्र की पुष्टि स्वयं करनी होती है।',
+    title: pageTitle,
+    description: pageDescription,
     url: `${SITE_URL}/hi/random-video-chat`,
     siteName: SITE_NAME,
     locale: 'hi_IN',
@@ -31,8 +35,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'रैंडम वीडियो चैट - मुफ्त वीडियो चैट स्ट्रेंजर्स के साथ | Barfi',
-    description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। उपलब्ध प्रतिभागी से 1-on-1 वीडियो कॉल की कोशिश करें। अकाउंट की ज़रूरत नहीं। यह सेवा 18+ के लिए है; उम्र की पुष्टि स्वयं करनी होती है।',
+    title: pageTitle,
+    description: pageDescription,
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };

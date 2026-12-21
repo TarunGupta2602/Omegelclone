@@ -7,6 +7,11 @@ const nextConfig = {
         destination: '/safety',
         statusCode: 301,
       },
+      {
+        source: '/de/random-video-chat',
+        destination: '/de',
+        statusCode: 301,
+      },
       // Gendered chat aliases -> the general random video chat page
       {
         source: '/video-chat-with-girls',
