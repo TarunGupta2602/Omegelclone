@@ -37,54 +37,46 @@ export default function PrivacyPage() {
         <h1 className="text-4xl font-bold text-pink-600 mb-8">Privacy Policy</h1>
         
         <div className="prose prose-lg max-w-none">
-          <p className="text-sm text-slate-500 mb-8">Last updated: {new Date().toLocaleDateString()}</p>
-
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">1. Information We Collect</h2>
           <p className="text-slate-700 mb-4">
-            Barfi collects minimal information necessary to provide our video chat service:
+            The application has no user-account database. Its server keeps active socket and room
+            state in memory to connect participants and relay signaling and chat messages during a
+            session. Network connections necessarily involve IP addresses. In peer-to-peer calls,
+            the other participant may be able to see your IP address.
           </p>
-          <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Browser type and version</li>
-            <li>Operating system</li>
-            <li>IP address (for connection routing)</li>
-            <li>Camera and microphone access (with your permission)</li>
-          </ul>
-
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">2. Video & Audio Data</h2>
           <p className="text-slate-700 mb-4">
             We use WebRTC peer-to-peer technology for video and audio streaming. This means:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Your video and audio connect directly to other users when possible</li>
-            <li>We do not record or archive video conversations</li>
-            <li>We do not store chat messages</li>
-            <li>Streams are not saved on our servers</li>
+            <li>Your video and audio connect directly to the other participant when possible</li>
+            <li>In peer-to-peer calls, the other participant may be able to see your IP address</li>
+            <li>The Barfi application does not record video or audio conversations</li>
+            <li>Text messages are relayed to the peer and are not saved by the application</li>
           </ul>
 
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">3. Cookies</h2>
+          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">3. Browser Storage</h2>
           <p className="text-slate-700 mb-6">
-            We use browser storage to remember your age confirmation and limit the frequency of
-            advertising scripts. The popunder frequency limit is stored locally in your browser and
-            allows at most one script load per 60 minutes.
+            We use local browser storage to remember your age confirmation.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">4. Data Retention</h2>
           <p className="text-slate-700 mb-6">
-            We do not retain personal data beyond what is necessary for service operation. 
-            Connection logs are automatically deleted after a short period.
+            The application has no persistent report store or chat-message database. The in-chat block
+            control does not submit a report. Hosting and network providers may retain logs under their
+            own retention policies; contact those providers for details about their processing.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">5. Third-Party Services</h2>
           <p className="text-slate-700 mb-6">
-            We use third-party STUN servers (Google, Cloudflare) to facilitate WebRTC connections. 
-            These services do not store your video or audio data.
+            The application uses public STUN servers operated by Google and Cloudflare to help browsers
+            establish WebRTC connections. The application does not configure a TURN relay. These STUN
+            services handle connection information; consult their policies for details.
           </p>
           <p className="text-slate-700 mb-6">
-            We also display an Adsterra-sponsored link and popunder advertisement. The popunder
-            script loads only after age confirmation and is limited to one load per 60 minutes per
-            browser. Adsterra and the destination of the sponsored link may collect technical
-            information, such as your IP address and browser details, and may use cookies or similar
-            technologies under their own privacy policies.
+            The footer contains one sponsored SmartLink to a third-party destination. That destination
+            may collect technical information, such as your IP address and browser details, and may use
+            cookies or similar technologies under its own privacy policy.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">6. Your Rights</h2>
@@ -95,14 +87,15 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">7. Security</h2>
           <p className="text-slate-700 mb-6">
-            We implement reasonable security measures to protect your data. However, no method of 
-            transmission over the internet is 100% secure. Use at your own discretion.
+            WebRTC encrypts media in transit. Peer-to-peer connections still expose connection details,
+            and the other participant may capture what appears on their device. Avoid sharing information
+            you do not want the other participant to see or hear.
           </p>
 
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">8. Children's Privacy</h2>
+          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">8. Children&apos;s Privacy</h2>
           <p className="text-slate-700 mb-6">
-            Barfi is not intended for users under 18 years of age. We do not knowingly collect 
-            personal information from minors. If you are a minor, please do not use this service.
+            Barfi is intended only for adults 18 years of age or older. The age gate is a self-declaration,
+            not independent age verification. If you are under 18, do not use this service.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">9. Changes to This Policy</h2>

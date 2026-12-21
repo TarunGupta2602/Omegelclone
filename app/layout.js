@@ -1,7 +1,6 @@
 import { Outfit, Source_Serif_4 } from 'next/font/google';
 import './globals.css';
 import AppShell from './components/AppShell';
-import AdsterraPopunder from './components/AdsterraPopunder';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION } from '../lib/constants';
 
 const outfit = Outfit({
@@ -80,7 +79,6 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
         />
-        <AdsterraPopunder />
         <AppShell>{children}</AppShell>
       </body>
     </html>
