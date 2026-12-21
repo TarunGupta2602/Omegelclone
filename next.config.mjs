@@ -5,152 +5,172 @@ const nextConfig = {
       {
         source: '/community-guidelines',
         destination: '/safety',
-        permanent: true,
+        statusCode: 301,
       },
-      // Girls pages -> /chat-with-girls
+      // Gendered chat aliases -> the general random video chat page
       {
         source: '/video-chat-with-girls',
-        destination: '/chat-with-girls',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/girls-video-chat',
-        destination: '/chat-with-girls',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       // Omegle alternative pages -> /omegle-alternative
       {
         source: '/omegle-alternative-india',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/omegle-alternative-usa',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/omegle-alternative-uk',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/omegle-alternative-canada',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/ometv-alternative',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/chatroulette-alternative',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/emerald-chat-alternative',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/omegle-alternatives',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/omegle-free',
         destination: '/omegle-alternative',
-        permanent: true,
+        statusCode: 301,
       },
-      // 18+ chat pages -> /adult-video-chat
+      // Retired overlapping chat pages -> /random-video-chat
       {
         source: '/hot-video-chat',
-        destination: '/adult-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/dirty-talk-video-chat',
-        destination: '/adult-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/omegle-adult',
-        destination: '/adult-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/omegle-18',
-        destination: '/adult-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/nsfw-video-chat',
-        destination: '/adult-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/free-adult-video-chat',
-        destination: '/adult-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/video-chat-18',
-        destination: '/adult-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
-      // No signup pages -> /no-signup-video-chat
+      // No-signup aliases -> /random-video-chat
       {
         source: '/anonymous-video-chat',
-        destination: '/no-signup-video-chat',
-        permanent: true,
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       // General random chat pages -> /random-video-chat
       {
         source: '/video-chat-with-strangers',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
+      },
+      {
+        source: '/free-video-chat-with-strangers',
+        destination: '/random-video-chat',
+        statusCode: 301,
+      },
+      {
+        source: '/free-video-call',
+        destination: '/random-video-chat',
+        statusCode: 301,
+      },
+      {
+        source: '/adult-video-chat',
+        destination: '/random-video-chat',
+        statusCode: 301,
+      },
+      {
+        source: '/random-video-chat-india',
+        destination: '/random-video-chat',
+        statusCode: 301,
       },
       {
         source: '/talk-to-strangers',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/live-video-chat',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/free-webcam-chat',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/late-night-video-chat',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/meet-people-online',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/random-cam-chat',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/random-video-call',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/videochat',
         destination: '/random-video-chat',
-        permanent: true,
+        statusCode: 301,
       },
     ];
   },
