@@ -23,7 +23,7 @@ export default function sitemap() {
         languages: {
           en: `${baseUrl}/random-video-chat`,
           hi: `${baseUrl}/hi/random-video-chat`,
-          de: `${baseUrl}/de/random-video-chat`,
+          de: `${baseUrl}/de`,
           'x-default': `${baseUrl}/random-video-chat`,
         },
       },
@@ -50,7 +50,7 @@ export default function sitemap() {
         languages: {
           en: `${baseUrl}/random-video-chat`,
           hi: `${baseUrl}/hi/random-video-chat`,
-          de: `${baseUrl}/de/random-video-chat`,
+          de: `${baseUrl}/de`,
           'x-default': `${baseUrl}/random-video-chat`,
         },
       },
@@ -59,14 +59,14 @@ export default function sitemap() {
 
   const germanPages = [
     {
-      url: `${baseUrl}/de/random-video-chat`,
+      url: `${baseUrl}/de`,
       changeFrequency: 'weekly',
       priority: 0.8,
       alternates: {
         languages: {
           en: `${baseUrl}/random-video-chat`,
           hi: `${baseUrl}/hi/random-video-chat`,
-          de: `${baseUrl}/de/random-video-chat`,
+          de: `${baseUrl}/de`,
           'x-default': `${baseUrl}/random-video-chat`,
         },
       },

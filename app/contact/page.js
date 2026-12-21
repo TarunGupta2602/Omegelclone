@@ -3,13 +3,13 @@ import { SITE_NAME, SITE_URL, SUPPORT_EMAIL } from '../../lib/constants';
 
 export const metadata = {
   title: 'Contact Us - Barfi Random Video Chat Support',
-  description: 'Contact Barfi for support, safety reports, or privacy inquiries. Get help with your random video chat experience.',
+  description: 'Contact Barfi about support, safety concerns, or privacy inquiries.',
   alternates: {
     canonical: `${SITE_URL}/contact`,
   },
   openGraph: {
     title: 'Contact Us - Barfi Random Video Chat Support',
-    description: 'Contact Barfi for support, safety reports, or privacy inquiries. Get help with your random video chat experience.',
+    description: 'Contact Barfi about support, safety concerns, or privacy inquiries.',
     url: `${SITE_URL}/contact`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,7 +26,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Contact Us - Barfi Random Video Chat Support',
-    description: 'Contact Barfi for support, safety reports, or privacy inquiries. Get help with your random video chat experience.',
+    description: 'Contact Barfi about support, safety concerns, or privacy inquiries.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -39,7 +39,7 @@ export default function ContactPage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Have questions, feedback, or need support? We're here to help.
+            Have questions, feedback, or need support? We&apos;re here to help.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">General Support</h2>
@@ -53,9 +53,9 @@ export default function ContactPage() {
             {SUPPORT_EMAIL}
           </a>
 
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety & Abuse Reports</h2>
+          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Concerns</h2>
           <p className="text-slate-700 mb-4">
-            To report safety concerns, harassment, or abuse:
+            To contact us about safety concerns, harassment, or abuse, email:
           </p>
           <a 
             href="mailto:safety@barfi.online"
@@ -77,8 +77,8 @@ export default function ContactPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Response Time</h2>
           <p className="text-slate-700 mb-6">
-            We typically respond to inquiries within 24-48 hours. For urgent safety matters, 
-            please include "URGENT" in your subject line.
+            Include &quot;URGENT&quot; in the subject line for urgent safety matters. We cannot guarantee
+            a response time.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">What to Include</h2>
@@ -87,7 +87,7 @@ export default function ContactPage() {
             <li>Your email address for response</li>
             <li>A clear description of your issue or question</li>
             <li>Screenshots if applicable (for technical issues)</li>
-            <li>User ID or timestamp (for reporting specific incidents)</li>
+            <li>An approximate time and any details you remember (for a specific incident)</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">FAQ</h2>
@@ -98,7 +98,7 @@ export default function ContactPage() {
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Business Inquiries</h2>
           <p className="text-slate-700">
             For business partnerships, press inquiries, or other professional matters, 
-            please use the general support email with "Business Inquiry" in the subject line.
+            please use the general support email with &quot;Business Inquiry&quot; in the subject line.
           </p>
         </div>
       </div>

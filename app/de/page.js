@@ -1,25 +1,27 @@
 import Link from 'next/link';
-import { SITE_NAME, SITE_URL } from '../../../lib/constants';
+import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 const description =
-  'Kostenloser zufälliger Videochat, der für Erwachsene ab 18 Jahren bestimmt ist. Ohne Konto im Browser; eine Zuordnung erfolgt nur, wenn andere Teilnehmende verfügbar sind.';
+  'Kostenloser zufälliger 1-zu-1-Videochat für Erwachsene ab 18 Jahren. Ohne Anmeldung im Browser; ein Match ist nur möglich, wenn andere Teilnehmende verfügbar sind.';
+const pageTitle = 'Zufälliger Videochat ohne Anmeldung (18+) | Barfi';
 
+// German copy is a draft pending native-speaker review.
 export const metadata = {
-  title: `Zufälliger Videochat mit Fremden | ${SITE_NAME}`,
+  title: pageTitle,
   description,
   alternates: {
-    canonical: `${SITE_URL}/de/random-video-chat`,
+    canonical: `${SITE_URL}/de`,
     languages: {
       en: `${SITE_URL}/random-video-chat`,
       hi: `${SITE_URL}/hi/random-video-chat`,
-      de: `${SITE_URL}/de/random-video-chat`,
+      de: `${SITE_URL}/de`,
       'x-default': `${SITE_URL}/random-video-chat`,
     },
   },
   openGraph: {
-    title: `Zufälliger Videochat mit Fremden | ${SITE_NAME}`,
+    title: pageTitle,
     description,
-    url: `${SITE_URL}/de/random-video-chat`,
+    url: `${SITE_URL}/de`,
     siteName: SITE_NAME,
     locale: 'de_DE',
     type: 'website',
@@ -34,7 +36,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Zufälliger Videochat mit Fremden | ${SITE_NAME}`,
+    title: pageTitle,
     description,
     images: [`${SITE_URL}/og-image.jpg`],
   },
@@ -45,7 +47,7 @@ export default function GermanRandomVideoChatPage() {
     <main lang="de" className="flex-1 bg-white min-h-screen">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <h1 className="text-4xl font-bold text-pink-600 mb-6">
-          Zufälliger Videochat mit neuen Menschen
+          Zufälliger Videochat ohne Anmeldung (18+)
         </h1>
 
         <div className="prose prose-lg max-w-none">
@@ -86,9 +88,9 @@ export default function GermanRandomVideoChatPage() {
           <p className="text-slate-700 mb-6">
             Teilen Sie keine persönlichen oder finanziellen Daten und zeigen Sie keine Unterlagen
             oder Ortsangaben, die Sie nicht preisgeben möchten. Beenden Sie ein Gespräch, wenn Sie
-            sich unwohl fühlen.             Die Schaltfläche „Block &amp; Skip“ beendet den aktuellen Chat und blockiert die andere
-            Person nur während dieser Verbindung; sie sendet keinen Bericht zur Prüfung. Hinweise können Sie an
-            safety@barfi.online senden.
+            sich unwohl fühlen. Die Schaltfläche „Block &amp; Skip“ beendet den aktuellen Chat und
+            blockiert die andere Person nur während dieser Verbindung; sie sendet keinen Bericht zur
+            Prüfung. Hinweise können Sie an safety@barfi.online senden.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">

@@ -2,13 +2,13 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
   title: 'Terms of Service - Barfi Random Video Chat',
-  description: 'Terms of service for Barfi random video chat. Rules and guidelines for using our platform safely and responsibly.',
+  description: 'Terms of service and user rules for Barfi random video chat.',
   alternates: {
     canonical: `${SITE_URL}/terms`,
   },
   openGraph: {
     title: 'Terms of Service - Barfi Random Video Chat',
-    description: 'Terms of service for Barfi random video chat. Rules and guidelines for using our platform safely and responsibly.',
+    description: 'Terms of service and user rules for Barfi random video chat.',
     url: `${SITE_URL}/terms`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -25,7 +25,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Terms of Service - Barfi Random Video Chat',
-    description: 'Terms of service for Barfi random video chat. Rules and guidelines for using our platform safely and responsibly.',
+    description: 'Terms of service and user rules for Barfi random video chat.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -37,8 +37,6 @@ export default function TermsPage() {
         <h1 className="text-4xl font-bold text-pink-600 mb-8">Terms of Service</h1>
         
         <div className="prose prose-lg max-w-none">
-          <p className="text-sm text-slate-500 mb-8">Last updated: {new Date().toLocaleDateString()}</p>
-
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">1. Acceptance of Terms</h2>
           <p className="text-slate-700 mb-6">
             By accessing and using Barfi, you agree to be bound by these Terms of Service. 
@@ -82,7 +80,7 @@ export default function TermsPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">7. Disclaimer of Warranties</h2>
           <p className="text-slate-700 mb-6">
-            Barfi is provided "as is" without warranties of any kind. We do not guarantee 
+            Barfi is provided &quot;as is&quot; without warranties of any kind. We do not guarantee
             uninterrupted service or error-free operation.
           </p>
 
@@ -100,8 +98,8 @@ export default function TermsPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">10. Reporting</h2>
           <p className="text-slate-700 mb-6">
-            If you encounter inappropriate behavior, use the report feature within the chat 
-            or contact us at safety@barfi.online.
+            The in-chat Block &amp; Skip control ends the current match but does not submit a report
+            for review. To contact us about a concern, email safety@barfi.online.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">11. Changes to Terms</h2>

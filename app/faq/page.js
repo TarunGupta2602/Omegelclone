@@ -3,13 +3,13 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
   title: 'FAQ - Barfi Random Video Chat',
-  description: 'Frequently asked questions about Barfi random video chat. Learn how it works, safety features, age requirements, and more.',
+  description: 'Frequently asked questions about Barfi random video chat, browser requirements, privacy, and age confirmation.',
   alternates: {
     canonical: `${SITE_URL}/faq`,
   },
   openGraph: {
     title: 'FAQ - Barfi Random Video Chat',
-    description: 'Frequently asked questions about Barfi random video chat. Learn how it works, safety features, age requirements, and more.',
+    description: 'Frequently asked questions about Barfi random video chat, browser requirements, privacy, and age confirmation.',
     url: `${SITE_URL}/faq`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,7 +26,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'FAQ - Barfi Random Video Chat',
-    description: 'Frequently asked questions about Barfi random video chat. Learn how it works, safety features, age requirements, and more.',
+    description: 'Frequently asked questions about Barfi random video chat, browser requirements, privacy, and age confirmation.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -64,7 +64,7 @@ const faqJsonLd = {
       name: 'What are the age requirements?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Barfi is strictly for adults 18 years and older. You must confirm your age before using the platform. Minors are prohibited.',
+        text: 'Barfi is intended for adults 18 years and older. Users must self-confirm they are at least 18 before starting a chat; this is not independent age verification.',
       },
     },
   ],
@@ -134,16 +134,18 @@ export default function FAQPage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Is my IP address visible to other users?</summary>
             <p className="mt-2 text-slate-600">
-              No, your IP address is not shared with other users. We only use IP addresses for connection routing and 
-              technical purposes. Your peers cannot see your IP address or location.
+              It may be. In peer-to-peer WebRTC calls, the other participant may be able to see your IP address,
+              depending on browser and network behavior. Barfi uses public STUN servers and does not configure a
+              TURN relay. An IP address does not by itself reveal a precise location.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Can others record me?</summary>
             <p className="mt-2 text-slate-600">
-              While we cannot control what other users do on their devices, recording others without consent is against 
-              our terms of service. If you suspect you&apos;re being recorded without consent, report the user immediately.
+              The other participant may record their screen or take screenshots. Barfi cannot prevent recording
+              on another person&apos;s device. You can end the call; the in-chat block control does not submit a
+              report. Contact safety@barfi.online to raise a concern.
             </p>
           </details>
 
@@ -152,8 +154,8 @@ export default function FAQPage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">What are the age requirements?</summary>
             <p className="mt-2 text-slate-600">
-              Barfi is strictly for adults 18 years and older. You must confirm your age before using the platform. 
-              Minors are prohibited, and anyone appearing underage should be reported immediately.
+              Barfi is intended for adults 18 and older. Users must self-confirm their age before starting a chat.
+              This is not independent age verification. Contact safety@barfi.online with age-related concerns.
             </p>
           </details>
 
@@ -168,16 +170,16 @@ export default function FAQPage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">How do I report inappropriate behavior?</summary>
             <p className="mt-2 text-slate-600">
-              Use the report button during a chat to flag a user for review. For serious issues, email safety@barfi.online 
-              with details about the incident. We investigate all reports and take action against violators.
+              The in-chat control blocks and skips the current peer; it does not transmit the selected reason
+              or create a report for review. Email safety@barfi.online to raise a concern.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Can I block someone?</summary>
             <p className="mt-2 text-slate-600">
-              Yes, you can skip to the next person at any time using the Next button. If someone makes you uncomfortable, 
-              simply skip them. For serious issues, use the report feature.
+              You can skip to the next person at any time. The block control also prevents an immediate rematch
+              with the current peer for the duration of your connection; it is not a persistent account-level block.
             </p>
           </details>
 
