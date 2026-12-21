@@ -3,18 +3,19 @@ import { SITE_NAME, SITE_URL } from '../../../lib/constants';
 
 export const metadata = {
   title: 'रैंडम वीडियो चैट - मुफ्त वीडियो चैट स्ट्रेंजर्स के साथ | Barfi',
-  description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। दुनिया भर के लोगों के साथ 1-on-1 वीडियो कॉल्स करें। कोई साइनअप नहीं, तुरंत कनेक्ट। 18+ वयस्कों के लिए।',
+  description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। उपलब्ध प्रतिभागी से 1-on-1 वीडियो कॉल की कोशिश करें। अकाउंट की ज़रूरत नहीं। यह सेवा 18+ के लिए है; उम्र की पुष्टि स्वयं करनी होती है।',
   alternates: {
     canonical: `${SITE_URL}/hi/random-video-chat`,
     languages: {
-      'en': `${SITE_URL}/`,
+      en: `${SITE_URL}/random-video-chat`,
       'hi': `${SITE_URL}/hi/random-video-chat`,
-      'x-default': `${SITE_URL}/`,
+      de: `${SITE_URL}/de/random-video-chat`,
+      'x-default': `${SITE_URL}/random-video-chat`,
     },
   },
   openGraph: {
     title: 'रैंडम वीडियो चैट - मुफ्त वीडियो चैट स्ट्रेंजर्स के साथ | Barfi',
-    description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। दुनिया भर के लोगों के साथ 1-on-1 वीडियो कॉल्स करें। कोई साइनअप नहीं, तुरंत कनेक्ट। 18+ वयस्कों के लिए।',
+    description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। उपलब्ध प्रतिभागी से 1-on-1 वीडियो कॉल की कोशिश करें। अकाउंट की ज़रूरत नहीं। यह सेवा 18+ के लिए है; उम्र की पुष्टि स्वयं करनी होती है।',
     url: `${SITE_URL}/hi/random-video-chat`,
     siteName: SITE_NAME,
     locale: 'hi_IN',
@@ -31,33 +32,32 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'रैंडम वीडियो चैट - मुफ्त वीडियो चैट स्ट्रेंजर्स के साथ | Barfi',
-    description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। दुनिया भर के लोगों के साथ 1-on-1 वीडियो कॉल्स करें। कोई साइनअप नहीं, तुरंत कनेक्ट। 18+ वयस्कों के लिए।',
+    description: 'Barfi पर मुफ्त रैंडम वीडियो चैट। उपलब्ध प्रतिभागी से 1-on-1 वीडियो कॉल की कोशिश करें। अकाउंट की ज़रूरत नहीं। यह सेवा 18+ के लिए है; उम्र की पुष्टि स्वयं करनी होती है।',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
 
 export default function HindiRandomVideoChatPage() {
   return (
-      <main className="flex-1 bg-white min-h-screen">
+      <main lang="hi" className="flex-1 bg-white min-h-screen">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <h1 className="text-4xl font-bold text-pink-600 mb-8">रैंडम वीडियो चैट - नए लोगों से मिलें</h1>
           
           <div className="prose prose-lg max-w-none">
             <p className="text-lg text-slate-700 mb-8">
-              Barfi पर आप दुनिया भर के लोगों के साथ मुफ्त रैंडम वीडियो चैट कर सकते हैं। कोई साइनअप नहीं, कोई फीस नहीं, बस तुरंत शुरू करें। 
-              18+ वयस्कों के लिए डिज़ाइन किया गया। चाहे आप मुंबई, दिल्ली, बैंगलोर में हों या कहीं और, आप सेकंड्स में चैटिंग शुरू कर सकते हैं।
+              Barfi पर 18 वर्ष या उससे अधिक उम्र के वयस्क ब्राउज़र में रैंडम 1-on-1 वीडियो चैट कर सकते हैं। उम्र की पुष्टि उपयोगकर्ता स्वयं करते हैं; यह स्वतंत्र उम्र सत्यापन नहीं है। कोई अकाउंट बनाने की ज़रूरत नहीं है। मिलान उपलब्धता के अनुसार रैंडम होता है।
             </p>
 
             <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Barfi क्यों चुनें?</h2>
             <p className="text-slate-700 mb-6">
-              Barfi का उपयोग करना आसान और सुरक्षित है। यहाँ कुछ कारण हैं:
+              Barfi ब्राउज़र में रैंडम वीडियो बातचीत शुरू करने का एक सरल तरीका है:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
               <li><strong>बिल्कुल मुफ्त</strong> — कोई सब्सक्रिप्शन फीस नहीं, कोई छिपी लागत नहीं</li>
               <li><strong>कोई साइनअप नहीं</strong> — अकाउंट बनाने की ज़रूरत नहीं, बस क्लिक करें और चैट करें</li>
-              <li><strong>तुरंत कनेक्शन</strong> — सेकंड्स में रैंडम स्ट्रेंजर से मिलें</li>
-              <li><strong>भारत में काम करता है</strong> — Jio, Airtel, Vi सभी नेटवर्क्स पर अच्छी तरह से चलता है</li>
-              <li><strong>मोबाइल-फ्रेंडली</strong> — फोन पर भी बिल्कुल वही अनुभव</li>
+              <li><strong>रैंडम मिलान</strong> — उपलब्ध होने पर किसी दूसरे प्रतिभागी से जुड़ें</li>
+              <li><strong>ब्राउज़र में चलता है</strong> — WebRTC समर्थित आधुनिक ब्राउज़र का उपयोग करें</li>
+              <li><strong>मोबाइल पर उपलब्ध</strong> — फोन या कंप्यूटर से ब्राउज़र खोलें</li>
             </ul>
 
             <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">कैसे शुरू करें?</h2>
@@ -66,10 +66,10 @@ export default function HindiRandomVideoChatPage() {
             </p>
             <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
               <li>Barfi को अपने ब्राउज़र में खोलें (Chrome, Safari, Firefox, Edge)</li>
-              <li>कन्फर्म करें कि आप 18+ साल के हैं</li>
+              <li>खुद पुष्टि करें कि आपकी उम्र 18 साल या उससे अधिक है</li>
               <li>कैमरा और माइक्रोफोन की परमिशन दें</li>
-              <li>"Start Chatting" बटन पर क्लिक करें</li>
-              <li>तुरंत रैंडम स्ट्रेंजर से कनेक्ट हो जाएंगे</li>
+              <li>&quot;Start Chatting&quot; बटन पर क्लिक करें</li>
+              <li>किसी उपलब्ध प्रतिभागी से रैंडम मिलान की प्रतीक्षा करें</li>
             </ol>
 
             <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">सुरक्षा टिप्स</h2>
@@ -80,17 +80,16 @@ export default function HindiRandomVideoChatPage() {
               <li>कभी भी व्यक्तिगत जानकारी शेयर न करें (नाम, पता, फोन नंबर)</li>
               <li>न्यूट्रल बैकग्राउंड इस्तेमाल करें</li>
               <li>अगर असहज महसूस हो तो तुरंत कन्वर्सेशन खत्म करें</li>
-              <li>अनुचित व्यवहार करने वालों को रिपोर्ट करें</li>
+              <li>असहज बातचीत छोड़ें या मौजूदा व्यक्ति को ब्लॉक करके आगे बढ़ें</li>
               <li>याद रखें, आप किसी भी समय नेक्स्ट पर क्लिक कर सकते हैं</li>
             </ul>
             <p className="text-slate-700 mb-6">
-              पूरी सुरक्षा जानकारी के लिए हमारा <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> पेज देखें।
+              अधिक जानकारी के लिए हमारा <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> पेज देखें।
             </p>
 
             <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">प्राइवेसी</h2>
             <p className="text-slate-700 mb-6">
-              Barfi WebRTC peer-to-peer टेक्नोलॉजी का उपयोग करता है, जिसका मतलब है कि आपका वीडियो दूसरे यूज़र्स के साथ सीधे कनेक्ट होता है। 
-              हम आपकी वीडियो कॉल्स रिकॉर्ड या स्टोर नहीं करते। अधिक जानकारी के लिए हमारी <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link> पढ़ें।
+              Barfi WebRTC का उपयोग करता है और उपलब्ध होने पर वीडियो सीधे दूसरे व्यक्ति के ब्राउज़र से जुड़ता है। Peer-to-peer कॉल में दूसरा व्यक्ति आपका IP पता देख सकता है। Barfi अपने सर्वर पर वीडियो कॉल रिकॉर्ड नहीं करता। अधिक जानकारी के लिए हमारी <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link> पढ़ें।
             </p>
 
             <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">मोबाइल पर बेहतर वीडियो चैट कैसे करें?</h2>
@@ -110,7 +109,7 @@ export default function HindiRandomVideoChatPage() {
 
             <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">कॉल के दौरान अपनी सीमाएँ तय करें</h2>
             <p className="text-slate-700 mb-6">
-              वीडियो चैट में बातचीत जारी रखना आपकी पसंद है। यदि कोई व्यक्ति निजी जानकारी माँगे, अनुचित व्यवहार करे या आपको असहज महसूस कराए, तो जवाब देना जरूरी नहीं—कॉल समाप्त करें या अगले व्यक्ति पर जाएँ। नियम तोड़ने वाले व्यवहार के लिए रिपोर्ट विकल्प का उपयोग करें। अपना पूरा नाम, फोन नंबर, घर का पता, भुगतान जानकारी या सोशल मीडिया अकाउंट साझा न करें। कमरे में रखे दस्तावेज़, स्कूल या कार्यस्थल का पहचान-पत्र और स्क्रीन पर दिखती सूचनाएँ भी कैमरे में आ सकती हैं, इसलिए आसपास पर ध्यान दें।
+              वीडियो चैट में बातचीत जारी रखना आपकी पसंद है। यदि कोई व्यक्ति निजी जानकारी माँगे, अनुचित व्यवहार करे या आपको असहज महसूस कराए, तो जवाब देना जरूरी नहीं—कॉल समाप्त करें या अगले व्यक्ति पर जाएँ। Block &amp; Skip मौजूदा व्यक्ति को केवल मौजूदा कनेक्शन के दौरान ब्लॉक करता है; यह समीक्षा के लिए रिपोर्ट नहीं भेजता। किसी चिंता के लिए safety@barfi.online पर ईमेल करें। अपना पूरा नाम, फोन नंबर, घर का पता, भुगतान जानकारी या सोशल मीडिया अकाउंट साझा न करें। कमरे में रखे दस्तावेज़, स्कूल या कार्यस्थल का पहचान-पत्र और स्क्रीन पर दिखती सूचनाएँ भी कैमरे में आ सकती हैं, इसलिए आसपास पर ध्यान दें।
             </p>
 
             <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">भारत से जुड़ने के बारे में</h2>
@@ -170,7 +169,7 @@ export default function HindiRandomVideoChatPage() {
             <div className="bg-gradient-to-br from-pink-50 to-rose-100 p-8 rounded-lg text-center mt-8">
               <h2 className="text-2xl font-bold text-slate-900 mb-4">अभी शुरू करें</h2>
               <p className="text-slate-700 mb-6">
-                दुनिया भर के लोगों से मिलें। बस एक क्लिक दूर है।
+                उपलब्धता के अनुसार किसी दूसरे प्रतिभागी से रैंडम मिलान का प्रयास करें।
               </p>
               <Link
                 href="/chat"

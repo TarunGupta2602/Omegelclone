@@ -15,13 +15,20 @@ export default function sitemap() {
   ];
 
   const landingPages = [
-    { url: `${baseUrl}/random-video-chat`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/video-chat-with-strangers`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/adult-video-chat`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/free-video-call`, changeFrequency: 'daily', priority: 0.9 },
+    {
+      url: `${baseUrl}/random-video-chat`,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/random-video-chat`,
+          hi: `${baseUrl}/hi/random-video-chat`,
+          de: `${baseUrl}/de/random-video-chat`,
+          'x-default': `${baseUrl}/random-video-chat`,
+        },
+      },
+    },
     { url: `${baseUrl}/omegle-alternative`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/random-video-chat-india`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/free-video-chat-with-strangers`, changeFrequency: 'daily', priority: 0.9 },
   ];
 
   const blogIndex = [
@@ -35,8 +42,36 @@ export default function sitemap() {
   }));
 
   const hindiPages = [
-    { url: `${baseUrl}/hi/random-video-chat`, changeFrequency: 'daily', priority: 0.8 },
+    {
+      url: `${baseUrl}/hi/random-video-chat`,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/random-video-chat`,
+          hi: `${baseUrl}/hi/random-video-chat`,
+          de: `${baseUrl}/de/random-video-chat`,
+          'x-default': `${baseUrl}/random-video-chat`,
+        },
+      },
+    },
   ];
 
-  return [...staticPages, ...landingPages, ...blogIndex, ...blogPosts, ...hindiPages];
+  const germanPages = [
+    {
+      url: `${baseUrl}/de/random-video-chat`,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/random-video-chat`,
+          hi: `${baseUrl}/hi/random-video-chat`,
+          de: `${baseUrl}/de/random-video-chat`,
+          'x-default': `${baseUrl}/random-video-chat`,
+        },
+      },
+    },
+  ];
+
+  return [...staticPages, ...landingPages, ...blogIndex, ...blogPosts, ...hindiPages, ...germanPages];
 }

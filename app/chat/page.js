@@ -1,5 +1,5 @@
-import ChatPage from '../components/ChatPage';
+import ChatLoader from '../components/ChatLoader';
 
 export default function ChatRoute() {
-  return <ChatPage />;
+  return <ChatLoader />;
 }
