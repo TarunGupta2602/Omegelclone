@@ -2,6 +2,40 @@ import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../../lib/constants';
 import { blogPosts } from '../../../data/blogPosts';
 
+function renderInlineLinks(text, lineIndex) {
+  const linkPattern = /\[([^\]]+)\]\((\/[^)]+)\)/g;
+  const parts = [];
+  let cursor = 0;
+  let match;
+  let linkIndex = 0;
+
+  while ((match = linkPattern.exec(text)) !== null) {
+    const [markdown, label, href] = match;
+    if (match.index > cursor) {
+      parts.push(text.slice(cursor, match.index));
+    }
+
+    if (href.startsWith('//')) {
+      parts.push(markdown);
+    } else {
+      parts.push(
+        <Link key={`${lineIndex}-${linkIndex}`} href={href} className="text-pink-600 hover:underline">
+          {label}
+        </Link>,
+      );
+    }
+
+    cursor = match.index + markdown.length;
+    linkIndex += 1;
+  }
+
+  if (cursor < text.length) {
+    parts.push(text.slice(cursor));
+  }
+
+  return parts.length > 0 ? parts : text;
+}
+
 export async function generateStaticParams() {
   return blogPosts.map((post) => ({
     slug: post.slug,
@@ -64,6 +98,10 @@ export default async function BlogPost({ params }) {
     );
   }
 
+  const relatedPosts = (post.relatedSlugs || [])
+    .map((relatedSlug) => blogPosts.find((item) => item.slug === relatedSlug))
+    .filter(Boolean);
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -120,9 +158,26 @@ export default async function BlogPost({ params }) {
             if (line.trim() === '') {
               return <br key={index} />;
             }
-            return <p key={index} className="text-slate-700 mb-4">{line}</p>;
+            return <p key={index} className="text-slate-700 mb-4">{renderInlineLinks(line, index)}</p>;
           })}
         </div>
+
+        {relatedPosts.length > 0 && (
+          <nav aria-labelledby="related-reading-title" className="mt-12 border-t border-slate-200 pt-8">
+            <h2 id="related-reading-title" className="mb-4 text-xl font-semibold text-slate-900">
+              Related reading
+            </h2>
+            <ul className="space-y-2">
+              {relatedPosts.map((relatedPost) => (
+                <li key={relatedPost.slug}>
+                  <Link href={`/blog/${relatedPost.slug}`} className="text-pink-600 hover:underline">
+                    {relatedPost.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
 
         <div className="mt-12 pt-8 border-t border-slate-200">
           <Link href="/" className="inline-flex items-center text-pink-600 hover:text-pink-700 font-medium">
