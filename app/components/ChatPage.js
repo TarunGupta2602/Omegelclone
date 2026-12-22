@@ -4,8 +4,6 @@ import { useEffect, useRef, useState, useCallback } from 'react';
 import { io } from 'socket.io-client';
 import { getIceServers } from '../../lib/constants';
 import { useChatLayout } from '../context/ChatLayoutContext';
-import AgeGate, { hasAgeConfirmation } from './AgeGate';
-import ReportModal from './ReportModal';
 import ChatLobby from './chat/ChatLobby';
 import ChatControlBar from './chat/ChatControlBar';
 import ChatVideoStage from './chat/ChatVideoStage';
@@ -16,8 +14,6 @@ import '../chat.css';
 
 export default function ChatPage() {
   const { setChatMode, setLobbyMode } = useChatLayout();
-  const [ageConfirmed, setAgeConfirmed] = useState(false);
-  const [showAgeGate, setShowAgeGate] = useState(false);
   const [socket, setSocket] = useState(null);
   const [isConnected, setIsConnected] = useState(false);
   const [onlineCount, setOnlineCount] = useState(0);
@@ -31,8 +27,6 @@ export default function ChatPage() {
   const [showHeader, setShowHeader] = useState(true);
   const [mobileTab, setMobileTab] = useState('video');
   const [unreadCount, setUnreadCount] = useState(0);
-  const [showReportModal, setShowReportModal] = useState(false);
-  const [reportNotice, setReportNotice] = useState('');
   const [isLocalVideoFullscreen, setIsLocalVideoFullscreen] = useState(false);
   const [pipPosition, setPipPosition] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
@@ -62,11 +56,6 @@ export default function ChatPage() {
   const videoContainerRef = useRef(null);
   const dragRef = useRef(null);
   const prevMessageCountRef = useRef(0);
-
-  useEffect(() => {
-    setAgeConfirmed(hasAgeConfirmation());
-    setShowAgeGate(!hasAgeConfirmation());
-  }, []);
 
   useEffect(() => {
     setChatMode(inRoom || status.includes('Searching') || !showHeader);
@@ -173,8 +162,6 @@ export default function ChatPage() {
   }, [localStreamRef]);
 
   useEffect(() => {
-    if (!ageConfirmed) return undefined;
-
     const socketIo = io();
     socketRef.current = socketIo;
 
@@ -298,7 +285,7 @@ export default function ChatPage() {
       cleanupPeerConnection();
       socketIo.disconnect();
     };
-  }, [ageConfirmed, cleanupPeerConnection, cleanupWebRTC, createPeerConnection]);
+  }, [cleanupPeerConnection, cleanupWebRTC, createPeerConnection]);
 
   const handleStartMatch = async () => {
     const activeSocket = socketRef.current || socket;
@@ -416,17 +403,6 @@ export default function ChatPage() {
 
   useEffect(() => () => stopMedia(), [stopMedia]);
 
-  if (showAgeGate && !ageConfirmed) {
-    return (
-      <AgeGate
-        onConfirm={() => {
-          setAgeConfirmed(true);
-          setShowAgeGate(false);
-        }}
-      />
-    );
-  }
-
   const isImmersive = !showHeader || inRoom || status.includes('Searching');
   const isLobby = showHeader && !inRoom && !status.includes('Searching') && !status.includes('Requesting');
   const isSearching = status.includes('Searching') || status.includes('Finding');
@@ -437,19 +413,6 @@ export default function ChatPage() {
         isImmersive ? 'chat-shell-active chat-shell-immersive-mobile' : 'chat-shell-lobby'
       } ${isLobby ? 'chat-shell-lobby-hero' : ''}`}
     >
-      {showReportModal && (
-        <ReportModal
-          onClose={() => setShowReportModal(false)}
-          onReported={() => {
-            handleBlockAndSkip();
-            setReportNotice('User blocked and skipped.');
-            setTimeout(() => setReportNotice(''), 4000);
-          }}
-        />
-      )}
-
-      {reportNotice && <div className="chat-toast">{reportNotice}</div>}
-
       {/* Desktop status overlay — active session only */}
       {isImmersive && (
         <header className="chat-desktop-status">
@@ -539,7 +502,6 @@ export default function ChatPage() {
                 onStart={handleStartMatch}
                 onSkip={handleSkipPeer}
                 onStop={handleStopSession}
-                onReport={() => setShowReportModal(true)}
                 onBlock={handleBlockAndSkip}
                 onToggleAudio={toggleAudio}
                 onToggleVideo={toggleVideo}
