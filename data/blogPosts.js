@@ -869,5 +869,128 @@ No. A one-to-one match is not consent to flirt or discuss sexual topics. Keep it
 ### Is Barfi an adult or NSFW chat service?
 Barfi is intended for adults 18 and older, but it prohibits nudity and sexual content. Its age requirement does not make it an NSFW service.
     `
+  },
+  {
+    slug: 'random-video-chat-camera-microphone-not-working',
+    title: 'Random Video Chat Not Working? Camera and Microphone Fix',
+    description: 'A step-by-step guide to fixing camera, microphone, browser permission, and connection problems on random video chat websites.',
+    category: 'Guides',
+    date: '2026-12-24',
+    readTime: '7 min read',
+    relatedSlugs: ['free-video-chat-no-signup', 'video-chat-safety-tips'],
+    content: `
+# Random Video Chat Not Working? Camera and Microphone Fix
+
+If a random video chat website cannot access your camera or microphone, the problem is usually a browser permission, a device setting, or a weak connection. This guide explains how to find the source of the issue and restore video chat on Chrome, Safari, Firefox, Edge, Android, and iOS.
+
+## Start with the simplest checks
+
+Before changing browser settings, confirm that the camera and microphone are physically available:
+
+- Close other apps that may be using your camera or microphone, including video meeting and recording apps.
+- Disconnect or disable unused virtual cameras and audio devices.
+- Check that no privacy cover is blocking the camera.
+- Plug in wired headphones if you hear audio feedback or cannot choose a microphone.
+- Try a stable Wi-Fi or mobile data connection instead of a crowded public network.
+
+Refresh the chat page after closing the other apps. Browser permissions can remain blocked even after the device itself starts working again.
+
+## Allow camera and microphone permissions
+
+When a browser asks for permission, choose Allow. If you previously selected Block or dismissed the prompt, open the site settings for Barfi:
+
+1. Open the barfi.online website.
+2. Click the camera or lock icon beside the address bar.
+3. Find camera and microphone access in site or permissions settings.
+4. Change both permissions from Block to Allow.
+5. Reload the page and start the chat again.
+
+The exact wording differs by browser, but the same three elements are usually present: the barfi.online origin, the Camera setting, and the Microphone setting. Granting permission to the whole browser is not the same as allowing the website to use the device.
+
+## Fix browser microphone and camera selection
+
+If a permission is allowed but you see the wrong device, open the browser’s site settings and select the correct camera and microphone. On a laptop, this may be an internal webcam rather than an external camera. On a phone, the browser may let you choose a front or rear camera.
+
+Check the browser privacy or system settings too:
+
+- **Android:** Settings > Apps > your browser > Permissions > Camera and Microphone
+- **iPhone and iPad:** Settings > Privacy & Security > Camera or Microphone > browser app
+- **macOS:** System Settings > Privacy & Security > Camera or Microphone > browser
+- **Windows:** Settings > Privacy & security > Camera or Microphone > browser
+
+After changing a system permission, fully close and reopen the browser. A page reload may not restart a denied media connection.
+
+## Chrome and Edge: reset the site without clearing everything
+
+In Chrome or Edge, open the browser menu, choose the site information or privacy settings, and find camera and microphone permissions. Remove barfi.online from the blocked list, reload, and allow the request again.
+
+You can also open the browser’s device settings and test the selected input. If another app has exclusive control of the device, close that app first. Avoid clearing all browser data unless a permission problem remains after checking the site and operating system settings.
+
+## Safari: check websites and browser permissions
+
+Safari settings are handled both in Safari and in macOS or iOS system settings. On macOS, open System Settings, select Privacy & Security, and confirm that Safari can use the Camera and Microphone. In Safari settings, open Websites and check the camera and microphone entries.
+
+On iPhone or iPad, open the iOS Settings app and find the browser you use. Allow Camera and Microphone access there. Safari may ask again when you enter the chat. If it still cannot connect, use the address bar to reload the page and allow the prompt.
+
+## Firefox: review the permission icon
+
+If Firefox blocks access, click the permission icon beside the address bar. Open the permission menu, remove the Block setting, and choose Allow for camera and microphone. Firefox also provides an input and output device menu in its media settings. Confirm that it is using the expected webcam and microphone.
+
+## You can see or hear but not connect to another person
+
+Camera and microphone permissions only handle local devices. A blank partner video or an immediate disconnect may be a matching or network issue:
+
+- Check whether another tab is using a high-bandwidth service.
+- Switch from public or captive Wi-Fi to a trusted network.
+- Restart your router if all browser calls fail.
+- Try a different browser or update the one you use.
+- Disable an experimental VPN or ad-blocking extension temporarily to test the connection.
+- Use HTTPS and open the chat from barfi.online rather than an embedded or copied link.
+
+Random matching also depends on another person being available. If the “Start” action never produces a match, wait and try again rather than repeatedly granting permission.
+
+## Browser extensions and VPN conflicts
+
+Privacy extensions can block WebRTC network requests or disguise browser device information. Extensions that manage scripts, permissions, or proxy traffic are the most likely to interfere. Temporarily disable extensions one at a time and reload barfi.online.
+
+A VPN is not always incompatible with video chat, but a poor or restricted server can make peer-to-peer connection difficult. Test with the VPN off, confirm that video works, and turn it back on if you need it for privacy. Do not share your IP address or location in the call while troubleshooting.
+
+## When the issue is the device
+
+Test the camera and microphone outside the chat:
+
+- Open the operating system’s Camera app and record a short test.
+- Use the system sound settings to speak and watch for an input meter.
+- Update the browser and device operating system.
+- Restart the device to release a stale camera or audio process.
+- For a headset, unplug and reinsert it, then choose it again in browser settings.
+
+If the hardware preview is blank or silent, the chat is not the first place to fix it. Reinstall or update the device driver on a Windows PC, or check for an operating system update on macOS, Android, or iOS.
+
+## Barfi-specific troubleshooting
+
+Barfi is a browser-based random video chat service with no account signup. It is intended for adults 18 and older. To check the service, confirm you are 18, allow camera and microphone access, and select Start Matching.
+
+Block & Skip only ends the current match; it does not submit a report. If the camera and audio work but the problem happens during a match, the issue may be the other participant or the connection. Keep details limited and read the [safety guidelines](/safety) before continuing.
+
+For a full explanation of permissions, recording, and no-signup use, review our [random video chat no-signup checklist](/blog/free-video-chat-no-signup). You can also see which browser and device details are relevant in the [privacy policy](/privacy).
+
+## Frequently asked questions
+
+### Why does random video chat say “camera not found”?
+The browser may lack permission, another app may be using the device, or the camera may not be selected. Check the system privacy settings and close apps that use the camera.
+
+### Why can I hear the other person but they cannot hear me?
+Your browser may be using the wrong microphone or the system input may be muted. Open the browser and operating system audio settings and select the expected microphone.
+
+### Does an ad blocker cause camera or microphone problems?
+An ad blocker usually does not control camera hardware, but scripts or privacy extensions can interfere with WebRTC connections. Temporarily disable extensions to test whether they are the cause.
+
+### Is a VPN safe to use with random video chat?
+A VPN may reduce the IP address the peer can see, but it can also create a poor or blocked route. Test both states if you have connection problems.
+
+### What should I do if the page keeps asking for permission?
+Set Camera and Microphone to Allow in both the browser site settings and operating system privacy settings, then reload the page. If the request remains, restart the browser and test another browser.
+    `
   }
 ];
