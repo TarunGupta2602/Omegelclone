@@ -44,15 +44,6 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
           Random video chat. No signup required. Intended for adults 18+.
         </p>
 
-        <p className="chat-lobby-privacy">
-          Direct peer-to-peer calls send video between browsers rather than through Barfi&apos;s
-          servers, but may expose your public IP address to the person you match with. Avoid
-          sharing personal information.{' '}
-          <Link href="/privacy" className="underline underline-offset-2">
-            Privacy details
-          </Link>
-        </p>
-
         {waitingCount > 0 && (
           <p className="chat-lobby-queue">
             {waitingCount === 1 ? '1 person is waiting' : `${waitingCount} people are waiting`} — start now to try to match.
