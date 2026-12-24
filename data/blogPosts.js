@@ -542,7 +542,7 @@ Compare services against your own needs instead of relying on a ranking list or 
     category: 'Guides',
     date: '2026-12-22',
     readTime: '6 min read',
-    relatedSlugs: ['meet-new-people-online', 'flirty-video-chat-guide'],
+    relatedSlugs: ['random-video-call-with-strangers-no-signup', 'meet-new-people-online', 'flirty-video-chat-guide'],
     content: `
 # Random Video Chat Without Signup: Privacy and Safety Checklist
 
@@ -747,8 +747,9 @@ Barfi is intended for adults 18 and older, but it prohibits nudity and sexual co
     description: 'A step-by-step guide to fixing camera, microphone, browser permission, and connection problems on random video chat websites.',
     category: 'Guides',
     date: '2026-12-24',
+    dateModified: '2026-12-24',
     readTime: '7 min read',
-    relatedSlugs: ['free-video-chat-no-signup', 'video-chat-safety-tips'],
+    relatedSlugs: ['random-video-call-with-strangers-no-signup', 'free-video-chat-no-signup', 'video-chat-safety-tips'],
     content: `
 # Random Video Chat Not Working? Camera and Microphone Fix
 
@@ -840,7 +841,7 @@ If the hardware preview is blank or silent, the chat is not the first place to f
 
 ## Barfi-specific troubleshooting
 
-Barfi is a browser-based random video chat service with no account signup. It is intended for adults 18 and older. To check the service, confirm you are 18, allow camera and microphone access, and select Start Matching.
+Barfi is a browser-based random video chat service with no account signup. It is intended for adults 18 and older. To check the service, confirm you are 18, allow camera and microphone access, and select Start Matching. For a step-by-step overview of using a no-account video chat, read our [random video call with strangers guide](/blog/random-video-call-with-strangers-no-signup).
 
 Block & Skip only ends the current match; it does not submit a report. If the camera and audio work but the problem happens during a match, the issue may be the other participant or the connection. Keep details limited and read the [safety guidelines](/safety) before continuing.
 
@@ -862,6 +863,70 @@ A VPN may reduce the IP address the peer can see, but it can also create a poor 
 
 ### What should I do if the page keeps asking for permission?
 Set Camera and Microphone to Allow in both the browser site settings and operating system privacy settings, then reload the page. If the request remains, restart the browser and test another browser.
+    `
+  },
+  {
+    slug: 'random-video-call-with-strangers-no-signup',
+    title: 'Random Video Call with Strangers: No Signup or Account Needed',
+    description: 'Learn how no-signup random video calls work, what camera access means, how matching and privacy work, and what to check before you join.',
+    category: 'Guides',
+    date: '2026-12-24',
+    dateModified: '2026-12-24',
+    readTime: '6 min read',
+    relatedSlugs: ['free-video-chat-no-signup', 'random-video-chat-camera-microphone-not-working'],
+    content: `
+# Random Video Call with Strangers: No Signup or Account Needed
+
+Want to make a random video call without creating an account? A no-signup service can skip the profile and password form, but you still need to understand camera permissions, random matching, privacy, and the controls available if you want to leave.
+
+This guide explains what “no signup” means on Barfi and what to consider before joining. Barfi is intended for adults 18 and older; the age prompt is self-declaration, not independent age verification.
+
+## What no signup means—and what it does not
+
+On Barfi, you do not need to register an email address, create a password, or build a profile to enter the random queue. Your browser still needs permission to use your camera and microphone for a video call.
+
+No account does not mean anonymous. The person you meet can see and hear what you share on camera. A direct WebRTC connection may also expose your public IP address to that participant. Review the [Privacy Policy](/privacy) before deciding whether those trade-offs work for you.
+
+## How to start a random video call
+
+1. Open Barfi in a current desktop or mobile browser.
+2. Read the site rules and confirm that you are at least 18.
+3. Allow camera and microphone access when your browser asks.
+4. Select Start Matching to join the random queue.
+5. Wait for another available participant; a match is not guaranteed to be immediate.
+6. Continue the conversation, skip the match, or end the call whenever you choose.
+
+Matching is random. Barfi does not offer a country, city, gender, or language filter, and it cannot guarantee who is online. Even after a match, a video connection may fail if the browsers or networks cannot establish a direct WebRTC connection.
+
+## Camera and microphone permissions
+
+Grant permissions only on the site you intend to use. If you previously blocked access, update Barfi's camera and microphone permissions in your browser's site settings, then reload the page. Close other apps that may already be using the camera or microphone.
+
+If a device still does not work, follow our [camera and microphone troubleshooting steps](/blog/random-video-chat-camera-microphone-not-working). Allowing browser access does not mean Barfi can turn on your camera without the browser's permission controls.
+
+## Understand privacy before turning on video
+
+Your face, voice, background, and anything you say are visible to the person in the call. Move mail, work or school badges, family photos, location clues, and private notifications out of the camera frame.
+
+Barfi's application does not intentionally record or archive calls. That does not stop another participant from recording their screen or using another device. Direct WebRTC connections may expose your public IP address to the peer. The app uses public STUN services and does not configure a TURN relay; some restrictive networks may not connect.
+
+## Know what the safety controls do
+
+Barfi's age gate is a self-confirmation and cannot verify another participant's age. Barfi is intended for adults and prohibits nudity and sexual content.
+
+Use Block & Skip to end the current match; it is not a permanent ban. The separate Report option opens an email draft. The report reaches Barfi only if you send that email. There is no in-chat moderation queue, so leave a conversation immediately if you feel uncomfortable.
+
+For more ways to protect yourself, read the [Safety Guidelines](/safety). Never share your address, phone number, passwords, financial details, or social profiles with someone you just met.
+
+## Is a no-account video call free?
+
+Barfi has no subscription or paid tier. Optional sponsored links may appear, and your mobile carrier may charge for data. Video quality and connection success vary with your device and network.
+
+## Is Barfi right for you?
+
+Barfi may suit adults who want to try a browser-based random call without creating an account and who are comfortable with unpredictable matches. It may not suit someone who needs identity-verified users, location filters, a permanent block system, in-chat moderation, anonymity from the matched peer, or guaranteed calls on every network.
+
+No signup makes getting started simpler; it does not remove the need to check permissions, privacy details, and service rules before a call.
     `
   }
 ];

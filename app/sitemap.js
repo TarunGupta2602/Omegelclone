@@ -40,9 +40,9 @@ export default function sitemap() {
 
   const blogPosts = posts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: post.dateModified || post.date,
     changeFrequency: 'weekly',
     priority: 0.8,
-    ...(post.dateModified ? { lastModified: post.dateModified } : {}),
   }));
 
   const hindiPages = [
