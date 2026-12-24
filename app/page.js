@@ -1,10 +1,10 @@
 import ChatPage from './components/ChatPage';
 import Link from 'next/link';
-import { SITE_URL, SITE_NAME } from '../lib/constants';
+import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '../lib/constants';
 
 export const metadata = {
   title: 'Barfi – Free Random Video Chat with Strangers (No Signup)',
-  description: 'Barfi is a free random video chat platform. Connect with strangers instantly through 1-on-1 webcam calls. No signup required. Adults 18+ only.',
+  description: SITE_DESCRIPTION,
   alternates: {
     canonical: `${SITE_URL}/`,
     languages: {
@@ -15,7 +15,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Barfi – Free Random Video Chat with Strangers (No Signup)',
-    description: 'Barfi is a free random video chat platform. Connect with strangers instantly through 1-on-1 webcam calls. No signup required. Adults 18+ only.',
+    description: SITE_DESCRIPTION,
     url: `${SITE_URL}/`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -32,7 +32,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Barfi – Free Random Video Chat with Strangers (No Signup)',
-    description: 'Barfi is a free random video chat platform. Connect with strangers instantly through 1-on-1 webcam calls. No signup required. Adults 18+ only.',
+    description: SITE_DESCRIPTION,
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -45,7 +45,7 @@ const jsonLd = {
       '@id': `${SITE_URL}/#app`,
       name: SITE_NAME,
       url: SITE_URL,
-      description: 'Barfi is a free random video chat platform. Connect with strangers instantly through 1-on-1 webcam calls. No signup required. Adults 18+ only.',
+      description: SITE_DESCRIPTION,
       provider: { '@id': `${SITE_URL}/#organization` },
       applicationCategory: 'SocialNetworkingApplication',
       operatingSystem: 'Web Browser',
@@ -74,7 +74,7 @@ const homepageFaqs = [
   },
   {
     question: 'Who can use Barfi?',
-    answer: 'Barfi is only for adults aged 18 and over. Users must confirm their age before starting a chat.',
+    answer: 'Barfi is intended for adults aged 18 and over. The age prompt is self-declaration, not independent verification.',
   },
   {
     question: 'Can I choose who I match with?',
@@ -129,7 +129,7 @@ export default function Home() {
               ['Age', 'Adults 18+ only'],
               ['Matching', 'Random one-to-one conversations'],
               ['App', 'No download — works in your browser'],
-              ['Video storage', 'We do not record or archive video chats'],
+              ['Video storage', 'Barfi does not intentionally record calls; participants may record their screens'],
             ].map(([label, value]) => (
               <div key={label} className="rounded-xl border border-slate-200 p-4">
                 <dt className="mb-1 text-xs font-bold uppercase tracking-wide text-teal-700">
@@ -146,10 +146,12 @@ export default function Home() {
                 Free random video chat — no signup
               </h2>
               <p className="leading-7">
-                Start a live video conversation with a randomly matched adult without creating a
-                profile. Barfi is designed for quick browser-based chats on desktop and mobile.
+                Join the random video queue without creating an account. Barfi is intended for
+                adults 18+, but age is self-declared and is not independently verified. The service
+                works in supported browsers on desktop and mobile.
                 Because matching is random, we cannot promise a particular person, gender, or
-                location. Use the controls to skip, end a chat, or report a concern.
+                location. Matching and call success depend on availability and network conditions.
+                Use the controls to skip, end a chat, or open an email draft to report a concern.
               </p>
             </section>
 
@@ -170,8 +172,8 @@ export default function Home() {
                 Privacy and safety
               </h2>
               <p className="leading-7">
-                Video conversations are not recorded or archived by Barfi. Random video chat still
-                means you may meet people you do not know, so avoid sharing personal details, be
+                The app does not intentionally record calls, but another participant may record
+                their screen. Random video chat still means you may meet people you do not know, so avoid sharing personal details, be
                 respectful, and leave or report a chat if something feels wrong. Read our{' '}
                 <Link href="/safety" className="font-medium text-teal-800 underline underline-offset-2">
                   safety guidelines

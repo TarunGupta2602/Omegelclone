@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
@@ -38,13 +39,14 @@ export default function SafetyPage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Your safety is important to us. Follow these guidelines to have a positive experience on Barfi.
+            Random video chat has risks. These tips can help, but Barfi cannot verify every user or
+            guarantee that every interaction is safe.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Protect Your Privacy</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
             <li>Never share personal information (full name, address, phone number)</li>
-            <li>Don't share financial information or passwords</li>
+            <li>Don&apos;t share financial information or passwords</li>
             <li>Be cautious about sharing social media profiles</li>
             <li>Use a neutral background to avoid revealing your location</li>
           </ul>
@@ -60,23 +62,23 @@ export default function SafetyPage() {
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Trust Your Instincts</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
             <li>If something feels wrong, end the conversation</li>
-            <li>Use the "Next" button to skip uncomfortable matches</li>
-            <li>Don't feel obligated to continue any conversation</li>
+            <li>Use the &quot;Next&quot; button to skip uncomfortable matches</li>
+            <li>Don&apos;t feel obligated to continue any conversation</li>
             <li>Leave if you feel pressured or uncomfortable</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Report Inappropriate Behavior</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Use the report button for harassment or abuse</li>
-            <li>Report users who violate the terms of service</li>
-            <li>Block users who make you uncomfortable</li>
-            <li>Contact safety@barfi.online for serious issues</li>
+            <li>In chat, use Report to open an email draft with the reason and details you provide. Send it to deliver your report.</li>
+            <li>Block &amp; Skip ends the current match; it is not a permanent ban and reconnecting may allow another match.</li>
+            <li>For safety concerns, you can also email safety@barfi.online directly.</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Age Requirement</h2>
           <p className="text-slate-700 mb-6">
-            Barfi is strictly for adults 18+. Minors are not allowed. If you encounter someone 
-            who appears to be underage, please report them immediately.
+            Barfi is intended only for adults aged 18 and older. The age prompt is self-declaration,
+            not independent age verification. If someone appears underage, end the chat and email
+            safety@barfi.online; the site cannot confirm another user&apos;s age.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Recording & Screenshots</h2>
@@ -84,7 +86,7 @@ export default function SafetyPage() {
             <li>Do not record others without their consent</li>
             <li>Do not take screenshots without permission</li>
             <li>Be aware that others may record you - be cautious</li>
-            <li>Report if you suspect you're being recorded without consent</li>
+            <li>Report if you suspect you&apos;re being recorded without consent</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Technical Safety</h2>
@@ -92,15 +94,18 @@ export default function SafetyPage() {
             <li>Keep your browser and software updated</li>
             <li>Use a secure internet connection</li>
             <li>Be wary of links shared by strangers</li>
-            <li>Don't download files from unknown sources</li>
+            <li>Don&apos;t download files from unknown sources</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">What We Do</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>We use peer-to-peer technology when possible for privacy</li>
-            <li>We do not record or archive video conversations</li>
-            <li>We provide report and block features</li>
-            <li>We take action against violators of our terms</li>
+            <li>
+              Calls may use direct peer-to-peer connections, which can expose your public IP address
+              to the other participant. See our <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link> for details.
+            </li>
+            <li>The app does not intentionally record or archive video, but participants can record their own screens.</li>
+            <li>Block &amp; Skip ends a match. Email reports are received only if you send the email draft.</li>
+            <li>There is no in-chat moderation queue or persistent user-ban system.</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Emergency Situations</h2>

@@ -3,13 +3,13 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
   title: 'Omegle Alternative - Free Random Video Chat | Barfi',
-  description: 'Looking for an Omegle alternative? Barfi offers free random video chat with strangers. No signup required, instant connections, and adult-only environment.',
+  description: 'Looking for an Omegle alternative? Barfi offers free random video chat with no account required. Intended for adults 18+; matching availability varies.',
   alternates: {
     canonical: `${SITE_URL}/omegle-alternative`,
   },
   openGraph: {
     title: 'Omegle Alternative - Free Random Video Chat | Barfi',
-    description: 'Looking for an Omegle alternative? Barfi offers free random video chat with strangers. No signup required, instant connections, and adult-only environment.',
+    description: 'Looking for an Omegle alternative? Barfi offers free random video chat with no account required. Intended for adults 18+; matching availability varies.',
     url: `${SITE_URL}/omegle-alternative`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,7 +26,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Omegle Alternative - Free Random Video Chat | Barfi',
-    description: 'Looking for an Omegle alternative? Barfi offers free random video chat with strangers. No signup required, instant connections, and adult-only environment.',
+    description: 'Looking for an Omegle alternative? Barfi offers free random video chat with no account required. Intended for adults 18+; matching availability varies.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -39,32 +39,33 @@ export default function OmegleAlternativePage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            If you're looking for an Omegle alternative, Barfi is here to help. We offer free random video chat 
-            with strangers from around the world. No signup required, instant connections, and a straightforward 
-            experience designed for adults 18+.
+            If you are comparing Omegle alternatives, Barfi is one browser-based option for random
+            video chat. No account is required. Matches may be local or international, but Barfi
+            does not offer a location filter or guarantee who is online. It is intended for adults
+            18+; age is self-declared.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Why Choose Barfi as Your Omegle Alternative</h2>
           <p className="text-slate-700 mb-6">
-            Barfi was built with simplicity and privacy in mind. Here's what makes us different:
+            Barfi offers a simple browser-based random queue. Review its limitations before joining:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>No signup required</strong> — Jump straight into video chat without creating an account or providing personal information</li>
-            <li><strong>Peer-to-peer technology</strong> — Your video connects directly to other users when possible, meaning we don't store your conversations</li>
-            <li><strong>Adult-only environment</strong> — Strictly 18+ to ensure a mature user base</li>
-            <li><strong>Works on all devices</strong> — Use Barfi on desktop, tablet, or mobile with any modern browser</li>
+            <li><strong>No signup required</strong> — Join without creating an account or profile</li>
+            <li><strong>WebRTC calls</strong> — The app does not intentionally record calls, but peers may record their screens and direct calls may expose your IP</li>
+            <li><strong>18+ intended</strong> — Age is self-declared and is not independently verified</li>
+            <li><strong>Browser support</strong> — Device and network compatibility vary</li>
             <li><strong>Simple interface</strong> — No complicated features, just click and chat</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">How Barfi Works</h2>
           <p className="text-slate-700 mb-6">
-            Getting started is easy. Here's how to begin your random video chat experience:
+            Getting started is easy. Here&apos;s how to begin:
           </p>
           <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
             <li>Visit the homepage and confirm you are 18 years or older</li>
             <li>Allow camera and microphone access in your browser when prompted</li>
-            <li>Click "Start Chatting" to join the matching queue</li>
-            <li>Get paired with a random stranger instantly</li>
+            <li>Click &quot;Start Matching&quot; to join the queue</li>
+            <li>Wait for an available participant; matching may take time</li>
             <li>Chat as long as you like, or skip to the next person</li>
           </ol>
 
@@ -75,7 +76,7 @@ export default function OmegleAlternativePage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Guidelines</h2>
           <p className="text-slate-700 mb-6">
-            When switching from an older chat service, check the replacement's rules and available controls before starting a conversation. On Barfi, the age gate, report control, and option to leave a match are available as part of the chat experience. Review the current <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> before joining so you know how to respond if a conversation crosses a boundary.
+            When switching from an older chat service, check the replacement&apos;s rules and available controls before starting. On Barfi, age is self-declared, Report opens an email draft, and Block &amp; Skip ends the current match. Review the current <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> before joining.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">What Makes a Good Omegle Alternative</h2>
@@ -83,11 +84,11 @@ export default function OmegleAlternativePage() {
             When searching for an Omegle alternative, consider these factors:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>Privacy:</strong> Does the platform record or store your video? Barfi does not.</li>
+            <li><strong>Privacy:</strong> Barfi does not intentionally record calls, but participants may record their screens and direct calls may expose IP details.</li>
             <li><strong>Simplicity:</strong> Is it easy to use without complicated signup processes? Barfi requires no account.</li>
-            <li><strong>Safety:</strong> Are there clear rules and reporting mechanisms? Barfi has strict guidelines and a report feature.</li>
-            <li><strong>Compatibility:</strong> Does it work on your device? Barfi works on desktop and mobile browsers.</li>
-            <li><strong>Cost:</strong> Is it free? Barfi is completely free with no hidden fees.</li>
+            <li><strong>Safety:</strong> Read the rules and check what controls do. Barfi can open an email draft for a report and can end a match; it does not offer an in-chat moderation queue.</li>
+            <li><strong>Compatibility:</strong> Device and network support vary; direct WebRTC calls may fail on restrictive networks.</li>
+            <li><strong>Cost:</strong> Barfi is free to use with no subscription or premium tiers. Optional sponsored links may appear.</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Frequently Asked Questions</h2>
@@ -100,7 +101,7 @@ export default function OmegleAlternativePage() {
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
-            <summary className="font-semibold text-slate-900 cursor-pointer">Does Barfi reproduce Omegle's exact features?</summary>
+            <summary className="font-semibold text-slate-900 cursor-pointer">Does Barfi reproduce Omegle&apos;s exact features?</summary>
             <p className="mt-2 text-slate-600">
               No. Barfi offers browser-based random video matching, but it is a separate service with its own interface, rules, and feature set.
             </p>
@@ -109,8 +110,8 @@ export default function OmegleAlternativePage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Can I choose who I match with?</summary>
             <p className="mt-2 text-slate-600">
-              Matches are completely random. This is part of the experience — you never know who you'll meet next. 
-              If you don't click with someone, simply skip to the next person.
+              Matches are random, and you cannot choose a specific person. If you don&apos;t want to
+              continue, skip to the next match.
             </p>
           </details>
 
@@ -125,7 +126,7 @@ export default function OmegleAlternativePage() {
           <div className="bg-gradient-to-br from-pink-50 to-rose-100 p-8 rounded-lg text-center mt-8">
             <h2 className="text-2xl font-bold text-slate-900 mb-4">Ready to Start Chatting?</h2>
             <p className="text-slate-700 mb-6">
-              Join thousands of people using Barfi as their Omegle alternative. It only takes a click.
+              Matching depends on other participants being online and available.
             </p>
             <Link
               href="/chat"

@@ -1,15 +1,28 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
 
+const pageTitle = `Random Video Chat Online - No Signup | ${SITE_NAME}`;
+const pageDescription =
+  'Free random video chat without an account. Matches depend on available users and network compatibility. For adults 18+; age is self-declared.';
+
 export const metadata = {
-  title: `Random Video Chat - Meet Strangers Online | ${SITE_NAME}`,
-  description: `Free random video chat to meet strangers worldwide. No signup required. Instant 1-on-1 video connections with people from around the globe. Adults 18+ only.`,
+  title: pageTitle,
+  description: pageDescription,
+  alternates: {
+    canonical: `${SITE_URL}/random-video-chat`,
+  },
   openGraph: {
-    title: `Random Video Chat - Meet Strangers Online | ${SITE_NAME}`,
-    description: `Free random video chat to meet strangers worldwide. No signup required. Instant 1-on-1 video connections.`,
+    title: pageTitle,
+    description: pageDescription,
     url: `${SITE_URL}/random-video-chat`,
     siteName: SITE_NAME,
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: pageTitle,
+    description: pageDescription,
+    images: [`${SITE_URL}/og-image.jpg`],
   },
 };
 
@@ -21,34 +34,34 @@ export default function RandomVideoChatPage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Connect instantly with strangers from around the world through random video chat. 
-            No signup required - just click and start meeting new people in seconds.
+            Join a random video chat queue without creating an account. A match depends on another
+            participant being online and a compatible network connection.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">What is Random Video Chat?</h2>
           <p className="text-slate-700 mb-6">
             Random video chat platforms pair you with random strangers for live video conversations. 
-            Unlike traditional social media, there's no need to create profiles or follow people - 
-            you're matched instantly with someone new each time.
+            Unlike traditional social media, there are no profiles to create. When another
+            participant is available, the service pairs users for a live conversation.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Why Choose Barfi for Random Video Chat?</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>100% Free</strong> - No hidden costs or premium features</li>
-            <li><strong>No Signup</strong> - Start chatting immediately without registration</li>
-            <li><strong>Instant Connections</strong> - Get matched with strangers in seconds</li>
-            <li><strong>Private & Secure</strong> - Peer-to-peer connections, no recording</li>
-            <li><strong>18+ Only</strong> - Age-gated for adult users</li>
-            <li><strong>Works Everywhere</strong> - Desktop and mobile compatible</li>
+            <li><strong>Free to use</strong> - No subscription or paid tier is required</li>
+            <li><strong>No signup</strong> - Join the queue without creating an account; wait time varies</li>
+            <li><strong>Random matching</strong> - Wait time depends on other people being available</li>
+            <li><strong>WebRTC calls</strong> - The app does not intentionally record calls; peers may record their screens</li>
+            <li><strong>18+ intended</strong> - Users self-confirm their age; it is not independently verified</li>
+            <li><strong>Browser support</strong> - Device and network compatibility vary</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">How to Start Random Video Chat</h2>
           <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Visit Barfi and confirm you're 18+</li>
+            <li>Visit Barfi and confirm you&apos;re 18+</li>
             <li>Allow camera and microphone access</li>
-            <li>Click "Start Matching" to join the queue</li>
-            <li>Get paired with a random stranger</li>
-            <li>Chat, skip, or report as needed</li>
+            <li>Click &quot;Start Matching&quot; to join the queue</li>
+            <li>Wait for an available participant; a match is not guaranteed</li>
+            <li>Chat, leave, or open an email draft to report a concern</li>
           </ol>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Tips for Random Video Chat</h2>
@@ -58,10 +71,10 @@ export default function RandomVideoChatPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Features</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Random matching with users worldwide</li>
-            <li>1-on-1 private video calls</li>
+            <li>Random matching; there is no country filter or location guarantee</li>
+            <li>One-to-one video calls (direct connections may expose your IP address to the peer)</li>
             <li>Skip to next person anytime</li>
-            <li>Report and block problematic users</li>
+            <li>Email-based reporting and temporary Block &amp; Skip controls</li>
             <li>Text chat alongside video</li>
             <li>No account required</li>
           </ul>
@@ -69,7 +82,7 @@ export default function RandomVideoChatPage() {
           <div className="mt-12 p-6 bg-pink-50 rounded-xl">
             <h3 className="text-xl font-semibold text-pink-900 mb-3">Ready to Start Chatting?</h3>
             <p className="text-pink-800 mb-4">
-              Join thousands of users already meeting new people on Barfi.
+              Matching availability depends on how many people are online and waiting.
             </p>
             <Link 
               href="/chat"

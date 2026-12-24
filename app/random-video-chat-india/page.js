@@ -3,13 +3,13 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
   title: 'Random Video Chat India - Connect with Strangers | Barfi',
-  description: 'Random video chat in India. Connect with strangers from across India and worldwide. Free, no signup required, instant 1-on-1 video calls. Adults 18+ only.',
+  description: 'Free random video chat in India with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
   alternates: {
     canonical: `${SITE_URL}/random-video-chat-india`,
   },
   openGraph: {
     title: 'Random Video Chat India - Connect with Strangers | Barfi',
-    description: 'Random video chat in India. Connect with strangers from across India and worldwide. Free, no signup required, instant 1-on-1 video calls. Adults 18+ only.',
+    description: 'Free random video chat in India with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
     url: `${SITE_URL}/random-video-chat-india`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,7 +26,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Random Video Chat India - Connect with Strangers | Barfi',
-    description: 'Random video chat in India. Connect with strangers from across India and worldwide. Free, no signup required, instant 1-on-1 video calls. Adults 18+ only.',
+    description: 'Free random video chat in India with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -39,45 +39,44 @@ export default function RandomVideoChatIndiaPage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Looking for random video chat in India? Barfi connects you with strangers from across India and around 
-            the world through instant 1-on-1 video calls. No signup required, completely free, and designed for 
-            adults 18+. Whether you're in Mumbai, Delhi, Bangalore, or anywhere else in India, you can start 
-            chatting in seconds.
+            Looking for random video chat in India? Barfi lets you join a random one-to-one video
+            queue without creating an account. Matches may be local or international, and wait
+            times depend on who is online and whether the networks can connect.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Why Barfi for Random Video Chat in India</h2>
           <p className="text-slate-700 mb-6">
-            Barfi is built for simplicity and privacy. Here's why users across India choose us:
+            Barfi is a browser-based service with a simple random queue:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>No signup required</strong> — Start chatting immediately without creating an account or sharing personal details</li>
-            <li><strong>Works in India</strong> — Optimized for Indian internet connections, including mobile data</li>
-            <li><strong>Peer-to-peer privacy</strong> — Your video connects directly to other users; we don't store conversations</li>
-            <li><strong>Mobile-friendly</strong> — Works perfectly on smartphones, which is how most Indians access the internet</li>
-            <li><strong>Free forever</strong> — No subscription fees, no hidden charges, no premium tiers</li>
+            <li><strong>No signup required</strong> — Join the queue without creating an account; match wait time varies</li>
+            <li><strong>Network compatibility varies</strong> — Calls may fail on restrictive mobile or Wi-Fi networks</li>
+            <li><strong>WebRTC calls</strong> — The app does not intentionally record calls; direct connections may expose your IP to a peer</li>
+            <li><strong>Browser-based</strong> — Use a supported modern browser and grant camera/microphone permission</li>
+            <li><strong>Free to use</strong> — No subscription or paid tier is required</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">How to Start Random Video Chat in India</h2>
           <p className="text-slate-700 mb-6">
-            Getting started is simple and takes less than a minute:
+            To try the service:
           </p>
           <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Visit Barfi on your browser (works on Chrome, Safari, Firefox, and Edge)</li>
+            <li>Open Barfi in a current browser; camera and WebRTC support vary by device</li>
             <li>Confirm you are 18 years or older</li>
             <li>Allow camera and microphone access when prompted</li>
-            <li>Click "Start Chatting" to begin matching</li>
-            <li>Get paired with a random stranger instantly</li>
+            <li>Click &quot;Start Matching&quot; to join the queue</li>
+            <li>Wait for an available participant; a match is not guaranteed to be instant</li>
           </ol>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Connect with People Across India</h2>
           <p className="text-slate-700 mb-6">
-            While Barfi connects you with users from around the world, you'll find plenty of people from India 
-            online at any time. Whether you're looking to meet someone from your own city or want to connect with 
-            people from different parts of the country, random matching makes every conversation a surprise.
+            Barfi matches randomly with people who are available; it does not offer a country or
+            city filter. The site cannot guarantee that another participant from India is online.
           </p>
           <p className="text-slate-700 mb-6">
-            Popular times for video chatting in India include evenings after work hours and weekends. But since 
-            Barfi has users worldwide, there's always someone online to chat with, regardless of the time zone.
+            Barfi does not publish India-specific traffic statistics, so it cannot recommend a
+            guaranteed peak time. Availability changes with the number of people online and the
+            network conditions at that moment.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy & Security</h2>
@@ -94,7 +93,7 @@ export default function RandomVideoChatIndiaPage() {
             <li>Be cautious about sharing your location or city if you prefer privacy</li>
             <li>Use a neutral background to avoid revealing details about your home</li>
             <li>End the conversation immediately if you feel uncomfortable</li>
-            <li>Report users who violate our safety guidelines</li>
+            <li>Use Report to open an email draft and send it to safety@barfi.online</li>
             <li>Remember you can skip to the next person at any time</li>
           </ul>
           <p className="text-slate-700 mb-6">
@@ -104,13 +103,12 @@ export default function RandomVideoChatIndiaPage() {
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Random Video Chat on Mobile in India</h2>
           <p className="text-slate-700 mb-6">
             Most users in India access the internet through smartphones. Barfi is fully optimized for mobile browsers, 
-            so you can video chat on your phone just as easily as on a computer. Whether you're using Jio, Airtel, 
-            Vi, or any other network, Barfi works smoothly on 4G and 5G connections.
+            so you can use a supported mobile browser. Whether you&apos;re using Jio, Airtel,
+            Vi, or any other network, compatibility can vary by device and network conditions.
           </p>
           <p className="text-slate-700 mb-6">
-            For the best mobile experience, use Chrome on Android or Safari on iOS. Make sure you have a stable 
-            internet connection for smooth video quality. Close other apps that might be using bandwidth if you 
-            experience lag.
+            Chrome on Android and Safari on iOS support the required browser features. Video quality
+            and connection success vary with device, carrier, and network conditions.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Frequently Asked Questions</h2>
@@ -118,50 +116,49 @@ export default function RandomVideoChatIndiaPage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Is Barfi free in India?</summary>
             <p className="mt-2 text-slate-600">
-              Yes, Barfi is completely free. There are no charges for using the service. Standard data rates from 
-              your mobile provider may apply when using mobile data.
+              Barfi is free to use with no subscription or premium tiers. Optional sponsored links may appear.
+              Standard data rates from your mobile provider may apply when using mobile data.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Does Barfi work on Jio and Airtel?</summary>
             <p className="mt-2 text-slate-600">
-              Yes, Barfi works on all Indian mobile networks including Jio, Airtel, Vi, and BSNL. It works on 4G 
-              and 5G connections. A stable internet connection is recommended for the best video quality.
+              Barfi is browser-based, but we cannot guarantee call compatibility on every carrier,
+              device, or network. WebRTC calls may fail on restrictive connections.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Can I choose to match only with people from India?</summary>
             <p className="mt-2 text-slate-600">
-              Matches are completely random and include users from around the world. While you may encounter people 
-              from India, we don't offer location-based filtering. This keeps the experience spontaneous and 
-              unpredictable.
+              Barfi has no location filter. A random match may be from India or another country, and
+              the service cannot guarantee a participant from a particular place.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">What languages do people speak on Barfi?</summary>
             <p className="mt-2 text-slate-600">
-              Barfi users speak many languages. While English is common, you may encounter people speaking Hindi, 
-              Tamil, Telugu, Bengali, and other languages. The platform itself is in English, but conversations 
-              can be in any language.
+              Barfi does not offer a language filter or publish language statistics. You can ask
+              which language the other person prefers, but a match in a particular language is not
+              guaranteed.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Is Barfi safe to use?</summary>
             <p className="mt-2 text-slate-600">
-              Barfi includes safety features like report and block buttons. However, as with any platform that 
-              connects you with strangers, it's important to follow safety guidelines. Never share personal 
-              information and end conversations that make you uncomfortable.
+              Barfi offers a report email draft and a temporary Block &amp; Skip control, but no
+              in-chat moderation queue or permanent user bans. Never share personal information and
+              end conversations that make you uncomfortable.
             </p>
           </details>
 
           <div className="bg-gradient-to-br from-pink-50 to-rose-100 p-8 rounded-lg text-center mt-8">
             <h2 className="text-2xl font-bold text-slate-900 mb-4">Start Random Video Chat in India</h2>
             <p className="text-slate-700 mb-6">
-              Join users from Mumbai, Delhi, Bangalore, and across India. Connect with strangers instantly.
+              Matching is random; Barfi cannot guarantee a participant from a particular city or country.
             </p>
             <Link
               href="/chat"

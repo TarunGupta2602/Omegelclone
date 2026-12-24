@@ -1,15 +1,28 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
 
+const pageTitle = `Adult Video Chat (18+) - Random Calls | ${SITE_NAME}`;
+const pageDescription =
+  'Random video chat for adults 18+. Age is self-declared; sexual content is prohibited. Match availability and connection quality vary.';
+
 export const metadata = {
-  title: `Adult Video Chat - 18+ Random Video Calls | ${SITE_NAME}`,
-  description: `Adult video chat platform for users 18+. Free random video calls with adults worldwide. No signup required. Safe and private. Join Barfi now.`,
+  title: pageTitle,
+  description: pageDescription,
+  alternates: {
+    canonical: `${SITE_URL}/adult-video-chat`,
+  },
   openGraph: {
-    title: `Adult Video Chat - 18+ Random Video Calls | ${SITE_NAME}`,
-    description: `Adult video chat platform for users 18+. Free random video calls with adults worldwide.`,
+    title: pageTitle,
+    description: pageDescription,
     url: `${SITE_URL}/adult-video-chat`,
     siteName: SITE_NAME,
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: pageTitle,
+    description: pageDescription,
+    images: [`${SITE_URL}/og-image.jpg`],
   },
 };
 
@@ -21,66 +34,67 @@ export default function AdultVideoChatPage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Barfi is an adult video chat platform strictly for users 18 years and older. 
-            Connect with adults from around the world through random video calls. 
-            No signup required - just confirm your age and start chatting.
+            Barfi is a random video chat service intended for users aged 18 and older. Age is
+            self-declared and is not independently verified. Nudity and sexual content are not allowed.
+            Matches are random and availability varies.
+            No signup required - self-confirm that you are 18+ and join the queue.
           </p>
 
           <div className="bg-rose-50 border-l-4 border-rose-500 p-4 mb-8">
             <p className="text-rose-800 font-medium">
-              ⚠️ This platform is for adults 18+ only. Age verification is required before access.
+              ⚠️ Intended for adults 18+ only. The age prompt is self-declaration, not verification.
             </p>
           </div>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Why Choose Barfi for Adult Video Chat?</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>18+ Only</strong> - Age-gated platform for adult users</li>
+            <li><strong>Adults 18+ intended</strong> - Age is self-confirmed and not independently verified</li>
             <li><strong>No Signup</strong> - Start chatting without registration</li>
-            <li><strong>Free Forever</strong> - No costs, subscriptions, or hidden fees</li>
-            <li><strong>Private & Secure</strong> - Peer-to-peer connections, no recording</li>
-            <li><strong>Report & Block</strong> - Easy tools to handle inappropriate behavior</li>
-            <li><strong>Mobile Friendly</strong> - Works on all devices</li>
+            <li><strong>Free to use</strong> - No subscription or paid tier; optional sponsored links may appear</li>
+            <li><strong>WebRTC calls</strong> - The app does not intentionally record calls; peers may record their screens</li>
+            <li><strong>Safety controls</strong> - Email reports and temporary Block &amp; Skip</li>
+            <li><strong>Browser support</strong> - Device and network compatibility vary</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">How It Works</h2>
           <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Visit Barfi and confirm you're 18+ years old</li>
+            <li>Visit Barfi and confirm you&apos;re 18+ years old</li>
             <li>Allow camera and microphone access</li>
-            <li>Click "Start Matching" to find other adults</li>
-            <li>Get paired with a random adult user</li>
-            <li>Chat, skip, or report as needed</li>
+            <li>Click &quot;Start Matching&quot; to join the random queue</li>
+            <li>Get paired with a random participant; their age is not independently verified</li>
+            <li>Chat, skip, or open an email draft to report a concern</li>
           </ol>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Guidelines for Adult Video Chat</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
             <li>Never share personal information (real name, address, phone)</li>
-            <li>Don't share financial information or passwords</li>
+            <li>Don&apos;t share financial information or passwords</li>
             <li>Use a neutral background to protect your privacy</li>
-            <li>Ask for consent before sharing explicit content</li>
+            <li>Do not show or share nudity or sexual content</li>
             <li>Respect boundaries - if someone says no, respect it</li>
-            <li>Report harassment or inappropriate behavior immediately</li>
-            <li>Block users who make you uncomfortable</li>
+            <li>Use Report to open an email draft; the report arrives only if you send it</li>
+            <li>Use Block &amp; Skip to leave the current match; it is not a permanent ban</li>
           </ul>
 
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy & Security</h2>
+          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy Notes</h2>
           <p className="text-slate-700 mb-4">
             Barfi takes your privacy seriously:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>Peer-to-Peer</strong> - Direct connections when possible for privacy</li>
-            <li><strong>No Recording</strong> - We don't record or archive video conversations</li>
+            <li><strong>WebRTC</strong> - Calls may connect directly and can expose your public IP to the peer</li>
+            <li><strong>No app recording</strong> - Participants may still record their own screens</li>
             <li><strong>No Chat Storage</strong> - Messages are not stored on our servers</li>
-            <li><strong>Minimal Data</strong> - We collect only essential data for service operation</li>
-            <li><strong>Secure Connection</strong> - Encrypted connections for your safety</li>
+            <li><strong>Data handling</strong> - Active match data is temporary; hosting-provider log retention may differ</li>
+            <li><strong>Encrypted WebRTC media</strong> - Encryption does not hide your IP from a direct-call peer or prevent screen recording</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Features</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Random matching with adults worldwide</li>
-            <li>1-on-1 private video calls</li>
+            <li>Random matching; age is self-declared and location is not selected</li>
+            <li>One-to-one video calls; direct connections may expose your IP address to the peer</li>
             <li>Skip to next person anytime</li>
-            <li>Report inappropriate users</li>
-            <li>Block problematic users</li>
+            <li>Open an email draft to report a concern</li>
+            <li>Temporarily block the current connection and skip</li>
             <li>Text chat alongside video</li>
             <li>No account required</li>
           </ul>
@@ -88,7 +102,7 @@ export default function AdultVideoChatPage() {
           <div className="mt-12 p-6 bg-pink-50 rounded-xl">
             <h3 className="text-xl font-semibold text-pink-900 mb-3">Start Adult Video Chat Now</h3>
             <p className="text-pink-800 mb-4">
-              Join thousands of adults already meeting new people on Barfi.
+              Wait time depends on other participants being online and available.
             </p>
             <Link 
               href="/chat"
@@ -102,31 +116,32 @@ export default function AdultVideoChatPage() {
           
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Is this really 18+ only?</h3>
           <p className="text-slate-700 mb-4">
-            Yes, Barfi is strictly for adults 18 years and older. We require age confirmation 
-            before accessing the chat features. Minors are strictly prohibited.
+            Barfi is intended for adults 18 and older and asks users to self-confirm their age.
+            This is not independent age verification, and the service cannot guarantee another
+            participant&apos;s age. Minors must not use the service.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Do I need to create an account?</h3>
           <p className="text-slate-700 mb-4">
-            No account needed! Barfi requires no signup or registration. Just confirm your age 
-            and start chatting immediately with other adults.
+            No account is needed. Users self-confirm their age, and matching availability varies.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Is my privacy protected?</h3>
           <p className="text-slate-700 mb-4">
-            Yes, we use peer-to-peer technology for direct connections when possible, don't record 
-            conversations, and don't store chat messages. Read our Privacy Policy for more details.
+            The app does not intentionally record calls or save chat messages in a database.
+            Direct peer-to-peer connections may expose your public IP to the other participant;
+            read our Privacy Policy before using the service.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">What if I encounter inappropriate behavior?</h3>
           <p className="text-slate-700 mb-4">
-            Use the report button to flag inappropriate users, and use the block feature to prevent 
-            further contact with them. We take reports seriously and take action against violators.
+            Report opens an email draft that reaches us only if you send it. Block &amp; Skip ends
+            the current match; it is not a permanent ban and reconnecting may allow another match.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Is it free?</h3>
           <p className="text-slate-700 mb-4">
-            Yes, Barfi is completely free with no costs, subscriptions, or premium features.
+            Barfi is free to use with no subscription or premium tiers. Optional sponsored links may appear.
           </p>
         </div>
       </div>

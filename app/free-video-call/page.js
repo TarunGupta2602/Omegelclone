@@ -1,15 +1,28 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
 
+const pageTitle = `Free Random Video Calls Without an Account | ${SITE_NAME}`;
+const pageDescription =
+  'Free random video calls in your browser, no account needed. Matching and call quality vary. For adults 18+; age is self-declared.';
+
 export const metadata = {
-  title: `Free Video Call - No Signup Required | ${SITE_NAME}`,
-  description: `Make free video calls with strangers worldwide. No signup, no registration, no cost. Instant 1-on-1 video calls. Adults 18+ only. Join Barfi now.`,
+  title: pageTitle,
+  description: pageDescription,
+  alternates: {
+    canonical: `${SITE_URL}/free-video-call`,
+  },
   openGraph: {
-    title: `Free Video Call - No Signup Required | ${SITE_NAME}`,
-    description: `Make free video calls with strangers worldwide. No signup, no registration, no cost.`,
+    title: pageTitle,
+    description: pageDescription,
     url: `${SITE_URL}/free-video-call`,
     siteName: SITE_NAME,
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: pageTitle,
+    description: pageDescription,
+    images: [`${SITE_URL}/og-image.jpg`],
   },
 };
 
@@ -21,51 +34,51 @@ export default function FreeVideoCallPage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Make free video calls with strangers from around the world. No signup, no registration, 
-            and absolutely no cost. Barfi offers instant 1-on-1 video calls without any barriers.
+            Make free random video calls with no account registration. Matching may take time and
+            calls may fail on networks that cannot establish a direct WebRTC connection.
           </p>
 
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">100% Free Video Calls</h2>
+          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Free Video Calls</h2>
           <p className="text-slate-700 mb-6">
-            Barfi is completely free with no hidden costs, subscriptions, or premium features. 
-            You can make unlimited video calls without ever paying a cent.
+            Barfi is free to use and does not require a subscription or paid tier. Sponsored links
+            may be present, and mobile data charges from your carrier may apply.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">No Signup Required</h2>
           <p className="text-slate-700 mb-6">
-            Unlike other video call platforms, Barfi doesn't require you to create an account. 
-            No email verification, no password to remember, no profile to build. Just visit the site, 
-            confirm your age, and start making video calls instantly.
+            Barfi does not require an account, email, password, or profile. Confirm that you are
+            at least 18 (self-declaration only), grant camera and microphone permission, and join
+            the random queue.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">How to Make Free Video Calls</h2>
           <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
             <li>Visit barfi.online</li>
-            <li>Confirm you're 18+ years old</li>
+            <li>Confirm you&apos;re 18+ years old</li>
             <li>Allow camera and microphone access</li>
-            <li>Click "Start Matching"</li>
-            <li>Get paired with someone and start your free video call</li>
+            <li>Click &quot;Start Matching&quot;</li>
+            <li>Wait for an available participant and start a call if the connection succeeds</li>
           </ol>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Features of Free Video Calls on Barfi</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>Unlimited Calls</strong> - No limits on how many calls you can make</li>
-            <li><strong>No Time Limits</strong> - Talk as long as you want</li>
-            <li><strong>HD Video</strong> - Clear video quality for better conversations</li>
-            <li><strong>Audio Chat</strong> - Clear audio with mute/unmute controls</li>
+            <li><strong>Random matching</strong> - Use Next to leave a match and search again</li>
+            <li><strong>Call duration</strong> - Calls can continue while both participants stay connected</li>
+            <li><strong>Video quality</strong> - Depends on the devices and network connections</li>
+            <li><strong>Audio controls</strong> - Mute and unmute; sound quality depends on the connection</li>
             <li><strong>Text Chat</strong> - Send text messages during video calls</li>
             <li><strong>Skip Feature</strong> - Move to next person anytime</li>
-            <li><strong>Mobile Compatible</strong> - Works on phones and tablets</li>
+            <li><strong>Mobile browser support</strong> - Compatibility varies by device and network</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Why Choose Barfi for Free Video Calls?</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>Truly Free</strong> - No costs, no subscriptions, no premium tiers</li>
+            <li><strong>Free to use</strong> - No subscription or paid tier is required</li>
             <li><strong>No Account</strong> - Start calling without registration</li>
-            <li><strong>Instant</strong> - Get connected in seconds</li>
-            <li><strong>Private</strong> - Peer-to-peer connections, no recording</li>
-            <li><strong>Safe</strong> - Age-gated, report and block features</li>
-            <li><strong>Global</strong> - Connect with people worldwide</li>
+            <li><strong>Availability varies</strong> - A match requires another participant to be online</li>
+            <li><strong>WebRTC</strong> - Direct calls may expose your IP to the other participant</li>
+            <li><strong>Safety controls</strong> - Email reports and temporary Block &amp; Skip</li>
+            <li><strong>Random matches</strong> - There is no country filter or location guarantee</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Tips for Better Video Calls</h2>
@@ -81,7 +94,7 @@ export default function FreeVideoCallPage() {
           <div className="mt-12 p-6 bg-pink-50 rounded-xl">
             <h3 className="text-xl font-semibold text-pink-900 mb-3">Start Making Free Video Calls Now</h3>
             <p className="text-pink-800 mb-4">
-              No signup, no cost, no waiting. Start video calling with strangers instantly.
+              No account is required. Matching may take time and depends on other participants being available.
             </p>
             <Link 
               href="/chat"
@@ -95,20 +108,20 @@ export default function FreeVideoCallPage() {
           
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Is it really free?</h3>
           <p className="text-slate-700 mb-4">
-            Yes, Barfi is 100% free with no costs, subscriptions, or hidden fees. You can make 
-            unlimited video calls without ever paying anything.
+            Barfi is free to use with no subscription or paid tier. Sponsored links and your
+            mobile carrier&apos;s data charges may apply.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Do I need to create an account?</h3>
           <p className="text-slate-700 mb-4">
-            No account needed! Just confirm you're 18+ and start making video calls immediately. 
-            No signup, no registration, no email verification.
+            No account is needed. Users self-confirm that they are 18+; age is not independently
+            verified. Matching depends on available participants.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Are there time limits on calls?</h3>
           <p className="text-slate-700 mb-4">
-            No time limits! You can talk as long as both you and your call partner want to continue 
-            the conversation.
+            Barfi does not display a fixed call timer, but calls can end if either participant
+            leaves, the network fails, or the service disconnects.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Can I use it on my phone?</h3>
@@ -119,8 +132,9 @@ export default function FreeVideoCallPage() {
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Is it safe?</h3>
           <p className="text-slate-700 mb-4">
-            Barfi includes safety features like age verification, report buttons, and block features. 
-            Always follow safety guidelines and trust your instincts during calls.
+            Barfi asks users to self-confirm they are 18+, but does not independently verify age
+            or provide an in-chat moderation queue. Reports open an email draft; Block &amp; Skip
+            ends the current match. Review the safety guidelines before using the service.
           </p>
         </div>
       </div>

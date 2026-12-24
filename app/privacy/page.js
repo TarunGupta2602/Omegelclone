@@ -2,13 +2,13 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
   title: 'Privacy Policy - Barfi Random Video Chat',
-  description: 'Privacy policy for Barfi random video chat. Learn how we protect your data and privacy with WebRTC peer-to-peer technology.',
+  description: 'Privacy policy for Barfi random video chat, including WebRTC connection data, IP visibility, and data retention.',
   alternates: {
     canonical: `${SITE_URL}/privacy`,
   },
   openGraph: {
     title: 'Privacy Policy - Barfi Random Video Chat',
-    description: 'Privacy policy for Barfi random video chat. Learn how we protect your data and privacy with WebRTC peer-to-peer technology.',
+    description: 'Privacy policy for Barfi random video chat, including WebRTC connection data, IP visibility, and data retention.',
     url: `${SITE_URL}/privacy`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -25,7 +25,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Privacy Policy - Barfi Random Video Chat',
-    description: 'Privacy policy for Barfi random video chat. Learn how we protect your data and privacy with WebRTC peer-to-peer technology.',
+    description: 'Privacy policy for Barfi random video chat, including WebRTC connection data, IP visibility, and data retention.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -37,60 +37,66 @@ export default function PrivacyPage() {
         <h1 className="text-4xl font-bold text-pink-600 mb-8">Privacy Policy</h1>
         
         <div className="prose prose-lg max-w-none">
-          <p className="text-sm text-slate-500 mb-8">Last updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-sm text-slate-500 mb-8">Last updated: December 24, 2026</p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">1. Information We Collect</h2>
           <p className="text-slate-700 mb-4">
-            Barfi collects minimal information necessary to provide our video chat service:
+            The service processes technical information needed to load pages, signal matches, and
+            establish calls. The hosting provider may also process request data under its own
+            policies.
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Browser type and version</li>
-            <li>Operating system</li>
-            <li>IP address (for connection routing)</li>
-            <li>Camera and microphone access (with your permission)</li>
+            <li>Your IP address and connection information reach the website and its hosting provider.</li>
+            <li>
+              Camera and microphone are accessed by your browser only after you grant permission;
+              the app uses that media for the live call.
+            </li>
+            <li>
+              A self-declared age confirmation is stored in your browser&apos;s local storage.
+            </li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">2. Video & Audio Data</h2>
           <p className="text-slate-700 mb-4">
-            We use WebRTC peer-to-peer technology for video and audio streaming. This means:
+            Calls use WebRTC and may connect browsers directly. Barfi&apos;s application does not
+            intentionally record or archive calls, but:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Your video and audio connect directly to other users when possible</li>
-            <li>We do not record or archive video conversations</li>
-            <li>We do not store chat messages</li>
-            <li>Streams are not saved on our servers</li>
+            <li>The other participant receives your live audio and video and may record their screen.</li>
+            <li>Text messages are relayed for the active chat and are not saved in an application database.</li>
+            <li>
+              Direct peer-to-peer connections can expose your public IP address to the other
+              participant. Google and Cloudflare STUN services may also process connection data.
+            </li>
           </ul>
 
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">3. Cookies</h2>
+          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">3. Browser Storage and Sponsored Links</h2>
           <p className="text-slate-700 mb-6">
-            We use browser storage to remember your age confirmation and limit the frequency of
-            advertising scripts. The popunder frequency limit is stored locally in your browser and
-            allows at most one script load per 60 minutes.
+            We use browser local storage to remember your self-declared age confirmation. The site
+            also has a sponsored external link; opening it takes you to a third-party website with
+            its own data practices. Barfi does not load an automatic popunder ad.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">4. Data Retention</h2>
           <p className="text-slate-700 mb-6">
-            We do not retain personal data beyond what is necessary for service operation. 
-            Connection logs are automatically deleted after a short period.
+            The application has no database for chat messages or reports. Matchmaking and block
+            state are held temporarily in server memory and disappear when the relevant connection
+            ends or the server restarts. Hosting infrastructure may keep request logs according to
+            its own configuration; we do not claim a specific retention period here.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">5. Third-Party Services</h2>
           <p className="text-slate-700 mb-6">
-            We use third-party STUN servers (Google, Cloudflare) to facilitate WebRTC connections. 
-            These services do not store your video or audio data.
-          </p>
-          <p className="text-slate-700 mb-6">
-            We also display an Adsterra-sponsored link and popunder advertisement. The popunder
-            script loads only after age confirmation and is limited to one load per 60 minutes per
-            browser. Adsterra and the destination of the sponsored link may collect technical
-            information, such as your IP address and browser details, and may use cookies or similar
-            technologies under their own privacy policies.
+            Barfi uses public STUN servers and no TURN relay. Google and Cloudflare STUN services
+            help browsers discover connection routes and may process network information such as IP addresses. The footer also contains a sponsored
+            external link; the destination may collect information under its own privacy policy.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">6. Your Rights</h2>
           <p className="text-slate-700 mb-6">
-            You have the right to access, correct, or delete your personal data. Contact us at 
-            privacy@barfi.online for any privacy-related requests.
+            Privacy rights depend on your location and the data held by Barfi or its providers.
+            Contact privacy@barfi.online with questions or requests; the application does not keep
+            a database of chat messages or in-chat reports.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">7. Security</h2>

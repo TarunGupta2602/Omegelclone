@@ -3,13 +3,13 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
   title: 'Free Video Chat with Strangers - No Signup | Barfi',
-  description: 'Free video chat with strangers, no signup required. Connect instantly with random people worldwide through 1-on-1 video calls. Adults 18+ only.',
+  description: 'Free random video chat with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
   alternates: {
     canonical: `${SITE_URL}/free-video-chat-with-strangers`,
   },
   openGraph: {
     title: 'Free Video Chat with Strangers - No Signup | Barfi',
-    description: 'Free video chat with strangers, no signup required. Connect instantly with random people worldwide through 1-on-1 video calls. Adults 18+ only.',
+    description: 'Free random video chat with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
     url: `${SITE_URL}/free-video-chat-with-strangers`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,7 +26,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Free Video Chat with Strangers - No Signup | Barfi',
-    description: 'Free video chat with strangers, no signup required. Connect instantly with random people worldwide through 1-on-1 video calls. Adults 18+ only.',
+    description: 'Free random video chat with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -39,34 +39,33 @@ export default function FreeVideoChatWithStrangersPage() {
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
-            Barfi offers free video chat with strangers from around the world. No signup required, no hidden fees, 
-            and instant connections. Simply confirm you're 18+, allow camera access, and start meeting new people 
-            through 1-on-1 video calls. It's that simple.
+            Barfi offers free random video chat without an account. Matches may be local or
+            international; there is no country filter or guarantee of who is online. Confirm that
+            you are at least 18, allow camera and microphone access, and join the queue.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Why Choose Free Video Chat with Strangers</h2>
           <p className="text-slate-700 mb-6">
-            Random video chat with strangers offers a unique way to meet people you'd never encounter otherwise. 
-            Here's why Barfi makes it easy:
+            Barfi offers a simple browser-based random queue. Check its current features and limits:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li><strong>Completely free</strong> — No subscription fees, no premium tiers, no hidden charges ever</li>
-            <li><strong>No signup required</strong> — Skip the registration process and start chatting immediately</li>
-            <li><strong>Instant matching</strong> — Get paired with a random stranger in seconds</li>
-            <li><strong>Global community</strong> — Connect with people from different countries and cultures</li>
-            <li><strong>Privacy-focused</strong> — Peer-to-peer technology means we don't store your video</li>
+            <li><strong>Free to use</strong> — No subscription or premium tiers; optional sponsored links may appear</li>
+            <li><strong>No signup required</strong> — Join without creating an account; a match may not be immediately available</li>
+            <li><strong>Random matching</strong> — Wait time depends on who is online and available</li>
+            <li><strong>Random matches</strong> — No location filter; participant availability varies</li>
+            <li><strong>WebRTC calls</strong> — The app does not intentionally record calls; direct connections may expose your IP to a peer</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">How Free Video Chat Works</h2>
           <p className="text-slate-700 mb-6">
-            Getting started with free video chat on Barfi takes less than a minute:
+            To try free video chat on Barfi:
           </p>
           <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
             <li>Visit Barfi in your browser (works on desktop and mobile)</li>
             <li>Confirm you are 18 years or older</li>
             <li>Grant camera and microphone permissions when prompted</li>
-            <li>Click "Start Chatting" to join the matching queue</li>
-            <li>Get paired with a random stranger instantly</li>
+            <li>Click &quot;Start Matching&quot; to join the queue</li>
+            <li>Wait for an available participant; matching is not guaranteed to be instant</li>
             <li>Chat as long as you like, or skip to the next person</li>
           </ol>
 
@@ -87,12 +86,12 @@ export default function FreeVideoChatWithStrangersPage() {
             Skipping registration means you do not create a Barfi profile, but it does not make a live video call anonymous: your face, voice, surroundings, and anything you choose to say are visible to the person you meet. Keep the camera frame intentional and decide what you want to share before joining.
           </p>
           <p className="text-slate-700 mb-6">
-            Video and audio use WebRTC and connect directly when possible; Barfi does not record or store video conversations on its servers. Read the <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link> for details about connection data and browser permissions.
+            Video and audio use WebRTC and may connect directly; the app does not intentionally record calls. A direct connection may expose your public IP address to the other participant, and another participant can record their screen. Read the <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link> for details.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Staying Safe While Video Chatting</h2>
           <p className="text-slate-700 mb-6">
-            No-signup access gets you to a match quickly, so decide your boundaries before the call begins. Avoid moving to external links or sharing a phone number just because a stranger asks. Leave a call that feels wrong, and use the report control for behavior that breaks the rules.
+            No-signup access does not make a call anonymous. Avoid moving to external links or sharing a phone number just because a stranger asks. Leave a call that feels wrong. The in-chat report link opens an email draft; send it to deliver your report.
           </p>
           <p className="text-slate-700 mb-6">
             For complete safety guidelines, visit our <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> page.
@@ -100,9 +99,8 @@ export default function FreeVideoChatWithStrangersPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Free Video Chat on Mobile</h2>
           <p className="text-slate-700 mb-6">
-            Barfi works seamlessly on mobile devices. Whether you're using an Android phone, iPhone, or tablet, 
-            you can video chat with strangers from anywhere. The mobile-optimized interface ensures a smooth 
-            experience on smaller screens.
+            Barfi can be used in supported mobile browsers on phones and tablets. Device and
+            network compatibility vary, and calls may not connect on every mobile network.
           </p>
           <p className="text-slate-700 mb-6">
             For the best mobile experience, use Chrome on Android or Safari on iOS. Make sure you have a stable 
@@ -115,40 +113,41 @@ export default function FreeVideoChatWithStrangersPage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Is Barfi really free?</summary>
             <p className="mt-2 text-slate-600">
-              Yes, Barfi is completely free. There are no subscription fees, no premium features locked behind 
-              paywalls, and no hidden charges. Use all features without paying anything.
+              Barfi is free to use with no subscription or paid tier. Sponsored links may be
+              present, and your mobile carrier may charge for data.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Why no signup?</summary>
             <p className="mt-2 text-slate-600">
-              We believe video chat should be accessible and private. No signup means no personal data to protect, 
-              faster access to chatting, and complete anonymity. You control what you share in each conversation.
+              No signup means you do not create a Barfi account; it does not make the call anonymous.
+              Your IP may be visible to the other participant during direct WebRTC connections.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Can I choose who I match with?</summary>
             <p className="mt-2 text-slate-600">
-              Matches are completely random. This is part of the experience — you never know who you'll meet next. 
-              If you don't want to continue with someone, simply skip to the next person.
+              Matches are random, and you cannot choose a specific person. If you don&apos;t want to
+              continue, skip to the next match.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
-            <summary className="font-semibold text-slate-900 cursor-pointer">Is my video recorded?</summary>
+            <summary className="font-semibold text-slate-900 cursor-pointer">Does Barfi record my video?</summary>
             <p className="mt-2 text-slate-600">
-              No. We use WebRTC peer-to-peer technology, which connects your video directly to other users when 
-              possible. We do not record or store video conversations on our servers.
+              The app does not intentionally record calls. Another participant can still record
+              their screen or use another device to capture the call.
             </p>
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">What if I encounter inappropriate behavior?</summary>
             <p className="mt-2 text-slate-600">
-              Use the report button during a chat to flag the user. For serious issues, email safety@barfi.online 
-              with details. We investigate reports and take action against violators.
+              Report opens an email draft with the reason and details you provide. Barfi receives
+              the report only if you send the email. Block &amp; Skip ends the current match and is
+              not a permanent ban.
             </p>
           </details>
 
@@ -163,7 +162,7 @@ export default function FreeVideoChatWithStrangersPage() {
           <div className="bg-gradient-to-br from-pink-50 to-rose-100 p-8 rounded-lg text-center mt-8">
             <h2 className="text-2xl font-bold text-slate-900 mb-4">Start Free Video Chat with Strangers</h2>
             <p className="text-slate-700 mb-6">
-              No signup, no fees, just instant connections. Meet new people from around the world today.
+              No account is required. Matching depends on other people being online and compatible networks.
             </p>
             <Link
               href="/chat"

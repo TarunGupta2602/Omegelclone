@@ -440,9 +440,11 @@ export default function ChatPage() {
       {showReportModal && (
         <ReportModal
           onClose={() => setShowReportModal(false)}
+          peerId={peerId}
+          onBlockAndSkip={handleBlockAndSkip}
           onReported={() => {
             handleBlockAndSkip();
-            setReportNotice('User blocked and skipped.');
+            setReportNotice('Chat ended. Send the email draft to submit your report.');
             setTimeout(() => setReportNotice(''), 4000);
           }}
         />

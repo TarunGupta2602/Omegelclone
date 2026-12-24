@@ -77,8 +77,8 @@ export default function ContactPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Response Time</h2>
           <p className="text-slate-700 mb-6">
-            We typically respond to inquiries within 24-48 hours. For urgent safety matters, 
-            please include "URGENT" in your subject line.
+            Email response times vary. For urgent safety matters, please include "URGENT" in your
+            subject line. In-chat reports are not delivered unless you send the email draft.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">What to Include</h2>

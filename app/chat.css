@@ -329,6 +329,15 @@
   text-wrap: pretty;
 }
 
+.chat-lobby-privacy {
+  max-width: 34rem;
+  margin: -1.25rem 0 1.75rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
 .chat-lobby-queue {
   margin: -1.25rem 0 1.25rem;
   padding: 0.5rem 0.875rem;

@@ -3,9 +3,19 @@ import { blogPosts as posts } from '../data/blogPosts';
 
 export default function sitemap() {
   const baseUrl = SITE_URL;
+  const languageAlternates = {
+    en: baseUrl,
+    hi: `${baseUrl}/hi/random-video-chat`,
+    'x-default': baseUrl,
+  };
 
   const staticPages = [
-    { url: baseUrl, changeFrequency: 'daily', priority: 1.0 },
+    {
+      url: baseUrl,
+      changeFrequency: 'daily',
+      priority: 1.0,
+      alternates: { languages: languageAlternates },
+    },
     { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/privacy`, changeFrequency: 'monthly', priority: 0.3 },
     { url: `${baseUrl}/terms`, changeFrequency: 'monthly', priority: 0.3 },
@@ -32,10 +42,16 @@ export default function sitemap() {
     url: `${baseUrl}/blog/${post.slug}`,
     changeFrequency: 'weekly',
     priority: 0.8,
+    ...(post.dateModified ? { lastModified: post.dateModified } : {}),
   }));
 
   const hindiPages = [
-    { url: `${baseUrl}/hi/random-video-chat`, changeFrequency: 'daily', priority: 0.8 },
+    {
+      url: `${baseUrl}/hi/random-video-chat`,
+      changeFrequency: 'daily',
+      priority: 0.8,
+      alternates: { languages: languageAlternates },
+    },
   ];
 
   return [...staticPages, ...landingPages, ...blogIndex, ...blogPosts, ...hindiPages];

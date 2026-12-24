@@ -37,7 +37,7 @@ export default function TermsPage() {
         <h1 className="text-4xl font-bold text-pink-600 mb-8">Terms of Service</h1>
         
         <div className="prose prose-lg max-w-none">
-          <p className="text-sm text-slate-500 mb-8">Last updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-sm text-slate-500 mb-8">Last updated: December 24, 2026</p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">1. Acceptance of Terms</h2>
           <p className="text-slate-700 mb-6">
@@ -47,15 +47,16 @@ export default function TermsPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">2. Age Requirement</h2>
           <p className="text-slate-700 mb-6">
-            You must be 18 years or older to use Barfi. By using this service, you represent 
-            and warrant that you are at least 18 years of age. Minors are strictly prohibited.
+            Barfi is intended only for people aged 18 or older. The site asks you to self-confirm
+            your age; it does not independently verify your identity or age. Minors must not use
+            the service.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">3. Acceptable Use</h2>
           <p className="text-slate-700 mb-4">You agree to use Barfi for lawful purposes only. You must not:</p>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
             <li>Engage in harassment, abuse, or threatening behavior</li>
-            <li>Share explicit content without consent</li>
+            <li>Show or share nudity or sexual content</li>
             <li>Record or distribute video conversations without consent</li>
             <li>Impersonate others or use fake identities</li>
             <li>Share personal information of others</li>
@@ -64,8 +65,9 @@ export default function TermsPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">4. User Conduct</h2>
           <p className="text-slate-700 mb-6">
-            Be respectful to other users. Harassment, hate speech, and inappropriate behavior 
-            will not be tolerated. Users who violate these rules may be banned from the platform.
+            Be respectful to other users. Harassment, hate speech, threats, and inappropriate
+            behavior are not allowed. The current service can end a match, but does not provide a
+            persistent account-based ban system or guarantee active moderation.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">5. Content & Recording</h2>
@@ -100,8 +102,9 @@ export default function TermsPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">10. Reporting</h2>
           <p className="text-slate-700 mb-6">
-            If you encounter inappropriate behavior, use the report feature within the chat 
-            or contact us at safety@barfi.online.
+            The in-chat Report option opens an email draft; Barfi receives a report only if you
+            send that email. Block &amp; Skip ends the current match and is not a permanent ban.
+            You may also contact safety@barfi.online directly.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">11. Changes to Terms</h2>

@@ -15,7 +15,7 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
     ? 'Connecting…'
     : formattedCount
       ? `${formattedCount} online`
-      : 'People online now';
+      : 'Connected';
 
   return (
     <section className="chat-lobby">
@@ -37,16 +37,25 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
         </h1>
 
         <p className="chat-lobby-sub chat-lobby-sub-desktop">
-          Connect instantly with people worldwide. No account needed — just click and start chatting.
-          Private 1-on-1 video calls. Adults 18+ only.
+          Join a random queue to meet new people. No account needed; matching time varies.
+          One-to-one random video calls. Intended for adults 18+.
         </p>
         <p className="chat-lobby-sub chat-lobby-sub-mobile">
-          Instant video connections. No signup required. 18+ only.
+          Random video chat. No signup required. Intended for adults 18+.
+        </p>
+
+        <p className="chat-lobby-privacy">
+          Direct peer-to-peer calls send video between browsers rather than through Barfi&apos;s
+          servers, but may expose your public IP address to the person you match with. Avoid
+          sharing personal information.{' '}
+          <Link href="/privacy" className="underline underline-offset-2">
+            Privacy details
+          </Link>
         </p>
 
         {waitingCount > 0 && (
           <p className="chat-lobby-queue">
-            {waitingCount === 1 ? '1 person is waiting' : `${waitingCount} people are waiting`} — start now and you match instantly.
+            {waitingCount === 1 ? '1 person is waiting' : `${waitingCount} people are waiting`} — start now to try to match.
           </p>
         )}
 
@@ -63,10 +72,10 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
         <p className="chat-lobby-fine">18+ only · No signup · Skip anytime</p>
 
         <div className="chat-lobby-pills">
-          <span>100% Free</span>
+          <span>Free to use</span>
           <span>No Signup</span>
           <span>1-on-1 Video</span>
-          <span>Worldwide</span>
+          <span>Random matches</span>
         </div>
       </div>
     </section>

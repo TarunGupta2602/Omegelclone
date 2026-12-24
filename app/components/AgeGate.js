@@ -47,9 +47,9 @@ export default function AgeGate({ onConfirm }) {
             Adults Only — 18+
           </h2>
           <p id="age-gate-desc" className="text-sm text-slate-600 leading-relaxed">
-            This site is free random video chat for adults. Matches may include flirty or intimate
-            conversation between consenting adults. By continuing, you confirm you are at least 18 and
-            agree to our{' '}
+            This service is intended for adults aged 18 and older. Age is self-declared here and is
+            not independently verified. Nudity and sexual content are not allowed. By continuing,
+            you confirm you are at least 18 and agree to our{' '}
             <Link href="/terms" className="text-pink-700 font-semibold hover:underline">
               Terms of Service
             </Link>{' '}
@@ -65,7 +65,6 @@ export default function AgeGate({ onConfirm }) {
             type="button"
             onClick={() => {
               localStorage.setItem(STORAGE_KEY, 'true');
-              window.dispatchEvent(new Event('barfi-age-confirmed'));
               onConfirm();
             }}
             className="chat-cta-primary w-full py-3.5 rounded-xl font-black text-sm text-white"

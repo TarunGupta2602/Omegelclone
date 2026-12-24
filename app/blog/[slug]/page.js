@@ -65,6 +65,7 @@ export async function generateMetadata({ params }) {
       siteName: SITE_NAME,
       type: 'article',
       publishedTime: post.date,
+      modifiedTime: post.dateModified || post.date,
       images: [
         {
           url: `${SITE_URL}/og-image.jpg`,
@@ -109,6 +110,7 @@ export default async function BlogPost({ params }) {
     description: post.description,
     image: `${SITE_URL}/og-image.jpg`,
     datePublished: post.date,
+    dateModified: post.dateModified || post.date,
     author: {
       '@type': 'Organization',
       name: SITE_NAME,
@@ -133,6 +135,17 @@ export default async function BlogPost({ params }) {
           <h1 className="text-4xl font-bold text-slate-900 mb-4">{post.title}</h1>
           <div className="flex items-center gap-4 text-sm text-slate-600">
             <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+            {post.dateModified && (
+              <>
+                <span>·</span>
+                <span>
+                  Updated{' '}
+                  <time dateTime={post.dateModified}>
+                    {new Date(post.dateModified).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                  </time>
+                </span>
+              </>
+            )}
             <span>·</span>
             <span>{post.readTime}</span>
           </div>
