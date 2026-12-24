@@ -867,29 +867,29 @@ Set Camera and Microphone to Allow in both the browser site settings and operati
   },
   {
     slug: 'random-video-call-with-strangers-no-signup',
-    title: 'Random Video Call with Strangers: No Signup or Account Needed',
-    description: 'Learn how no-signup random video calls work, what camera access means, how matching and privacy work, and what to check before you join.',
+    title: 'Free Video Chat with Strangers: No Sign Up or Login Needed',
+    description: 'Use free video chat with strangers without signing up or logging in. Learn how matching, browser permissions, privacy, costs, and safety controls work.',
     category: 'Guides',
     date: '2026-12-24',
     dateModified: '2026-12-24',
     readTime: '6 min read',
     relatedSlugs: ['free-video-chat-no-signup', 'random-video-chat-camera-microphone-not-working'],
     content: `
-# Random Video Call with Strangers: No Signup or Account Needed
+# Free Video Chat with Strangers: No Sign Up or Login Needed
 
-Want to make a random video call without creating an account? A no-signup service can skip the profile and password form, but you still need to understand camera permissions, random matching, privacy, and the controls available if you want to leave.
+Looking for free video chat with strangers without signing up or logging in? A guest-style service can skip account creation, but you still need to understand camera permissions, random matching, privacy, and the controls available if you want to leave.
 
-This guide explains what “no signup” means on Barfi and what to consider before joining. Barfi is intended for adults 18 and older; the age prompt is self-declaration, not independent age verification.
+This guide explains what “free” and “no login” mean on Barfi and what to check before joining. Barfi has no subscription or paid tier and does not require an account. Optional sponsored links may appear, and your mobile carrier may charge for data. The service is intended for adults 18 and older; the age prompt is self-declaration, not independent age verification.
 
-## What no signup means—and what it does not
+## What “no sign up” means—and what it does not
 
-On Barfi, you do not need to register an email address, create a password, or build a profile to enter the random queue. Your browser still needs permission to use your camera and microphone for a video call.
+On Barfi, you do not need to sign up, log in, register an email address, create a password, or build a profile to enter the random queue. Your browser still needs permission to use your camera and microphone for a video call.
 
 No account does not mean anonymous. The person you meet can see and hear what you share on camera. A direct WebRTC connection may also expose your public IP address to that participant. Review the [Privacy Policy](/privacy) before deciding whether those trade-offs work for you.
 
-## How to start a random video call
+## How to start a free video chat
 
-1. Open Barfi in a current desktop or mobile browser.
+1. Open Barfi in a supported desktop or mobile browser.
 2. Read the site rules and confirm that you are at least 18.
 3. Allow camera and microphone access when your browser asks.
 4. Select Start Matching to join the random queue.
@@ -918,7 +918,7 @@ Use Block & Skip to end the current match; it is not a permanent ban. The separa
 
 For more ways to protect yourself, read the [Safety Guidelines](/safety). Never share your address, phone number, passwords, financial details, or social profiles with someone you just met.
 
-## Is a no-account video call free?
+## Is video chat free, and are there extra costs?
 
 Barfi has no subscription or paid tier. Optional sponsored links may appear, and your mobile carrier may charge for data. Video quality and connection success vary with your device and network.
 
