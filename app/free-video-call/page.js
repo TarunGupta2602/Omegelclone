@@ -1,5 +1,6 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
+import RelatedLinks from '../components/RelatedLinks';
 
 const pageTitle = `Free Random Video Calls Without an Account | ${SITE_NAME}`;
 const pageDescription =
@@ -136,6 +137,15 @@ export default function FreeVideoCallPage() {
             or provide an in-chat moderation queue. Reports open an email draft; Block &amp; Skip
             ends the current match. Review the safety guidelines before using the service.
           </p>
+
+          <RelatedLinks
+            links={[
+              { href: '/random-video-chat', label: 'Random video chat' },
+              { href: '/free-video-chat-with-strangers', label: 'Free video chat with strangers' },
+              { href: '/safety', label: 'Safety guidelines' },
+              { href: '/privacy', label: 'Privacy policy' },
+            ]}
+          />
         </div>
       </div>
     </main>

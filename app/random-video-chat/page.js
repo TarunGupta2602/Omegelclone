@@ -1,5 +1,6 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
+import RelatedLinks from '../components/RelatedLinks';
 
 const pageTitle = `Random Video Chat Online - No Signup | ${SITE_NAME}`;
 const pageDescription =
@@ -108,6 +109,14 @@ export default function RandomVideoChatPage() {
           <p className="text-slate-700 mb-4">
             Matching depends on other people being online and available. If the queue is quiet, wait a little and check that your connection is stable before trying again.
           </p>
+
+          <RelatedLinks
+            links={[
+              { href: '/free-video-chat-with-strangers', label: 'Free video chat with strangers' },
+              { href: '/omegle-alternative', label: 'Omegle alternative' },
+              { href: '/safety', label: 'Video chat safety guidelines' },
+            ]}
+          />
         </div>
       </div>
     </main>

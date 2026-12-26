@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
+import RelatedLinks from '../components/RelatedLinks';
 
 export const metadata = {
   title: 'Omegle Alternative - Free Random Video Chat | Barfi',
@@ -135,6 +136,14 @@ export default function OmegleAlternativePage() {
               Start Chatting Now
             </Link>
           </div>
+
+          <RelatedLinks
+            links={[
+              { href: '/random-video-chat', label: 'Random video chat' },
+              { href: '/free-video-chat-with-strangers', label: 'Free video chat with strangers' },
+              { href: '/safety', label: 'Safety guidelines' },
+            ]}
+          />
         </div>
       </div>
     </main>

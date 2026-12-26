@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../../lib/constants';
+import RelatedLinks from '../../components/RelatedLinks';
 
 const pageTitle = 'रैंडम वीडियो चैट बिना साइनअप | Barfi';
 const pageDescription =
@@ -184,6 +185,14 @@ export default function HindiRandomVideoChatPage() {
                 चैटिंग शुरू करें
               </Link>
             </div>
+
+            <RelatedLinks
+              links={[
+                { href: '/random-video-chat-india', label: 'Random video chat in India' },
+                { href: '/safety', label: 'सुरक्षा मार्गदर्शिका' },
+                { href: '/privacy', label: 'गोपनीयता नीति' },
+              ]}
+            />
           </div>
         </div>
       </main>

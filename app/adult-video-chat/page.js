@@ -1,5 +1,6 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
+import RelatedLinks from '../components/RelatedLinks';
 
 const pageTitle = `Adult Video Chat (18+) - Random Calls | ${SITE_NAME}`;
 const pageDescription =
@@ -143,6 +144,14 @@ export default function AdultVideoChatPage() {
           <p className="text-slate-700 mb-4">
             Barfi is free to use with no subscription or premium tiers. Optional sponsored links may appear.
           </p>
+
+          <RelatedLinks
+            links={[
+              { href: '/random-video-chat', label: 'Random video chat' },
+              { href: '/safety', label: '18+ safety guidelines' },
+              { href: '/privacy', label: 'Privacy policy' },
+            ]}
+          />
         </div>
       </div>
     </main>

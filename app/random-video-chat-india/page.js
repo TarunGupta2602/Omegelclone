@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
+import RelatedLinks from '../components/RelatedLinks';
 
 export const metadata = {
   title: 'Random Video Chat India - Connect with Strangers | Barfi',
@@ -167,6 +168,14 @@ export default function RandomVideoChatIndiaPage() {
               Start Chatting Now
             </Link>
           </div>
+
+          <RelatedLinks
+            links={[
+              { href: '/hi/random-video-chat', label: 'रैंडम वीडियो चैट हिंदी में' },
+              { href: '/random-video-chat', label: 'Random video chat' },
+              { href: '/safety', label: 'Safety guidelines' },
+            ]}
+          />
         </div>
       </div>
     </main>
