@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7fb"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#831843"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1000" cy="116" r="205" fill="#f9a8d4" opacity=".24"/>
+  <circle cx="1130" cy="548" r="230" fill="#5eead4" opacity=".18"/>
+  <rect x="76" y="72" width="88" height="88" rx="25" fill="url(#brand)"/>
+  <path d="M99 92h25c15 0 23 7 23 19 0 7-3 12-10 15 9 3 13 9 13 17 0 13-9 20-26 20H99V92zm14 12v17h11c6 0 9-3 9-9s-3-8-10-8h-10zm0 29v17h11c8 0 12-3 12-9s-4-8-12-8h-11z" fill="#fff"/>
+  <circle cx="150" cy="145" r="7" fill="#5eead4" stroke="#fff" stroke-width="3"/>
+  <text x="184" y="132" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Barfi</text>
+  <text x="80" y="262" fill="#9d174d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="3">FREE RANDOM VIDEO CHAT · ADULTS 18+</text>
+  <text x="76" y="352" fill="#1f2937" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700">Meet someone new.</text>
+  <text x="80" y="411" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="29">Start a random video chat—no account required.</text>
+  <rect x="80" y="468" width="190" height="54" rx="27" fill="#fff" stroke="#f3c4dc" stroke-width="2"/>
+  <text x="112" y="503" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Free to use</text>
+  <rect x="286" y="468" width="190" height="54" rx="27" fill="#fff" stroke="#f3c4dc" stroke-width="2"/>
+  <text x="321" y="503" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">No signup</text>
+  <rect x="492" y="468" width="134" height="54" rx="27" fill="#fff" stroke="#f3c4dc" stroke-width="2"/>
+  <text x="533" y="503" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">18+</text>
+  <rect x="790" y="184" width="318" height="244" rx="38" fill="#fff" opacity=".92"/>
+  <rect x="824" y="220" width="154" height="174" rx="25" fill="#fce7f3"/>
+  <circle cx="900" cy="278" r="35" fill="#f9a8d4"/>
+  <path d="M850 375c7-41 27-60 50-60s43 19 50 60" fill="#db2777"/>
+  <rect x="996" y="250" width="78" height="17" rx="8" fill="#fbcfe8"/>
+  <rect x="996" y="282" width="91" height="17" rx="8" fill="#fbcfe8"/>
+  <rect x="996" y="314" width="60" height="17" rx="8" fill="#fbcfe8"/>
+  <path d="M926 442h69l-17 28h-35z" fill="#831843"/>
+  <text x="80" y="583" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="17">barfi.online</text>
+</svg>

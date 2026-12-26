@@ -7,15 +7,15 @@ const nextConfig = {
         destination: '/safety',
         permanent: true,
       },
-      // Girls pages -> /chat-with-girls
+      // Do not imply that users can choose a match by gender.
       {
         source: '/video-chat-with-girls',
-        destination: '/chat-with-girls',
+        destination: '/random-video-chat',
         permanent: true,
       },
       {
         source: '/girls-video-chat',
-        destination: '/chat-with-girls',
+        destination: '/random-video-chat',
         permanent: true,
       },
       // Omegle alternative pages -> /omegle-alternative
@@ -100,10 +100,10 @@ const nextConfig = {
         destination: '/adult-video-chat',
         permanent: true,
       },
-      // No signup pages -> /no-signup-video-chat
+      // Anonymous/no-account legacy routes -> /random-video-chat
       {
         source: '/anonymous-video-chat',
-        destination: '/no-signup-video-chat',
+        destination: '/random-video-chat',
         permanent: true,
       },
       // General random chat pages -> /random-video-chat

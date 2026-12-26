@@ -204,7 +204,7 @@ export default function Home() {
               <Link href="/random-video-chat" className="font-medium text-teal-800 underline underline-offset-2">
                 Random video chat
               </Link>
-              <Link href="/video-chat-with-strangers" className="font-medium text-teal-800 underline underline-offset-2">
+              <Link href="/random-video-chat" className="font-medium text-teal-800 underline underline-offset-2">
                 Video chat with strangers
               </Link>
               <Link href="/omegle-alternative" className="font-medium text-teal-800 underline underline-offset-2">

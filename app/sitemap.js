@@ -26,7 +26,6 @@ export default function sitemap() {
 
   const landingPages = [
     { url: `${baseUrl}/random-video-chat`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/video-chat-with-strangers`, changeFrequency: 'daily', priority: 0.9 },
     { url: `${baseUrl}/adult-video-chat`, changeFrequency: 'daily', priority: 0.9 },
     { url: `${baseUrl}/free-video-call`, changeFrequency: 'daily', priority: 0.9 },
     { url: `${baseUrl}/omegle-alternative`, changeFrequency: 'daily', priority: 0.9 },

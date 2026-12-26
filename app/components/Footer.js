@@ -12,7 +12,7 @@ export default function Footer() {
               <li><Link href="/" className="hover:text-pink-600 transition-colors">Home</Link></li>
               <li><Link href="/chat" className="hover:text-pink-600 transition-colors">Start Video Chat</Link></li>
               <li><Link href="/random-video-chat" className="hover:text-pink-600 transition-colors">Random Video Chat</Link></li>
-              <li><Link href="/video-chat-with-strangers" className="hover:text-pink-600 transition-colors">Video Chat with Strangers</Link></li>
+              <li><Link href="/random-video-chat" className="hover:text-pink-600 transition-colors">Video Chat with Strangers</Link></li>
               <li><Link href="/adult-video-chat" className="hover:text-pink-600 transition-colors">Adult Video Chat</Link></li>
               <li><Link href="/free-video-call" className="hover:text-pink-600 transition-colors">Free Video Call</Link></li>
               <li><Link href="/free-video-chat-with-strangers" className="hover:text-pink-600 transition-colors">Free Video Chat with Strangers</Link></li>
