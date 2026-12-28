@@ -16,38 +16,38 @@ export default function sitemap() {
       priority: 1.0,
       alternates: { languages: languageAlternates },
     },
-    { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/privacy`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/terms`, changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${baseUrl}/safety`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/safety`, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${baseUrl}/contact`, changeFrequency: 'monthly', priority: 0.4 },
-    { url: `${baseUrl}/faq`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/faq`, changeFrequency: 'weekly', priority: 0.8 },
   ];
 
   const landingPages = [
-    { url: `${baseUrl}/random-video-chat`, changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/free-video-call`, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/omegle-alternative`, changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/random-video-chat-india`, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/free-video-chat-with-strangers`, changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${baseUrl}/video-chat-with-strangers`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/random-video-chat`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/free-video-call`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/omegle-alternative`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/random-video-chat-india`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/free-video-chat-with-strangers`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/video-chat-with-strangers`, changeFrequency: 'weekly', priority: 0.8 },
   ];
 
   const blogIndex = [
-    { url: `${baseUrl}/blog`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/blog`, changeFrequency: 'daily', priority: 0.9 },
   ];
 
   const blogPosts = posts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
     lastModified: post.dateModified || post.date,
-    changeFrequency: 'weekly',
-    priority: 0.8,
+    changeFrequency: 'monthly',
+    priority: 0.7,
   }));
 
   const hindiPages = [
     {
       url: `${baseUrl}/hi/random-video-chat`,
-      changeFrequency: 'daily',
+      changeFrequency: 'weekly',
       priority: 0.8,
       alternates: { languages: languageAlternates },
     },
