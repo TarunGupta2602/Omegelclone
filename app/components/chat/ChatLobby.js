@@ -63,15 +63,15 @@ export default function ChatLobby({
           </p>
         )}
 
-        <div className="mb-5 w-full max-w-md text-left">
-          <fieldset className="mb-4">
-            <legend className="mb-2 text-sm font-bold text-white">Select your gender</legend>
-            <div className="grid grid-cols-2 gap-2">
+        <div className="mb-6 w-full max-w-md">
+          <div className="mb-6">
+            <legend className="mb-3 text-sm font-bold text-white/90 tracking-wide">Select your gender</legend>
+            <div className="grid grid-cols-2 gap-3">
               {['male', 'female'].map((value) => (
-                <label key={value} className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 text-sm text-white transition-all duration-200 ${
+                <label key={value} className={`relative flex cursor-pointer items-center justify-center gap-3 rounded-xl border-2 px-4 py-3.5 text-sm font-semibold text-white transition-all duration-300 ${
                   gender === value 
-                    ? 'border-pink-500/50 bg-pink-500/20 shadow-[0_0_15px_rgba(236,72,153,0.3)]' 
-                    : 'border-white/15 bg-white/5 hover:border-white/25 hover:bg-white/10'
+                    ? 'border-pink-500 bg-gradient-to-br from-pink-500/20 to-pink-600/10 shadow-[0_0_25px_rgba(236,72,153,0.4)] scale-[1.02]' 
+                    : 'border-white/10 bg-white/5 hover:border-white/20 hover:bg-white/10 hover:scale-[1.01]'
                 }`}>
                   <input
                     type="radio"
@@ -79,22 +79,26 @@ export default function ChatLobby({
                     value={value}
                     checked={gender === value}
                     onChange={() => onGenderChange(value)}
-                    className="accent-pink-500"
+                    className="sr-only"
                   />
+                  <span className="text-lg">{value === 'male' ? '👨' : '👩'}</span>
                   <span>{value === 'male' ? 'Male' : 'Female'}</span>
+                  {gender === value && (
+                    <span className="absolute -top-1.5 -right-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-pink-500 text-xs">✓</span>
+                  )}
                 </label>
               ))}
             </div>
-          </fieldset>
+          </div>
 
-          <fieldset>
-            <legend className="mb-2 text-sm font-bold text-white">Who would you like to meet?</legend>
-            <div className="grid grid-cols-3 gap-2">
+          <div className="mb-4">
+            <legend className="mb-3 text-sm font-bold text-white/90 tracking-wide">Who would you like to meet?</legend>
+            <div className="grid grid-cols-3 gap-2.5">
               {['male', 'female', 'both'].map((value) => (
-                <label key={value} className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 text-sm text-white transition-all duration-200 ${
+                <label key={value} className={`relative flex cursor-pointer items-center justify-center gap-2 rounded-xl border-2 px-3 py-3 text-sm font-semibold text-white transition-all duration-300 ${
                   preference === value 
-                    ? 'border-pink-500/50 bg-pink-500/20 shadow-[0_0_15px_rgba(236,72,153,0.3)]' 
-                    : 'border-white/15 bg-white/5 hover:border-white/25 hover:bg-white/10'
+                    ? 'border-pink-500 bg-gradient-to-br from-pink-500/20 to-pink-600/10 shadow-[0_0_25px_rgba(236,72,153,0.4)] scale-[1.02]' 
+                    : 'border-white/10 bg-white/5 hover:border-white/20 hover:bg-white/10 hover:scale-[1.01]'
                 }`}>
                   <input
                     type="radio"
@@ -102,18 +106,22 @@ export default function ChatLobby({
                     value={value}
                     checked={preference === value}
                     onChange={() => onPreferenceChange(value)}
-                    className="accent-pink-500"
+                    className="sr-only"
                   />
+                  <span className="text-base">{value === 'male' ? '👨' : value === 'female' ? '👩' : '👫'}</span>
                   <span>{value === 'both' ? 'Both' : value === 'male' ? 'Male' : 'Female'}</span>
+                  {preference === value && (
+                    <span className="absolute -top-1.5 -right-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-pink-500 text-xs">✓</span>
+                  )}
                 </label>
               ))}
             </div>
-          </fieldset>
-          <p className="mt-3 text-xs leading-relaxed text-white/60">
-            Gender is self-reported, not verified. Your selections are saved in this browser. After 40 seconds without a compatible match, your preference temporarily broadens to Both.
+          </div>
+          <p className="mt-4 rounded-lg bg-white/5 px-4 py-3 text-xs leading-relaxed text-white/60 border border-white/5">
+            <span className="font-semibold text-white/80">ℹ️</span> Gender is self-reported, not verified. Your selections are saved in this browser. After 40 seconds without a compatible match, your preference temporarily broadens to Both.
           </p>
           {selectionError && (
-            <p role="alert" className="mt-2 text-sm font-medium text-rose-300">{selectionError}</p>
+            <p role="alert" className="mt-3 rounded-lg bg-rose-500/20 px-4 py-2.5 text-sm font-medium text-rose-300 border border-rose-500/30">{selectionError}</p>
           )}
         </div>
 
