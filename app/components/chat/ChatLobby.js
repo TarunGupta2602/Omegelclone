@@ -41,11 +41,6 @@ export default function ChatLobby({
           {statusLabel}
         </div>
 
-        <div className="chat-lobby-matches">
-          <span className="chat-lobby-matches-count">12,450+</span>
-          <span className="chat-lobby-matches-label">matches today</span>
-        </div>
-
         <h1 className="chat-lobby-title">
           Barfi
           <span className="chat-lobby-title-glow"> Free Random Video Chat</span>
