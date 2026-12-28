@@ -4,7 +4,6 @@ import { useEffect, useRef, useState, useCallback } from 'react';
 import { io } from 'socket.io-client';
 import { getIceServers } from '../../lib/constants';
 import { useChatLayout } from '../context/ChatLayoutContext';
-import AgeGate, { hasAgeConfirmation } from './AgeGate';
 import useMatchPreferences from '../hooks/useMatchPreferences';
 import ReportModal from './ReportModal';
 import ChatLobby from './chat/ChatLobby';
@@ -23,8 +22,6 @@ export default function ChatPage() {
     setGender,
     setPreference,
   } = useMatchPreferences();
-  const [ageConfirmed, setAgeConfirmed] = useState(false);
-  const [showAgeGate, setShowAgeGate] = useState(false);
   const [socket, setSocket] = useState(null);
   const [isConnected, setIsConnected] = useState(false);
   const [onlineCount, setOnlineCount] = useState(0);
@@ -70,11 +67,6 @@ export default function ChatPage() {
   const videoContainerRef = useRef(null);
   const dragRef = useRef(null);
   const prevMessageCountRef = useRef(0);
-
-  useEffect(() => {
-    setAgeConfirmed(hasAgeConfirmation());
-    setShowAgeGate(!hasAgeConfirmation());
-  }, []);
 
   useEffect(() => {
     setChatMode(inRoom || status.includes('Searching') || !showHeader);
@@ -181,7 +173,6 @@ export default function ChatPage() {
   }, [localStreamRef]);
 
   useEffect(() => {
-    if (!ageConfirmed) return undefined;
 
     const socketIo = io();
     socketRef.current = socketIo;
@@ -317,7 +308,7 @@ export default function ChatPage() {
       cleanupPeerConnection();
       socketIo.disconnect();
     };
-  }, [ageConfirmed, cleanupPeerConnection, cleanupWebRTC, createPeerConnection]);
+  }, [cleanupPeerConnection, cleanupWebRTC, createPeerConnection]);
 
   const handleStartMatch = async () => {
     if (!gender) {
@@ -440,17 +431,6 @@ export default function ChatPage() {
   }, [isDragging, dragStart, pipPosition, isLocalVideoFullscreen]);
 
   useEffect(() => () => stopMedia(), [stopMedia]);
-
-  if (showAgeGate && !ageConfirmed) {
-    return (
-      <AgeGate
-        onConfirm={() => {
-          setAgeConfirmed(true);
-          setShowAgeGate(false);
-        }}
-      />
-    );
-  }
 
   const isImmersive = !showHeader || inRoom || status.includes('Searching');
   const isLobby = showHeader && !inRoom && !status.includes('Searching') && !status.includes('Requesting');
