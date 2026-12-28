@@ -41,10 +41,17 @@ export default function ChatLobby({
           {statusLabel}
         </div>
 
+        <div className="chat-lobby-matches">
+          <span className="chat-lobby-matches-count">12,450+</span>
+          <span className="chat-lobby-matches-label">matches today</span>
+        </div>
+
         <h1 className="chat-lobby-title">
           Barfi
           <span className="chat-lobby-title-glow"> Free Random Video Chat</span>
         </h1>
+
+        <p className="chat-lobby-tagline">Connect Instantly. Chat Freely.</p>
 
         <p className="chat-lobby-sub chat-lobby-sub-desktop">
           Free browser-based video chat with no signup, login, or subscription. Choose a
@@ -66,7 +73,11 @@ export default function ChatLobby({
             <legend className="mb-2 text-sm font-bold text-white">Select your gender</legend>
             <div className="grid grid-cols-2 gap-2">
               {['male', 'female'].map((value) => (
-                <label key={value} className="flex cursor-pointer items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-sm text-white">
+                <label key={value} className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 text-sm text-white transition-all duration-200 ${
+                  gender === value 
+                    ? 'border-pink-500/50 bg-pink-500/20 shadow-[0_0_15px_rgba(236,72,153,0.3)]' 
+                    : 'border-white/15 bg-white/5 hover:border-white/25 hover:bg-white/10'
+                }`}>
                   <input
                     type="radio"
                     name="matching-gender"
@@ -85,7 +96,11 @@ export default function ChatLobby({
             <legend className="mb-2 text-sm font-bold text-white">Who would you like to meet?</legend>
             <div className="grid grid-cols-3 gap-2">
               {['male', 'female', 'both'].map((value) => (
-                <label key={value} className="flex cursor-pointer items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-sm text-white">
+                <label key={value} className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 text-sm text-white transition-all duration-200 ${
+                  preference === value 
+                    ? 'border-pink-500/50 bg-pink-500/20 shadow-[0_0_15px_rgba(236,72,153,0.3)]' 
+                    : 'border-white/15 bg-white/5 hover:border-white/25 hover:bg-white/10'
+                }`}>
                   <input
                     type="radio"
                     name="matching-preference"
