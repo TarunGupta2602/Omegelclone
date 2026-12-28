@@ -1589,6 +1589,8 @@
     min-height: 100dvh;
     min-height: 100svh;
     align-items: flex-start;
+    overflow-x: hidden;
+    overflow-y: auto;
   }
 
   .chat-lobby-center {

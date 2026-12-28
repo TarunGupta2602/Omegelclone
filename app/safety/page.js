@@ -2,14 +2,14 @@ import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
-  title: 'Safety Guidelines - Barfi Random Video Chat',
-  description: 'Safety guidelines for using Barfi random video chat. Learn how to stay safe while video chatting with strangers online.',
+  title: 'Video Chat Safety Guide: Risks, Privacy & Reporting | Barfi',
+  description: "Understand random video chat risks, protect your privacy, and learn what Barfi's report and block controls can and cannot do.",
   alternates: {
     canonical: `${SITE_URL}/safety`,
   },
   openGraph: {
-    title: 'Safety Guidelines - Barfi Random Video Chat',
-    description: 'Safety guidelines for using Barfi random video chat. Learn how to stay safe while video chatting with strangers online.',
+    title: 'Video Chat Safety Guide: Risks, Privacy & Reporting | Barfi',
+    description: "Understand random video chat risks, protect your privacy, and learn what Barfi's report and block controls can and cannot do.",
     url: `${SITE_URL}/safety`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -25,8 +25,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Safety Guidelines - Barfi Random Video Chat',
-    description: 'Safety guidelines for using Barfi random video chat. Learn how to stay safe while video chatting with strangers online.',
+    title: 'Video Chat Safety Guide: Risks, Privacy & Reporting | Barfi',
+    description: "Understand random video chat risks, protect your privacy, and learn what Barfi's report and block controls can and cannot do.",
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -76,7 +76,7 @@ export default function SafetyPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Age Requirement</h2>
           <p className="text-slate-700 mb-6">
-            Barfi is intended only for adults aged 18 and older. The age prompt is self-declaration,
+            Barfi is for users aged 18 and older. The age prompt is self-declaration,
             not independent age verification. If someone appears underage, end the chat and email
             safety@barfi.online; the site cannot confirm another user&apos;s age.
           </p>
@@ -107,6 +107,15 @@ export default function SafetyPage() {
             <li>Block &amp; Skip ends a match. Email reports are received only if you send the email draft.</li>
             <li>There is no in-chat moderation queue or persistent user-ban system.</li>
           </ul>
+
+          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">What Barfi is not</h2>
+          <p className="text-slate-700 mb-6">
+            Barfi is not an identity-verification or emergency-response service. It does not
+            guarantee that every participant meets the age requirement, that every report is reviewed in real
+            time, or that a call is anonymous. The age prompt is self-declared; Report opens an
+            email draft that must be sent; and Block &amp; Skip ends the current match without
+            creating a permanent ban. Do not rely on these controls instead of your own judgment.
+          </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Emergency Situations</h2>
           <p className="text-slate-700 mb-6">

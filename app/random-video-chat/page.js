@@ -1,10 +1,11 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
 import RelatedLinks from '../components/RelatedLinks';
+import LandingPageDetails from '../components/LandingPageDetails';
 
-const pageTitle = `Random Video Chat Online - No Signup | ${SITE_NAME}`;
+const pageTitle = `Random Video Chat Online: Free, No Signup | ${SITE_NAME}`;
 const pageDescription =
-  'Free random video chat without an account. Matches depend on available users and network compatibility. For adults 18+; age is self-declared.';
+  'Try random video chat in your browser without an account. Matches and WebRTC calls depend on availability and network compatibility. For users 18+; age is self-confirmed.';
 
 export const metadata = {
   title: pageTitle,
@@ -31,7 +32,7 @@ export default function RandomVideoChatPage() {
   return (
     <main className="flex-1 bg-white min-h-screen">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h1 className="text-4xl font-bold text-pink-600 mb-6">Random Video Chat</h1>
+        <h1 className="text-4xl font-bold text-pink-600 mb-6">Random Video Chat Online</h1>
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
@@ -60,7 +61,7 @@ export default function RandomVideoChatPage() {
           <ol className="list-decimal pl-6 space-y-2 text-slate-700 mb-6">
             <li>Visit Barfi and confirm you&apos;re 18+</li>
             <li>Allow camera and microphone access</li>
-            <li>Click &quot;Start Matching&quot; to join the queue</li>
+            <li>Select your gender and matching preference, then click &quot;Start Matching&quot;</li>
             <li>Wait for an available participant; a match is not guaranteed</li>
             <li>Chat, leave, or open an email draft to report a concern</li>
           </ol>
@@ -73,6 +74,7 @@ export default function RandomVideoChatPage() {
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Features</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
             <li>Random matching; there is no country filter or location guarantee</li>
+            <li>Choose a self-reported gender preference; identities are not verified</li>
             <li>One-to-one video calls (direct connections may expose your IP address to the peer)</li>
             <li>Skip to next person anytime</li>
             <li>Email-based reporting and temporary Block &amp; Skip controls</li>
@@ -97,7 +99,7 @@ export default function RandomVideoChatPage() {
           
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">How does random matching work?</h3>
           <p className="text-slate-700 mb-4">
-            When you join the queue, Barfi pairs you with an available participant. Matches are random; you cannot select a specific person or guarantee where they are from.
+            Choose a self-reported gender preference before joining. Barfi pairs mutually compatible users when they are available, but you cannot select a specific person or country, and identities are not verified.
           </p>
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Can I end a match whenever I want?</h3>
@@ -110,6 +112,7 @@ export default function RandomVideoChatPage() {
             Matching depends on other people being online and available. If the queue is quiet, wait a little and check that your connection is stable before trying again.
           </p>
 
+          <LandingPageDetails page="random" />
           <RelatedLinks
             links={[
               { href: '/free-video-chat-with-strangers', label: 'Free video chat with strangers' },

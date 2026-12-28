@@ -1,16 +1,17 @@
 import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import RelatedLinks from '../components/RelatedLinks';
+import LandingPageDetails from '../components/LandingPageDetails';
 
 export const metadata = {
-  title: 'Random Video Chat India - Connect with Strangers | Barfi',
-  description: 'Free random video chat in India with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
+  title: 'Random Video Chat India: Free, No Signup | Barfi',
+  description: 'Use browser-based random video chat from India without an account. No country or language filter; Jio, Airtel, device, and network compatibility varies. 18+.',
   alternates: {
     canonical: `${SITE_URL}/random-video-chat-india`,
   },
   openGraph: {
-    title: 'Random Video Chat India - Connect with Strangers | Barfi',
-    description: 'Free random video chat in India with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
+    title: 'Random Video Chat India: Free, No Signup | Barfi',
+    description: 'Use browser-based random video chat from India without an account. No country or language filter; Jio, Airtel, device, and network compatibility varies. 18+.',
     url: `${SITE_URL}/random-video-chat-india`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,8 +27,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Random Video Chat India - Connect with Strangers | Barfi',
-    description: 'Free random video chat in India with no account required. Matching depends on available users and network compatibility. Intended for adults 18+.',
+    title: 'Random Video Chat India: Free, No Signup | Barfi',
+    description: 'Use browser-based random video chat from India without an account. No country or language filter; Jio, Airtel, device, and network compatibility varies. 18+.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -69,47 +70,9 @@ export default function RandomVideoChatIndiaPage() {
             <li>Wait for an available participant; a match is not guaranteed to be instant</li>
           </ol>
 
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Connect with People Across India</h2>
-          <p className="text-slate-700 mb-6">
-            Barfi matches randomly with people who are available; it does not offer a country or
-            city filter. The site cannot guarantee that another participant from India is online.
-          </p>
-          <p className="text-slate-700 mb-6">
-            Barfi does not publish India-specific traffic statistics, so it cannot recommend a
-            guaranteed peak time. Availability changes with the number of people online and the
-            network conditions at that moment.
-          </p>
-
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Privacy & Security</h2>
           <p className="text-slate-700 mb-6">
             A camera frame can reveal details that are especially identifying in a local setting: a building sign, vehicle plate, work badge, or familiar landmark. Decide whether to show your surroundings and whether to mention your city before a call begins. Barfi does not require a profile; for information about connection data and video handling, read our <Link href="/privacy" className="text-pink-600 hover:underline">Privacy Policy</Link>.
-          </p>
-
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Safety Tips for Indian Users</h2>
-          <p className="text-slate-700 mb-6">
-            Staying safe while video chatting is important. Here are some tips:
-          </p>
-          <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-            <li>Never share personal information like your phone number, address, or workplace</li>
-            <li>Be cautious about sharing your location or city if you prefer privacy</li>
-            <li>Use a neutral background to avoid revealing details about your home</li>
-            <li>End the conversation immediately if you feel uncomfortable</li>
-            <li>Use Report to open an email draft and send it to safety@barfi.online</li>
-            <li>Remember you can skip to the next person at any time</li>
-          </ul>
-          <p className="text-slate-700 mb-6">
-            For complete safety guidelines, visit our <Link href="/safety" className="text-pink-600 hover:underline">Safety Guidelines</Link> page.
-          </p>
-
-          <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Random Video Chat on Mobile in India</h2>
-          <p className="text-slate-700 mb-6">
-            Most users in India access the internet through smartphones. Barfi is fully optimized for mobile browsers, 
-            so you can use a supported mobile browser. Whether you&apos;re using Jio, Airtel,
-            Vi, or any other network, compatibility can vary by device and network conditions.
-          </p>
-          <p className="text-slate-700 mb-6">
-            Chrome on Android and Safari on iOS support the required browser features. Video quality
-            and connection success vary with device, carrier, and network conditions.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Frequently Asked Questions</h2>
@@ -148,6 +111,14 @@ export default function RandomVideoChatIndiaPage() {
           </details>
 
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
+            <summary className="font-semibold text-slate-900 cursor-pointer">Can I choose a gender preference?</summary>
+            <p className="mt-2 text-slate-600">
+              Yes. Gender and matching preferences are self-reported and used for mutual matching;
+              they do not verify anyone&apos;s identity.
+            </p>
+          </details>
+
+          <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Is Barfi safe to use?</summary>
             <p className="mt-2 text-slate-600">
               Barfi offers a report email draft and a temporary Block &amp; Skip control, but no
@@ -169,6 +140,7 @@ export default function RandomVideoChatIndiaPage() {
             </Link>
           </div>
 
+          <LandingPageDetails page="india" />
           <RelatedLinks
             links={[
               { href: '/hi/random-video-chat', label: 'रैंडम वीडियो चैट हिंदी में' },

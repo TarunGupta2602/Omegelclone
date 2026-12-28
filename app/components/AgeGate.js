@@ -44,11 +44,11 @@ export default function AgeGate({ onConfirm }) {
         <div className="space-y-2">
           <p className="text-[10px] font-bold uppercase tracking-widest text-pink-700">Barfi</p>
           <h2 id="age-gate-title" className="text-xl font-black text-slate-900">
-            Adults Only — 18+
+            18+ Only
           </h2>
           <p id="age-gate-desc" className="text-sm text-slate-600 leading-relaxed">
-            This service is intended for adults aged 18 and older. Age is self-declared here and is
-            not independently verified. Nudity and sexual content are not allowed. By continuing,
+            This service is for users aged 18 and older. Age is self-declared here and is not
+            independently verified. Nudity and sexual content are not allowed. By continuing,
             you confirm you are at least 18 and agree to our{' '}
             <Link href="/terms" className="text-pink-700 font-semibold hover:underline">
               Terms of Service

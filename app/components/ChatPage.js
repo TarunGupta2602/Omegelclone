@@ -5,6 +5,7 @@ import { io } from 'socket.io-client';
 import { getIceServers } from '../../lib/constants';
 import { useChatLayout } from '../context/ChatLayoutContext';
 import AgeGate, { hasAgeConfirmation } from './AgeGate';
+import useMatchPreferences from '../hooks/useMatchPreferences';
 import ReportModal from './ReportModal';
 import ChatLobby from './chat/ChatLobby';
 import ChatControlBar from './chat/ChatControlBar';
@@ -16,6 +17,12 @@ import '../chat.css';
 
 export default function ChatPage() {
   const { setChatMode, setLobbyMode } = useChatLayout();
+  const {
+    gender,
+    preference,
+    setGender,
+    setPreference,
+  } = useMatchPreferences();
   const [ageConfirmed, setAgeConfirmed] = useState(false);
   const [showAgeGate, setShowAgeGate] = useState(false);
   const [socket, setSocket] = useState(null);
@@ -32,6 +39,7 @@ export default function ChatPage() {
   const [mobileTab, setMobileTab] = useState('video');
   const [unreadCount, setUnreadCount] = useState(0);
   const [showReportModal, setShowReportModal] = useState(false);
+  const [matchError, setMatchError] = useState('');
   const [reportNotice, setReportNotice] = useState('');
   const [isLocalVideoFullscreen, setIsLocalVideoFullscreen] = useState(false);
   const [pipPosition, setPipPosition] = useState({ x: 0, y: 0 });
@@ -205,8 +213,19 @@ export default function ChatPage() {
       cleanupWebRTC();
     });
 
+    socketIo.on('search-expanded', () => {
+      setStatus('Still searching — your preference is temporarily broadened to Both.');
+    });
+
+    socketIo.on('match-error', ({ message }) => {
+      setMatchError(message || 'Choose your gender and matching preference first.');
+      setShowHeader(true);
+      setStatus(message || 'Choose your gender and matching preference first.');
+    });
+
     socketIo.on('match-found', async ({ roomId: matchedRoomId, peerId: matchedPeerId, isInitiator }) => {
       cleanupWebRTC();
+      setMatchError('');
       setInRoom(true);
       setPeerId(matchedPeerId);
       setRoomId(matchedRoomId);
@@ -301,17 +320,22 @@ export default function ChatPage() {
   }, [ageConfirmed, cleanupPeerConnection, cleanupWebRTC, createPeerConnection]);
 
   const handleStartMatch = async () => {
+    if (!gender) {
+      setMatchError('Choose your gender before starting a match.');
+      return;
+    }
     const activeSocket = socketRef.current || socket;
     if (!activeSocket || !isConnected) return;
 
     try {
+      setMatchError('');
       setStatus('Requesting camera access...');
       await setupMedia();
       setStatus('Searching — stay here, the next person matches you');
       setShowHeader(false);
       setChatMode(true);
       videoContainerRef.current?.scrollIntoView({ behavior: 'smooth' });
-      activeSocket.emit('find-match');
+      activeSocket.emit('find-match', { gender, preference });
     } catch {
       setStatus(mediaError || 'Camera permission required to start');
     }
@@ -334,6 +358,7 @@ export default function ChatPage() {
     setChatMode(false);
     setSkipCount(0);
     setInviteChipDismissed(false);
+    setMatchError('');
     activeSocket.emit('stop-session');
     setStatus('Click Start Match to begin');
   };
@@ -510,6 +535,17 @@ export default function ChatPage() {
           isConnected={isConnected}
           onlineCount={onlineCount}
           waitingCount={waitingCount}
+          gender={gender}
+          preference={preference}
+          selectionError={matchError}
+          onGenderChange={(value) => {
+            setMatchError('');
+            setGender(value);
+          }}
+          onPreferenceChange={(value) => {
+            setMatchError('');
+            setPreference(value);
+          }}
           onStart={handleStartMatch}
         />
       ) : (

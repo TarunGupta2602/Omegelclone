@@ -36,6 +36,64 @@ function renderInlineLinks(text, lineIndex) {
   return parts.length > 0 ? parts : text;
 }
 
+function renderContent(content) {
+  const lines = content.split('\n');
+  const elements = [];
+  let index = 0;
+
+  while (index < lines.length) {
+    const line = lines[index];
+    if (line.startsWith('- ')) {
+      const start = index;
+      const items = [];
+      while (index < lines.length && lines[index].startsWith('- ')) {
+        items.push(lines[index].slice(2));
+        index += 1;
+      }
+      elements.push(
+        <ul key={`ul-${start}`} className="list-disc pl-6 mb-4 space-y-1">
+          {items.map((item, itemIndex) => (
+            <li key={itemIndex} className="text-slate-700">{renderInlineLinks(item, `${start}-${itemIndex}`)}</li>
+          ))}
+        </ul>,
+      );
+      continue;
+    }
+
+    if (/^\d+\.\s/.test(line)) {
+      const start = index;
+      const items = [];
+      while (index < lines.length && /^\d+\.\s/.test(lines[index])) {
+        items.push(lines[index].replace(/^\d+\.\s/, ''));
+        index += 1;
+      }
+      elements.push(
+        <ol key={`ol-${start}`} className="list-decimal pl-6 mb-4 space-y-1">
+          {items.map((item, itemIndex) => (
+            <li key={itemIndex} className="text-slate-700">{renderInlineLinks(item, `${start}-${itemIndex}`)}</li>
+          ))}
+        </ol>,
+      );
+      continue;
+    }
+
+    index += 1;
+    if (line.startsWith('# ')) {
+      elements.push(<h2 key={index} className="text-2xl font-bold text-slate-900 mt-8 mb-4">{line.slice(2)}</h2>);
+    } else if (line.startsWith('## ')) {
+      elements.push(<h3 key={index} className="text-xl font-semibold text-slate-900 mt-6 mb-3">{line.slice(3)}</h3>);
+    } else if (line.startsWith('### ')) {
+      elements.push(<h4 key={index} className="text-lg font-semibold text-slate-900 mt-4 mb-2">{line.slice(4)}</h4>);
+    } else if (line.startsWith('**') && line.endsWith('**')) {
+      elements.push(<strong key={index} className="font-semibold text-slate-900">{line.slice(2, -2)}</strong>);
+    } else if (line.trim()) {
+      elements.push(<p key={index} className="text-slate-700 mb-4">{renderInlineLinks(line, index)}</p>);
+    }
+  }
+
+  return elements;
+}
+
 export async function generateStaticParams() {
   return blogPosts.map((post) => ({
     slug: post.slug,
@@ -152,27 +210,7 @@ export default async function BlogPost({ params }) {
         </div>
 
         <div className="prose prose-lg max-w-none prose-pink">
-          {post.content.split('\n').map((line, index) => {
-            if (line.startsWith('# ')) {
-              return <h2 key={index} className="text-2xl font-bold text-slate-900 mt-8 mb-4">{line.slice(2)}</h2>;
-            }
-            if (line.startsWith('## ')) {
-              return <h3 key={index} className="text-xl font-semibold text-slate-900 mt-6 mb-3">{line.slice(3)}</h3>;
-            }
-            if (line.startsWith('### ')) {
-              return <h4 key={index} className="text-lg font-semibold text-slate-900 mt-4 mb-2">{line.slice(4)}</h4>;
-            }
-            if (line.startsWith('- ')) {
-              return <li key={index} className="text-slate-700 ml-6">{line.slice(2)}</li>;
-            }
-            if (line.startsWith('**') && line.endsWith('**')) {
-              return <strong key={index} className="font-semibold text-slate-900">{line.slice(2, -2)}</strong>;
-            }
-            if (line.trim() === '') {
-              return <br key={index} />;
-            }
-            return <p key={index} className="text-slate-700 mb-4">{renderInlineLinks(line, index)}</p>;
-          })}
+          {renderContent(post.content)}
         </div>
 
         {relatedPosts.length > 0 && (

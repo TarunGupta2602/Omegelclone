@@ -1,9 +1,10 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
+import LandingPageDetails from '../components/LandingPageDetails';
 
-const pageTitle = `Video Chat with Strangers - No Signup | ${SITE_NAME}`;
+const pageTitle = `Video Chat with Strangers Online | ${SITE_NAME}`;
 const pageDescription =
-  'Free one-to-one video chat with strangers, no account required. Matches depend on availability and network. For adults 18+; age is self-declared.';
+  'Start a browser-based video chat with strangers without an account. Learn what random matching, privacy, and safety controls really mean. For users 18+.';
 
 export const metadata = {
   title: pageTitle,
@@ -30,7 +31,7 @@ export default function VideoChatWithStrangersPage() {
   return (
     <main className="flex-1 bg-white min-h-screen">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h1 className="text-4xl font-bold text-pink-600 mb-6">Video Chat with Strangers</h1>
+        <h1 className="text-4xl font-bold text-pink-600 mb-6">Video Chat with Strangers Online</h1>
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
@@ -75,6 +76,7 @@ export default function VideoChatWithStrangersPage() {
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Features for Stranger Video Chat</h2>
           <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
             <li>Random matches; participants may be local or international, with no location guarantee</li>
+            <li>Choose a self-reported gender preference; it does not verify identity</li>
             <li>One-to-one WebRTC calls; direct connections may expose your IP address to the peer</li>
             <li>Skip to next person anytime</li>
             <li>Report opens an email draft; Block &amp; Skip ends the current match</li>
@@ -120,9 +122,11 @@ export default function VideoChatWithStrangersPage() {
 
           <h3 className="text-xl font-semibold text-slate-900 mt-6 mb-2">Can I choose who I chat with?</h3>
           <p className="text-slate-700 mb-4">
-            Barfi matches you randomly with strangers, so the person you meet is unpredictable.
-            If you&apos;re not enjoying the conversation, you can skip to find someone new.
+            You can set a self-reported gender preference, but matches still depend on mutual
+            compatibility and availability. You cannot select a specific person, and identities
+            are not verified. Skip anytime if you do not want to continue.
           </p>
+          <LandingPageDetails page="video" />
         </div>
       </div>
     </main>

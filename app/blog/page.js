@@ -3,14 +3,14 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import { blogPosts } from '../../data/blogPosts';
 
 export const metadata = {
-  title: 'Blog - Barfi Random Video Chat',
-  description: 'Read the latest articles about random video chat, safety tips, privacy, and online etiquette from the Barfi team.',
+  title: 'Random Video Chat Guides: Safety, Privacy & Tips | Barfi',
+  description: 'Practical guides to random video chat, online safety, privacy, WebRTC, camera troubleshooting, mobile networks, and better conversations.',
   alternates: {
     canonical: `${SITE_URL}/blog`,
   },
   openGraph: {
-    title: 'Blog - Barfi Random Video Chat',
-    description: 'Read the latest articles about random video chat, safety tips, privacy, and online etiquette from the Barfi team.',
+    title: 'Random Video Chat Guides: Safety, Privacy & Tips | Barfi',
+    description: 'Practical guides to random video chat, online safety, privacy, WebRTC, camera troubleshooting, mobile networks, and better conversations.',
     url: `${SITE_URL}/blog`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,8 +26,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Blog - Barfi Random Video Chat',
-    description: 'Read the latest articles about random video chat, safety tips, privacy, and online etiquette from the Barfi team.',
+    title: 'Random Video Chat Guides: Safety, Privacy & Tips | Barfi',
+    description: 'Practical guides to random video chat, online safety, privacy, WebRTC, camera troubleshooting, mobile networks, and better conversations.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -36,7 +36,7 @@ export default function BlogPage() {
   return (
     <main className="flex-1 bg-white min-h-screen">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h1 className="text-4xl font-bold text-pink-600 mb-8">Blog</h1>
+        <h1 className="text-4xl font-bold text-pink-600 mb-8">Random Video Chat Guides</h1>
         
         <p className="text-lg text-slate-700 mb-12">
           Tips, guides, and insights about random video chat, online safety, and digital privacy.

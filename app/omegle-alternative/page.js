@@ -1,16 +1,17 @@
 import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import RelatedLinks from '../components/RelatedLinks';
+import LandingPageDetails from '../components/LandingPageDetails';
 
 export const metadata = {
-  title: 'Omegle Alternative - Free Random Video Chat | Barfi',
-  description: 'Looking for an Omegle alternative? Barfi offers free random video chat with no account required. Intended for adults 18+; matching availability varies.',
+  title: 'Omegle Alternative: Free Random Video Chat | Barfi',
+  description: 'Compare what matters in an Omegle alternative: age rules, privacy, reporting, matching, and network limits. Barfi is free to try, no account required, 18+.',
   alternates: {
     canonical: `${SITE_URL}/omegle-alternative`,
   },
   openGraph: {
-    title: 'Omegle Alternative - Free Random Video Chat | Barfi',
-    description: 'Looking for an Omegle alternative? Barfi offers free random video chat with no account required. Intended for adults 18+; matching availability varies.',
+    title: 'Omegle Alternative: Free Random Video Chat | Barfi',
+    description: 'Compare what matters in an Omegle alternative: age rules, privacy, reporting, matching, and network limits. Barfi is free to try, no account required, 18+.',
     url: `${SITE_URL}/omegle-alternative`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -26,8 +27,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Omegle Alternative - Free Random Video Chat | Barfi',
-    description: 'Looking for an Omegle alternative? Barfi offers free random video chat with no account required. Intended for adults 18+; matching availability varies.',
+    title: 'Omegle Alternative: Free Random Video Chat | Barfi',
+    description: 'Compare what matters in an Omegle alternative: age rules, privacy, reporting, matching, and network limits. Barfi is free to try, no account required, 18+.',
     images: [`${SITE_URL}/og-image.jpg`],
   },
 };
@@ -42,8 +43,8 @@ export default function OmegleAlternativePage() {
           <p className="text-lg text-slate-700 mb-8">
             If you are comparing Omegle alternatives, Barfi is one browser-based option for random
             video chat. No account is required. Matches may be local or international, but Barfi
-            does not offer a location filter or guarantee who is online. It is intended for adults
-            18+; age is self-declared.
+            does not offer a location filter or guarantee who is online. It is for users 18+; age
+            is self-declared.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Why Choose Barfi as Your Omegle Alternative</h2>
@@ -111,8 +112,8 @@ export default function OmegleAlternativePage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">Can I choose who I match with?</summary>
             <p className="mt-2 text-slate-600">
-              Matches are random, and you cannot choose a specific person. If you don&apos;t want to
-              continue, skip to the next match.
+              You can select a self-reported gender preference, but both users must be compatible.
+              You cannot select a specific person, and identities are not verified.
             </p>
           </details>
 
@@ -137,6 +138,7 @@ export default function OmegleAlternativePage() {
             </Link>
           </div>
 
+          <LandingPageDetails page="omegle" />
           <RelatedLinks
             links={[
               { href: '/random-video-chat', label: 'Random video chat' },

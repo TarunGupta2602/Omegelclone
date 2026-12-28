@@ -1,10 +1,11 @@
 import { SITE_NAME, SITE_URL } from '../../lib/constants';
 import Link from 'next/link';
 import RelatedLinks from '../components/RelatedLinks';
+import LandingPageDetails from '../components/LandingPageDetails';
 
-const pageTitle = `Free Random Video Calls Without an Account | ${SITE_NAME}`;
+const pageTitle = `Free Video Call Online, No Signup | ${SITE_NAME}`;
 const pageDescription =
-  'Free random video calls in your browser, no account needed. Matching and call quality vary. For adults 18+; age is self-declared.';
+  'Make a free random video call in your browser without an account. Learn about mobile data, WebRTC connection limits, permissions, and privacy. For users 18+.';
 
 export const metadata = {
   title: pageTitle,
@@ -31,7 +32,7 @@ export default function FreeVideoCallPage() {
   return (
     <main className="flex-1 bg-white min-h-screen">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h1 className="text-4xl font-bold text-pink-600 mb-6">Free Video Call</h1>
+        <h1 className="text-4xl font-bold text-pink-600 mb-6">Free Video Call Online</h1>
         
         <div className="prose prose-lg max-w-none">
           <p className="text-lg text-slate-700 mb-8">
@@ -80,6 +81,7 @@ export default function FreeVideoCallPage() {
             <li><strong>WebRTC</strong> - Direct calls may expose your IP to the other participant</li>
             <li><strong>Safety controls</strong> - Email reports and temporary Block &amp; Skip</li>
             <li><strong>Random matches</strong> - There is no country filter or location guarantee</li>
+            <li><strong>Gender preference</strong> - Mutual matching uses self-reported choices, not verified identities</li>
           </ul>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">Tips for Better Video Calls</h2>
@@ -138,6 +140,7 @@ export default function FreeVideoCallPage() {
             ends the current match. Review the safety guidelines before using the service.
           </p>
 
+          <LandingPageDetails page="call" />
           <RelatedLinks
             links={[
               { href: '/random-video-chat', label: 'Random video chat' },

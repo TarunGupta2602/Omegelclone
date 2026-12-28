@@ -37,7 +37,7 @@ export default function PrivacyPage() {
         <h1 className="text-4xl font-bold text-pink-600 mb-8">Privacy Policy</h1>
         
         <div className="prose prose-lg max-w-none">
-          <p className="text-sm text-slate-500 mb-8">Last updated: December 24, 2026</p>
+          <p className="text-sm text-slate-500 mb-8">Last updated: December 28, 2026</p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">1. Information We Collect</h2>
           <p className="text-slate-700 mb-4">
@@ -53,6 +53,10 @@ export default function PrivacyPage() {
             </li>
             <li>
               A self-declared age confirmation is stored in your browser&apos;s local storage.
+            </li>
+            <li>
+              Your self-reported gender and matching preference are saved in this browser and sent
+              to the server for matchmaking while your socket session is active.
             </li>
           </ul>
 
@@ -72,17 +76,21 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">3. Browser Storage and Sponsored Links</h2>
           <p className="text-slate-700 mb-6">
-            We use browser local storage to remember your self-declared age confirmation. The site
-            also has a sponsored external link; opening it takes you to a third-party website with
-            its own data practices. Barfi does not load an automatic popunder ad.
+            We use browser local storage to remember your self-declared age confirmation and your
+            gender and matching preference. You can remove these values by clearing Barfi&apos;s
+            local storage in your browser. The site also has a sponsored external link; opening it
+            takes you to a third-party website with its own data practices. Barfi does not load an
+            automatic popunder ad.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">4. Data Retention</h2>
           <p className="text-slate-700 mb-6">
-            The application has no database for chat messages or reports. Matchmaking and block
-            state are held temporarily in server memory and disappear when the relevant connection
-            ends or the server restarts. Hosting infrastructure may keep request logs according to
-            its own configuration; we do not claim a specific retention period here.
+            The application has no database for chat messages, reports, or matchmaking selections.
+            Matchmaking profiles and block state are held in server memory during the socket
+            session; queued profiles are removed when a match is made, a session is stopped, or the
+            connection ends. The session profile is cleared when you stop or disconnect. Hosting
+            infrastructure may keep request logs according to its own configuration; we do not
+            claim a specific retention period here.
           </p>
 
           <h2 className="text-2xl font-semibold text-slate-900 mt-8 mb-4">5. Third-Party Services</h2>

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '../lib/constants';
 
 export const metadata = {
-  title: 'Barfi – Free Random Video Chat with Strangers (No Signup)',
+  title: 'Free Random Video Chat, No Signup or Subscription | Barfi',
   description: SITE_DESCRIPTION,
   alternates: {
     canonical: `${SITE_URL}/`,
@@ -14,7 +14,7 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: 'Barfi – Free Random Video Chat with Strangers (No Signup)',
+    title: 'Free Random Video Chat, No Signup or Subscription | Barfi',
     description: SITE_DESCRIPTION,
     url: `${SITE_URL}/`,
     siteName: SITE_NAME,
@@ -31,7 +31,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Barfi – Free Random Video Chat with Strangers (No Signup)',
+    title: 'Free Random Video Chat, No Signup or Subscription | Barfi',
     description: SITE_DESCRIPTION,
     images: [`${SITE_URL}/og-image.jpg`],
   },
@@ -66,7 +66,7 @@ const jsonLd = {
 const homepageFaqs = [
   {
     question: 'Is Barfi free to use?',
-    answer: 'Yes. Barfi is free to use, with no subscription or payment required.',
+    answer: 'Yes. Barfi is free to use with no subscription or paid tier required. Optional sponsored links may appear.',
   },
   {
     question: 'Do I need an account or app?',
@@ -74,11 +74,11 @@ const homepageFaqs = [
   },
   {
     question: 'Who can use Barfi?',
-    answer: 'Barfi is intended for adults aged 18 and over. The age prompt is self-declaration, not independent verification.',
+    answer: 'Barfi is for users aged 18 and over. The age prompt is self-declaration, not independent verification.',
   },
   {
     question: 'Can I choose who I match with?',
-    answer: 'No. Matching is random, so you cannot select a specific person or guarantee who you will meet. You can skip a match at any time.',
+    answer: 'You can choose a self-reported gender and matching preference. Matches must be mutually compatible, but you cannot choose a specific person or guarantee a match; identities are not verified.',
   },
 ];
 
@@ -110,13 +110,13 @@ export default function Home() {
       <section className="bg-white text-slate-700">
         <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-16">
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-teal-700">
-            Free · No signup · 18+
+            Free · No signup · No subscription · 18+
           </p>
           <h2 className="mb-4 text-3xl font-bold tracking-tight text-slate-900">
             What is {SITE_NAME}?
           </h2>
           <p className="mb-8 leading-7">
-            {SITE_NAME} is a free random video chat that connects adults for spontaneous, one-to-one
+            {SITE_NAME} is a free random video chat that connects people for spontaneous, one-to-one
             conversations in a web browser. Confirm that you are 18 or older, allow camera and
             microphone access, and start matching—there is no account, email, or app download.
             Matches are random, and you can leave or skip whenever you want.
@@ -124,9 +124,9 @@ export default function Home() {
 
           <dl className="mb-12 grid gap-3 sm:grid-cols-2">
             {[
-              ['Price', 'Free to use — no subscription'],
-              ['Signup', 'None — no account or email'],
-              ['Age', 'Adults 18+ only'],
+              ['Price', 'Free to use — no subscription or paid tier'],
+              ['Signup', 'None — no login, account, or email'],
+              ['Age', '18+ only'],
               ['Matching', 'Random one-to-one conversations'],
               ['App', 'No download — works in your browser'],
               ['Video storage', 'Barfi does not intentionally record calls; participants may record their screens'],
@@ -147,10 +147,11 @@ export default function Home() {
               </h2>
               <p className="leading-7">
                 Join the random video queue without creating an account. Barfi is intended for
-                adults 18+, but age is self-declared and is not independently verified. The service
+                users 18+, but age is self-declared and is not independently verified. The service
                 works in supported browsers on desktop and mobile.
-                Because matching is random, we cannot promise a particular person, gender, or
-                location. Matching and call success depend on availability and network conditions.
+                You can choose a self-reported gender preference, but identities are not verified
+                and we cannot promise a particular person or location. Matching and call success
+                depend on availability and network conditions.
                 Use the controls to skip, end a chat, or open an email draft to report a concern.
               </p>
             </section>
@@ -161,6 +162,7 @@ export default function Home() {
               </h2>
               <ol className="list-decimal space-y-2 pl-6 leading-7 marker:font-semibold marker:text-teal-700">
                 <li>Confirm that you are at least 18 years old.</li>
+                <li>Choose your self-reported gender and matching preference.</li>
                 <li>Allow camera and microphone access in your browser.</li>
                 <li>Select Start Matching to join the random match queue.</li>
                 <li>Continue the conversation, skip to another match, or end the chat at any time.</li>
@@ -204,8 +206,11 @@ export default function Home() {
               <Link href="/random-video-chat" className="font-medium text-teal-800 underline underline-offset-2">
                 Random video chat
               </Link>
-              <Link href="/random-video-chat" className="font-medium text-teal-800 underline underline-offset-2">
+              <Link href="/video-chat-with-strangers" className="font-medium text-teal-800 underline underline-offset-2">
                 Video chat with strangers
+              </Link>
+              <Link href="/free-video-chat-with-strangers" className="font-medium text-teal-800 underline underline-offset-2">
+                Free video chat with strangers
               </Link>
               <Link href="/omegle-alternative" className="font-medium text-teal-800 underline underline-offset-2">
                 Omegle alternative

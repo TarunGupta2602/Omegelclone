@@ -3,13 +3,13 @@ import { SITE_NAME, SITE_URL } from '../../lib/constants';
 
 export const metadata = {
   title: 'FAQ - Barfi Random Video Chat',
-  description: 'Frequently asked questions about Barfi random video chat, including age self-confirmation, IP visibility, and reporting limits.',
+  description: 'Learn how Barfi’s free random video chat works: no signup or subscription, gender preferences, 18+ rules, privacy, and safety limits.',
   alternates: {
     canonical: `${SITE_URL}/faq`,
   },
   openGraph: {
     title: 'FAQ - Barfi Random Video Chat',
-    description: 'Frequently asked questions about Barfi random video chat, including age self-confirmation, IP visibility, and reporting limits.',
+    description: 'Learn how Barfi’s free random video chat works: no signup or subscription, gender preferences, 18+ rules, privacy, and safety limits.',
     url: `${SITE_URL}/faq`,
     siteName: SITE_NAME,
     locale: 'en_US',
@@ -53,6 +53,14 @@ const faqJsonLd = {
     },
     {
       '@type': 'Question',
+      name: 'Can I choose who I match with?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'You can choose a self-reported gender preference. Matches require mutual compatibility, but you cannot select a specific person and identities are not verified.',
+      },
+    },
+    {
+      '@type': 'Question',
       name: 'Is my video recorded or stored?',
       acceptedAnswer: {
         '@type': 'Answer',
@@ -64,7 +72,7 @@ const faqJsonLd = {
       name: 'What are the age requirements?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Barfi is intended for adults 18 and older. The age prompt is self-declaration and does not independently verify age.',
+        text: 'Barfi is for users 18 and older. The age prompt is self-declaration and does not independently verify age.',
       },
     },
   ],
@@ -101,6 +109,14 @@ export default function FAQPage() {
             <p className="mt-2 text-slate-600">
               No account is required. Simply confirm you are 18+, allow camera and microphone access in your browser, 
               and start chatting. No registration, no passwords, no hassle.
+            </p>
+          </details>
+
+          <details className="bg-slate-50 p-4 rounded-lg mb-4">
+            <summary className="font-semibold text-slate-900 cursor-pointer">Can I choose who I match with?</summary>
+            <p className="mt-2 text-slate-600">
+              You can choose a self-reported gender preference. Matches require mutual compatibility,
+              but you cannot select a specific person and identities are not verified.
             </p>
           </details>
 
@@ -151,7 +167,7 @@ export default function FAQPage() {
           <details className="bg-slate-50 p-4 rounded-lg mb-4">
             <summary className="font-semibold text-slate-900 cursor-pointer">What are the age requirements?</summary>
             <p className="mt-2 text-slate-600">
-              Barfi is intended for adults 18 and older. The age prompt is self-confirmation, not independent
+              Barfi is for users 18 and older. The age prompt is self-confirmation, not independent
               age verification. Minors must not use the service.
             </p>
           </details>

@@ -16,25 +16,25 @@ export default function sitemap() {
       priority: 1.0,
       alternates: { languages: languageAlternates },
     },
-    { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${baseUrl}/privacy`, changeFrequency: 'monthly', priority: 0.3 },
-    { url: `${baseUrl}/terms`, changeFrequency: 'monthly', priority: 0.3 },
-    { url: `${baseUrl}/safety`, changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${baseUrl}/contact`, changeFrequency: 'monthly', priority: 0.3 },
-    { url: `${baseUrl}/faq`, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/privacy`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/terms`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/safety`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/contact`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/faq`, changeFrequency: 'monthly', priority: 0.7 },
   ];
 
   const landingPages = [
-    { url: `${baseUrl}/random-video-chat`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/adult-video-chat`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/free-video-call`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/omegle-alternative`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/random-video-chat-india`, changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/free-video-chat-with-strangers`, changeFrequency: 'daily', priority: 0.9 },
+    { url: `${baseUrl}/random-video-chat`, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/free-video-call`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/omegle-alternative`, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/random-video-chat-india`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/free-video-chat-with-strangers`, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/video-chat-with-strangers`, changeFrequency: 'monthly', priority: 0.8 },
   ];
 
   const blogIndex = [
-    { url: `${baseUrl}/blog`, changeFrequency: 'weekly', priority: 0.7 },
+    { url: `${baseUrl}/blog`, changeFrequency: 'weekly', priority: 0.8 },
   ];
 
   const blogPosts = posts.map((post) => ({

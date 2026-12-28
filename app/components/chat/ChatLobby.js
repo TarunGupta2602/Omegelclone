@@ -9,7 +9,17 @@ function formatOnlineCount(count) {
   return count.toLocaleString();
 }
 
-export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, onStart }) {
+export default function ChatLobby({
+  isConnected,
+  onlineCount,
+  waitingCount = 0,
+  gender,
+  preference,
+  selectionError,
+  onGenderChange,
+  onPreferenceChange,
+  onStart,
+}) {
   const formattedCount = formatOnlineCount(onlineCount);
   const statusLabel = !isConnected
     ? 'Connecting…'
@@ -33,38 +43,86 @@ export default function ChatLobby({ isConnected, onlineCount, waitingCount = 0, 
 
         <h1 className="chat-lobby-title">
           Barfi
-          <span className="chat-lobby-title-glow"> Random Video Chat</span>
+          <span className="chat-lobby-title-glow"> Free Random Video Chat</span>
         </h1>
 
         <p className="chat-lobby-sub chat-lobby-sub-desktop">
-          Join a random queue to meet new people. No account needed; matching time varies.
-          One-to-one random video calls. Intended for adults 18+.
+          Free browser-based video chat with no signup, login, or subscription. Choose a
+          self-reported gender preference and join a random one-to-one call. For users 18+;
+          availability and connection quality vary.
         </p>
         <p className="chat-lobby-sub chat-lobby-sub-mobile">
-          Random video chat. No signup required. Intended for adults 18+.
+          Free random video chat. No account or subscription. For users 18+.
         </p>
 
         {waitingCount > 0 && (
           <p className="chat-lobby-queue">
-            {waitingCount === 1 ? '1 person is waiting' : `${waitingCount} people are waiting`} — start now to try to match.
+            {waitingCount === 1 ? '1 person is waiting' : `${waitingCount} people are waiting`} — both preferences must be compatible.
           </p>
         )}
 
+        <div className="mb-5 w-full max-w-md text-left">
+          <fieldset className="mb-4">
+            <legend className="mb-2 text-sm font-bold text-white">Select your gender</legend>
+            <div className="grid grid-cols-2 gap-2">
+              {['male', 'female'].map((value) => (
+                <label key={value} className="flex cursor-pointer items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-sm text-white">
+                  <input
+                    type="radio"
+                    name="matching-gender"
+                    value={value}
+                    checked={gender === value}
+                    onChange={() => onGenderChange(value)}
+                    className="accent-pink-500"
+                  />
+                  <span>{value === 'male' ? 'Male' : 'Female'}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend className="mb-2 text-sm font-bold text-white">Who would you like to meet?</legend>
+            <div className="grid grid-cols-3 gap-2">
+              {['male', 'female', 'both'].map((value) => (
+                <label key={value} className="flex cursor-pointer items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-sm text-white">
+                  <input
+                    type="radio"
+                    name="matching-preference"
+                    value={value}
+                    checked={preference === value}
+                    onChange={() => onPreferenceChange(value)}
+                    className="accent-pink-500"
+                  />
+                  <span>{value === 'both' ? 'Both' : value === 'male' ? 'Male' : 'Female'}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <p className="mt-3 text-xs leading-relaxed text-white/60">
+            Gender is self-reported, not verified. Your selections are saved in this browser. After 40 seconds without a compatible match, your preference temporarily broadens to Both.
+          </p>
+          {selectionError && (
+            <p role="alert" className="mt-2 text-sm font-medium text-rose-300">{selectionError}</p>
+          )}
+        </div>
+
         <div className="chat-lobby-cta-wrap">
           <div className="chat-lobby-cta-ring" aria-hidden="true" />
-          <button type="button" onClick={onStart} disabled={!isConnected} className="chat-lobby-cta">
+          <button type="button" onClick={onStart} disabled={!isConnected || !gender} className="chat-lobby-cta">
             <IconCamera className="w-6 h-6" />
-            <span>{waitingCount > 0 ? 'Match now' : 'Start Matching'}</span>
+            <span>Start Matching</span>
           </button>
         </div>
 
         <InviteShare />
 
-        <p className="chat-lobby-fine">18+ only · No signup · Skip anytime</p>
+        <p className="chat-lobby-fine">18+ only · No signup · No subscription · Skip anytime</p>
 
         <div className="chat-lobby-pills">
           <span>Free to use</span>
           <span>No Signup</span>
+          <span>No subscription</span>
           <span>1-on-1 Video</span>
           <span>Random matches</span>
         </div>
